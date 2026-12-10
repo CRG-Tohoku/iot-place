@@ -1,0 +1,481 @@
+cs_id,status,H,K,selected_and_scored_on,endpoint,method,strongest_baseline,diff,lo,hi,verdict,ranking
+CS-v1,secondary,480,10,Vpx,expected_coverage,B5,B3,-0.0281,-0.0434,-0.0128,worse,B3>B5n>B4>B1>B5>B0
+CS-v1,secondary,480,10,Vpx,expected_coverage,B5n,B3,-0.0093,-0.0188,0.0003,inconclusive,B3>B5n>B4>B1>B5>B0
+CS-v1,secondary,480,10,Vpx,cvar_outage,B5,B4,0.0755,-0.1705,0.3215,inconclusive,B4>B5>B5n>B3>B1>B0
+CS-v1,secondary,480,10,Vpx,cvar_outage,B5n,B4,0.2425,0.0469,0.4381,worse,B4>B5>B5n>B3>B1>B0
+CS-v1,secondary,480,10,V,expected_coverage,B5,B4,-0.0343,-0.0453,-0.0232,worse,B5n>B4>B3>B5>B1>B0
+CS-v1,secondary,480,10,V,expected_coverage,B5n,B4,0.0021,-0.0003,0.0046,inconclusive,B5n>B4>B3>B5>B1>B0
+CS-v1,secondary,480,10,V,cvar_outage,B5,B4,0.215,0.0143,0.4157,worse,B4>B5n>B5>B3>B1>B0
+CS-v1,secondary,480,10,V,cvar_outage,B5n,B4,0.193,-0.0418,0.4278,inconclusive,B4>B5n>B5>B3>B1>B0
+CS-v1,secondary,480,10,Vpx_minus_Vplan_under_Vpx,expected_coverage,B0,"(same method, selected on V)",0.6504,0.6471,0.6536,better,
+CS-v1,secondary,480,10,Vpx_minus_Vplan_under_Vpx,cvar_outage,B0,"(same method, selected on V)",-6.612,-6.7621,-6.4619,better,
+CS-v1,secondary,480,10,Vpx_minus_Vplan_under_Vpx,expected_coverage,B1,"(same method, selected on V)",0.671,0.668,0.6739,better,
+CS-v1,secondary,480,10,Vpx_minus_Vplan_under_Vpx,cvar_outage,B1,"(same method, selected on V)",-7.0935,-7.2471,-6.9399,better,
+CS-v1,secondary,480,10,Vpx_minus_Vplan_under_Vpx,expected_coverage,B3,"(same method, selected on V)",0.5318,0.491,0.5726,better,
+CS-v1,secondary,480,10,Vpx_minus_Vplan_under_Vpx,cvar_outage,B3,"(same method, selected on V)",-5.6525,-6.1328,-5.1722,better,
+CS-v1,secondary,480,10,Vpx_minus_Vplan_under_Vpx,expected_coverage,B4,"(same method, selected on V)",0.4528,0.4383,0.4674,better,
+CS-v1,secondary,480,10,Vpx_minus_Vplan_under_Vpx,cvar_outage,B4,"(same method, selected on V)",-5.1325,-5.4301,-4.8349,better,
+CS-v1,secondary,480,10,Vpx_minus_Vplan_under_Vpx,expected_coverage,B5,"(same method, selected on V)",0.4525,0.4069,0.4982,better,
+CS-v1,secondary,480,10,Vpx_minus_Vplan_under_Vpx,cvar_outage,B5,"(same method, selected on V)",-5.1405,-5.5864,-4.6946,better,
+CS-v1,secondary,480,10,Vpx_minus_Vplan_under_Vpx,expected_coverage,B5n,"(same method, selected on V)",0.4688,0.4545,0.4831,better,
+CS-v1,secondary,480,10,Vpx_minus_Vplan_under_Vpx,cvar_outage,B5n,"(same method, selected on V)",-4.9515,-5.2267,-4.6763,better,
+CS-v1,secondary,480,15,Vpx,expected_coverage,B5,B3,-0.0032,-0.0056,-0.0008,worse,B3>B5n>B5>B4>B1>B0
+CS-v1,secondary,480,15,Vpx,expected_coverage,B5n,B3,-0.0018,-0.0051,0.0015,inconclusive,B3>B5n>B5>B4>B1>B0
+CS-v1,secondary,480,15,Vpx,cvar_outage,B5,B4,0.1055,-0.0423,0.2533,inconclusive,B4>B5>B3>B5n>B1>B0
+CS-v1,secondary,480,15,Vpx,cvar_outage,B5n,B4,0.1335,-0.045,0.312,inconclusive,B4>B5>B3>B5n>B1>B0
+CS-v1,secondary,480,15,V,expected_coverage,B5,B3,-0.0121,-0.0189,-0.0054,worse,B3>B5n>B4>B5>B1>B0
+CS-v1,secondary,480,15,V,expected_coverage,B5n,B3,-0.0009,-0.0031,0.0013,inconclusive,B3>B5n>B4>B5>B1>B0
+CS-v1,secondary,480,15,V,cvar_outage,B5,B4,0.164,-0.0097,0.3377,inconclusive,B4>B5n>B5>B3>B1>B0
+CS-v1,secondary,480,15,V,cvar_outage,B5n,B4,0.1005,-0.0243,0.2253,inconclusive,B4>B5n>B5>B3>B1>B0
+CS-v1,secondary,480,15,Vpx_minus_Vplan_under_Vpx,expected_coverage,B0,"(same method, selected on V)",0.6504,0.6471,0.6536,better,
+CS-v1,secondary,480,15,Vpx_minus_Vplan_under_Vpx,cvar_outage,B0,"(same method, selected on V)",-6.612,-6.7621,-6.4619,better,
+CS-v1,secondary,480,15,Vpx_minus_Vplan_under_Vpx,expected_coverage,B1,"(same method, selected on V)",0.6526,0.6513,0.6538,better,
+CS-v1,secondary,480,15,Vpx_minus_Vplan_under_Vpx,cvar_outage,B1,"(same method, selected on V)",-8.311,-8.4117,-8.2103,better,
+CS-v1,secondary,480,15,Vpx_minus_Vplan_under_Vpx,expected_coverage,B3,"(same method, selected on V)",0.5483,0.5104,0.5862,better,
+CS-v1,secondary,480,15,Vpx_minus_Vplan_under_Vpx,cvar_outage,B3,"(same method, selected on V)",-7.0915,-7.6173,-6.5657,better,
+CS-v1,secondary,480,15,Vpx_minus_Vplan_under_Vpx,expected_coverage,B4,"(same method, selected on V)",0.501,0.4743,0.5276,better,
+CS-v1,secondary,480,15,Vpx_minus_Vplan_under_Vpx,cvar_outage,B4,"(same method, selected on V)",-6.5605,-6.9902,-6.1308,better,
+CS-v1,secondary,480,15,Vpx_minus_Vplan_under_Vpx,expected_coverage,B5,"(same method, selected on V)",0.5197,0.4807,0.5587,better,
+CS-v1,secondary,480,15,Vpx_minus_Vplan_under_Vpx,cvar_outage,B5,"(same method, selected on V)",-6.6195,-7.1646,-6.0744,better,
+CS-v1,secondary,480,15,Vpx_minus_Vplan_under_Vpx,expected_coverage,B5n,"(same method, selected on V)",0.5045,0.4769,0.532,better,
+CS-v1,secondary,480,15,Vpx_minus_Vplan_under_Vpx,cvar_outage,B5n,"(same method, selected on V)",-6.5515,-7.0116,-6.0914,better,
+CS-v1,secondary,480,20,Vpx,expected_coverage,B5,B3,-0.0005,-0.0028,0.0018,inconclusive,B3>B5n>B5>B4>B1>B0
+CS-v1,secondary,480,20,Vpx,expected_coverage,B5n,B3,-0.0002,-0.0027,0.0023,inconclusive,B3>B5n>B5>B4>B1>B0
+CS-v1,secondary,480,20,Vpx,cvar_outage,B5,B4,0.0655,-0.0043,0.1353,inconclusive,B4>B5>B3>B5n>B1>B0
+CS-v1,secondary,480,20,Vpx,cvar_outage,B5n,B4,0.118,-0.0605,0.2965,inconclusive,B4>B5>B3>B5n>B1>B0
+CS-v1,secondary,480,20,V,expected_coverage,B5,B3,-0.0008,-0.0031,0.0016,inconclusive,B3>B5n>B5>B4>B1>B0
+CS-v1,secondary,480,20,V,expected_coverage,B5n,B3,-0.0001,-0.0019,0.0017,inconclusive,B3>B5n>B5>B4>B1>B0
+CS-v1,secondary,480,20,V,cvar_outage,B5,B4,0.0235,-0.0996,0.1466,inconclusive,B4>B5>B3>B5n>B1>B0
+CS-v1,secondary,480,20,V,cvar_outage,B5n,B4,0.2875,0.0369,0.5381,worse,B4>B5>B3>B5n>B1>B0
+CS-v1,secondary,480,20,Vpx_minus_Vplan_under_Vpx,expected_coverage,B0,"(same method, selected on V)",0.6504,0.6471,0.6536,better,
+CS-v1,secondary,480,20,Vpx_minus_Vplan_under_Vpx,cvar_outage,B0,"(same method, selected on V)",-6.612,-6.7621,-6.4619,better,
+CS-v1,secondary,480,20,Vpx_minus_Vplan_under_Vpx,expected_coverage,B1,"(same method, selected on V)",0.6968,0.6955,0.6982,better,
+CS-v1,secondary,480,20,Vpx_minus_Vplan_under_Vpx,cvar_outage,B1,"(same method, selected on V)",-9.666,-9.752,-9.58,better,
+CS-v1,secondary,480,20,Vpx_minus_Vplan_under_Vpx,expected_coverage,B3,"(same method, selected on V)",0.522,0.4706,0.5734,better,
+CS-v1,secondary,480,20,Vpx_minus_Vplan_under_Vpx,cvar_outage,B3,"(same method, selected on V)",-7.433,-8.0558,-6.8102,better,
+CS-v1,secondary,480,20,Vpx_minus_Vplan_under_Vpx,expected_coverage,B4,"(same method, selected on V)",0.4891,0.4471,0.5312,better,
+CS-v1,secondary,480,20,Vpx_minus_Vplan_under_Vpx,cvar_outage,B4,"(same method, selected on V)",-7.034,-7.6364,-6.4316,better,
+CS-v1,secondary,480,20,Vpx_minus_Vplan_under_Vpx,expected_coverage,B5,"(same method, selected on V)",0.5179,0.4776,0.5582,better,
+CS-v1,secondary,480,20,Vpx_minus_Vplan_under_Vpx,cvar_outage,B5,"(same method, selected on V)",-7.282,-7.8394,-6.7246,better,
+CS-v1,secondary,480,20,Vpx_minus_Vplan_under_Vpx,expected_coverage,B5n,"(same method, selected on V)",0.4855,0.4654,0.5057,better,
+CS-v1,secondary,480,20,Vpx_minus_Vplan_under_Vpx,cvar_outage,B5n,"(same method, selected on V)",-6.7225,-7.1577,-6.2873,better,
+CS-v1,secondary,480,30,Vpx,expected_coverage,B5,B4,-0.0006,-0.0019,0.0006,inconclusive,B4>B5n>B5>B3>B1>B0
+CS-v1,secondary,480,30,Vpx,expected_coverage,B5n,B4,-0.0006,-0.0019,0.0007,inconclusive,B4>B5n>B5>B3>B1>B0
+CS-v1,secondary,480,30,Vpx,cvar_outage,B5,B4,0.009,-0.0226,0.0406,inconclusive,B4>B5>B5n>B3>B1>B0
+CS-v1,secondary,480,30,Vpx,cvar_outage,B5n,B4,0.0445,-0.0475,0.1365,inconclusive,B4>B5>B5n>B3>B1>B0
+CS-v1,secondary,480,30,V,expected_coverage,B5,B3,-0.0006,-0.0014,0.0003,inconclusive,B5n>B3>B4>B5>B1>B0
+CS-v1,secondary,480,30,V,expected_coverage,B5n,B3,0.0001,-0.0007,0.0009,inconclusive,B5n>B3>B4>B5>B1>B0
+CS-v1,secondary,480,30,V,cvar_outage,B5,B3,0.0515,-0.0223,0.1253,inconclusive,B5n>B3>B4>B5>B1>B0
+CS-v1,secondary,480,30,V,cvar_outage,B5n,B3,-0.005,-0.0716,0.0616,inconclusive,B5n>B3>B4>B5>B1>B0
+CS-v1,secondary,480,30,Vpx_minus_Vplan_under_Vpx,expected_coverage,B0,"(same method, selected on V)",0.6504,0.6471,0.6536,better,
+CS-v1,secondary,480,30,Vpx_minus_Vplan_under_Vpx,cvar_outage,B0,"(same method, selected on V)",-6.612,-6.7621,-6.4619,better,
+CS-v1,secondary,480,30,Vpx_minus_Vplan_under_Vpx,expected_coverage,B1,"(same method, selected on V)",0.4725,0.4703,0.4746,better,
+CS-v1,secondary,480,30,Vpx_minus_Vplan_under_Vpx,cvar_outage,B1,"(same method, selected on V)",-7.6215,-7.6788,-7.5642,better,
+CS-v1,secondary,480,30,Vpx_minus_Vplan_under_Vpx,expected_coverage,B3,"(same method, selected on V)",0.4515,0.385,0.518,better,
+CS-v1,secondary,480,30,Vpx_minus_Vplan_under_Vpx,cvar_outage,B3,"(same method, selected on V)",-7.017,-7.765,-6.269,better,
+CS-v1,secondary,480,30,Vpx_minus_Vplan_under_Vpx,expected_coverage,B4,"(same method, selected on V)",0.4458,0.373,0.5187,better,
+CS-v1,secondary,480,30,Vpx_minus_Vplan_under_Vpx,cvar_outage,B4,"(same method, selected on V)",-6.7655,-7.845,-5.686,better,
+CS-v1,secondary,480,30,Vpx_minus_Vplan_under_Vpx,expected_coverage,B5,"(same method, selected on V)",0.4444,0.3853,0.5035,better,
+CS-v1,secondary,480,30,Vpx_minus_Vplan_under_Vpx,cvar_outage,B5,"(same method, selected on V)",-6.6765,-7.4442,-5.9088,better,
+CS-v1,secondary,480,30,Vpx_minus_Vplan_under_Vpx,expected_coverage,B5n,"(same method, selected on V)",0.4185,0.3606,0.4764,better,
+CS-v1,secondary,480,30,Vpx_minus_Vplan_under_Vpx,cvar_outage,B5n,"(same method, selected on V)",-6.2885,-6.9714,-5.6056,better,
+CS-v1,secondary,1080,10,Vpx,expected_coverage,B5,B3,-0.0284,-0.0481,-0.0087,worse,B3>B4>B5n>B0>B1>B5
+CS-v1,secondary,1080,10,Vpx,expected_coverage,B5n,B3,-0.0144,-0.0214,-0.0074,worse,B3>B4>B5n>B0>B1>B5
+CS-v1,secondary,1080,10,Vpx,cvar_outage,B5,B4,0.0155,-0.1121,0.1431,inconclusive,B4>B5>B5n>B3>B0>B1
+CS-v1,secondary,1080,10,Vpx,cvar_outage,B5n,B4,0.0255,-0.0826,0.1336,inconclusive,B4>B5>B5n>B3>B0>B1
+CS-v1,secondary,1080,10,V,expected_coverage,B5,B4,-0.0343,-0.0453,-0.0232,worse,B5n>B4>B3>B5>B1>B0
+CS-v1,secondary,1080,10,V,expected_coverage,B5n,B4,0.0021,-0.0003,0.0046,inconclusive,B5n>B4>B3>B5>B1>B0
+CS-v1,secondary,1080,10,V,cvar_outage,B5,B4,0.215,0.0143,0.4157,worse,B4>B5n>B5>B3>B1>B0
+CS-v1,secondary,1080,10,V,cvar_outage,B5n,B4,0.193,-0.0418,0.4278,inconclusive,B4>B5n>B5>B3>B1>B0
+CS-v1,secondary,1080,10,Vpx_minus_Vplan_under_Vpx,expected_coverage,B0,"(same method, selected on V)",0.4187,0.4167,0.4207,better,
+CS-v1,secondary,1080,10,Vpx_minus_Vplan_under_Vpx,cvar_outage,B0,"(same method, selected on V)",-6.4985,-6.6735,-6.3235,better,
+CS-v1,secondary,1080,10,Vpx_minus_Vplan_under_Vpx,expected_coverage,B1,"(same method, selected on V)",0.4081,0.406,0.4101,better,
+CS-v1,secondary,1080,10,Vpx_minus_Vplan_under_Vpx,cvar_outage,B1,"(same method, selected on V)",-5.9895,-6.1763,-5.8027,better,
+CS-v1,secondary,1080,10,Vpx_minus_Vplan_under_Vpx,expected_coverage,B3,"(same method, selected on V)",0.3311,0.2889,0.3734,better,
+CS-v1,secondary,1080,10,Vpx_minus_Vplan_under_Vpx,cvar_outage,B3,"(same method, selected on V)",-5.2185,-5.9007,-4.5363,better,
+CS-v1,secondary,1080,10,Vpx_minus_Vplan_under_Vpx,expected_coverage,B4,"(same method, selected on V)",0.2811,0.2558,0.3064,better,
+CS-v1,secondary,1080,10,Vpx_minus_Vplan_under_Vpx,cvar_outage,B4,"(same method, selected on V)",-4.383,-4.918,-3.848,better,
+CS-v1,secondary,1080,10,Vpx_minus_Vplan_under_Vpx,expected_coverage,B5,"(same method, selected on V)",0.2737,0.2307,0.3166,better,
+CS-v1,secondary,1080,10,Vpx_minus_Vplan_under_Vpx,cvar_outage,B5,"(same method, selected on V)",-4.324,-5.0376,-3.6104,better,
+CS-v1,secondary,1080,10,Vpx_minus_Vplan_under_Vpx,expected_coverage,B5n,"(same method, selected on V)",0.2831,0.254,0.3121,better,
+CS-v1,secondary,1080,10,Vpx_minus_Vplan_under_Vpx,cvar_outage,B5n,"(same method, selected on V)",-4.4475,-5.0819,-3.8131,better,
+CS-v1,secondary,1080,15,Vpx,expected_coverage,B5,B3,-0.0049,-0.0083,-0.0014,worse,B3>B5n>B5>B4>B1>B0
+CS-v1,secondary,1080,15,Vpx,expected_coverage,B5n,B3,-0.0047,-0.0086,-0.0008,worse,B3>B5n>B5>B4>B1>B0
+CS-v1,secondary,1080,15,Vpx,cvar_outage,B5,B4,0.0345,-0.1188,0.1878,inconclusive,B4>B5>B3>B5n>B1>B0
+CS-v1,secondary,1080,15,Vpx,cvar_outage,B5n,B4,0.2115,0.0662,0.3568,worse,B4>B5>B3>B5n>B1>B0
+CS-v1,secondary,1080,15,V,expected_coverage,B5,B3,-0.0121,-0.0189,-0.0054,worse,B3>B5n>B4>B5>B1>B0
+CS-v1,secondary,1080,15,V,expected_coverage,B5n,B3,-0.0009,-0.0031,0.0013,inconclusive,B3>B5n>B4>B5>B1>B0
+CS-v1,secondary,1080,15,V,cvar_outage,B5,B4,0.164,-0.0097,0.3377,inconclusive,B4>B5n>B5>B3>B1>B0
+CS-v1,secondary,1080,15,V,cvar_outage,B5n,B4,0.1005,-0.0243,0.2253,inconclusive,B4>B5n>B5>B3>B1>B0
+CS-v1,secondary,1080,15,Vpx_minus_Vplan_under_Vpx,expected_coverage,B0,"(same method, selected on V)",0.4461,0.4443,0.4479,better,
+CS-v1,secondary,1080,15,Vpx_minus_Vplan_under_Vpx,cvar_outage,B0,"(same method, selected on V)",-7.5275,-7.6879,-7.3671,better,
+CS-v1,secondary,1080,15,Vpx_minus_Vplan_under_Vpx,expected_coverage,B1,"(same method, selected on V)",0.3532,0.3514,0.3551,better,
+CS-v1,secondary,1080,15,Vpx_minus_Vplan_under_Vpx,cvar_outage,B1,"(same method, selected on V)",-7.164,-7.3021,-7.0259,better,
+CS-v1,secondary,1080,15,Vpx_minus_Vplan_under_Vpx,expected_coverage,B3,"(same method, selected on V)",0.3558,0.3286,0.383,better,
+CS-v1,secondary,1080,15,Vpx_minus_Vplan_under_Vpx,cvar_outage,B3,"(same method, selected on V)",-6.7205,-7.2413,-6.1997,better,
+CS-v1,secondary,1080,15,Vpx_minus_Vplan_under_Vpx,expected_coverage,B4,"(same method, selected on V)",0.3323,0.3032,0.3614,better,
+CS-v1,secondary,1080,15,Vpx_minus_Vplan_under_Vpx,cvar_outage,B4,"(same method, selected on V)",-6.2995,-6.9613,-5.6377,better,
+CS-v1,secondary,1080,15,Vpx_minus_Vplan_under_Vpx,expected_coverage,B5,"(same method, selected on V)",0.3343,0.288,0.3805,better,
+CS-v1,secondary,1080,15,Vpx_minus_Vplan_under_Vpx,cvar_outage,B5,"(same method, selected on V)",-6.1445,-6.9346,-5.3544,better,
+CS-v1,secondary,1080,15,Vpx_minus_Vplan_under_Vpx,expected_coverage,B5n,"(same method, selected on V)",0.3333,0.299,0.3676,better,
+CS-v1,secondary,1080,15,Vpx_minus_Vplan_under_Vpx,cvar_outage,B5n,"(same method, selected on V)",-6.1775,-6.7709,-5.5841,better,
+CS-v1,secondary,1080,20,Vpx,expected_coverage,B5,B3,-0.0041,-0.0079,-0.0003,worse,B3>B5n>B4>B5>B1>B0
+CS-v1,secondary,1080,20,Vpx,expected_coverage,B5n,B3,-0.0021,-0.0049,0.0006,inconclusive,B3>B5n>B4>B5>B1>B0
+CS-v1,secondary,1080,20,Vpx,cvar_outage,B5,B4,0.0815,-0.0726,0.2356,inconclusive,B4>B5>B3>B5n>B1>B0
+CS-v1,secondary,1080,20,Vpx,cvar_outage,B5n,B4,0.273,0.0922,0.4538,worse,B4>B5>B3>B5n>B1>B0
+CS-v1,secondary,1080,20,V,expected_coverage,B5,B3,-0.0008,-0.0031,0.0016,inconclusive,B3>B5n>B5>B4>B1>B0
+CS-v1,secondary,1080,20,V,expected_coverage,B5n,B3,-0.0001,-0.0019,0.0017,inconclusive,B3>B5n>B5>B4>B1>B0
+CS-v1,secondary,1080,20,V,cvar_outage,B5,B4,0.0235,-0.0996,0.1466,inconclusive,B4>B5>B3>B5n>B1>B0
+CS-v1,secondary,1080,20,V,cvar_outage,B5n,B4,0.2875,0.0369,0.5381,worse,B4>B5>B3>B5n>B1>B0
+CS-v1,secondary,1080,20,Vpx_minus_Vplan_under_Vpx,expected_coverage,B0,"(same method, selected on V)",0.4461,0.4443,0.4479,better,
+CS-v1,secondary,1080,20,Vpx_minus_Vplan_under_Vpx,cvar_outage,B0,"(same method, selected on V)",-7.5275,-7.6879,-7.3671,better,
+CS-v1,secondary,1080,20,Vpx_minus_Vplan_under_Vpx,expected_coverage,B1,"(same method, selected on V)",0.357,0.3553,0.3587,better,
+CS-v1,secondary,1080,20,Vpx_minus_Vplan_under_Vpx,cvar_outage,B1,"(same method, selected on V)",-7.5925,-7.7579,-7.4271,better,
+CS-v1,secondary,1080,20,Vpx_minus_Vplan_under_Vpx,expected_coverage,B3,"(same method, selected on V)",0.3272,0.2843,0.3701,better,
+CS-v1,secondary,1080,20,Vpx_minus_Vplan_under_Vpx,cvar_outage,B3,"(same method, selected on V)",-6.9075,-7.6144,-6.2006,better,
+CS-v1,secondary,1080,20,Vpx_minus_Vplan_under_Vpx,expected_coverage,B4,"(same method, selected on V)",0.2927,0.2389,0.3465,better,
+CS-v1,secondary,1080,20,Vpx_minus_Vplan_under_Vpx,cvar_outage,B4,"(same method, selected on V)",-6.377,-7.3043,-5.4497,better,
+CS-v1,secondary,1080,20,Vpx_minus_Vplan_under_Vpx,expected_coverage,B5,"(same method, selected on V)",0.3233,0.2873,0.3593,better,
+CS-v1,secondary,1080,20,Vpx_minus_Vplan_under_Vpx,cvar_outage,B5,"(same method, selected on V)",-6.4835,-7.1673,-5.7997,better,
+CS-v1,secondary,1080,20,Vpx_minus_Vplan_under_Vpx,expected_coverage,B5n,"(same method, selected on V)",0.3049,0.2764,0.3333,better,
+CS-v1,secondary,1080,20,Vpx_minus_Vplan_under_Vpx,cvar_outage,B5n,"(same method, selected on V)",-6.0115,-6.6443,-5.3787,better,
+CS-v1,secondary,1080,30,Vpx,expected_coverage,B5,B3,-0.0014,-0.0028,-0.0,worse,B3>B5>B5n>B4>B1>B0
+CS-v1,secondary,1080,30,Vpx,expected_coverage,B5n,B3,-0.0015,-0.0039,0.0009,inconclusive,B3>B5>B5n>B4>B1>B0
+CS-v1,secondary,1080,30,Vpx,cvar_outage,B5,B3,0.118,-0.0014,0.2374,inconclusive,B3>B4>B5>B5n>B1>B0
+CS-v1,secondary,1080,30,Vpx,cvar_outage,B5n,B3,0.3035,0.0743,0.5327,worse,B3>B4>B5>B5n>B1>B0
+CS-v1,secondary,1080,30,V,expected_coverage,B5,B3,-0.0006,-0.0014,0.0003,inconclusive,B5n>B3>B4>B5>B1>B0
+CS-v1,secondary,1080,30,V,expected_coverage,B5n,B3,0.0001,-0.0007,0.0009,inconclusive,B5n>B3>B4>B5>B1>B0
+CS-v1,secondary,1080,30,V,cvar_outage,B5,B3,0.0515,-0.0223,0.1253,inconclusive,B5n>B3>B4>B5>B1>B0
+CS-v1,secondary,1080,30,V,cvar_outage,B5n,B3,-0.005,-0.0716,0.0616,inconclusive,B5n>B3>B4>B5>B1>B0
+CS-v1,secondary,1080,30,Vpx_minus_Vplan_under_Vpx,expected_coverage,B0,"(same method, selected on V)",0.4461,0.4443,0.4479,better,
+CS-v1,secondary,1080,30,Vpx_minus_Vplan_under_Vpx,cvar_outage,B0,"(same method, selected on V)",-7.5275,-7.6879,-7.3671,better,
+CS-v1,secondary,1080,30,Vpx_minus_Vplan_under_Vpx,expected_coverage,B1,"(same method, selected on V)",0.2861,0.2849,0.2873,better,
+CS-v1,secondary,1080,30,Vpx_minus_Vplan_under_Vpx,cvar_outage,B1,"(same method, selected on V)",-6.3725,-6.4373,-6.3077,better,
+CS-v1,secondary,1080,30,Vpx_minus_Vplan_under_Vpx,expected_coverage,B3,"(same method, selected on V)",0.2448,0.208,0.2817,better,
+CS-v1,secondary,1080,30,Vpx_minus_Vplan_under_Vpx,cvar_outage,B3,"(same method, selected on V)",-6.4535,-7.0458,-5.8612,better,
+CS-v1,secondary,1080,30,Vpx_minus_Vplan_under_Vpx,expected_coverage,B4,"(same method, selected on V)",0.2675,0.218,0.317,better,
+CS-v1,secondary,1080,30,Vpx_minus_Vplan_under_Vpx,cvar_outage,B4,"(same method, selected on V)",-6.454,-7.2579,-5.6501,better,
+CS-v1,secondary,1080,30,Vpx_minus_Vplan_under_Vpx,expected_coverage,B5,"(same method, selected on V)",0.2776,0.2342,0.321,better,
+CS-v1,secondary,1080,30,Vpx_minus_Vplan_under_Vpx,cvar_outage,B5,"(same method, selected on V)",-6.3895,-7.1413,-5.6377,better,
+CS-v1,secondary,1080,30,Vpx_minus_Vplan_under_Vpx,expected_coverage,B5n,"(same method, selected on V)",0.2328,0.1847,0.2809,better,
+CS-v1,secondary,1080,30,Vpx_minus_Vplan_under_Vpx,cvar_outage,B5n,"(same method, selected on V)",-5.5135,-6.3197,-4.7073,better,
+CS-v2,SUPERSEDED (D19),480,10,Vpx,expected_coverage,B5,B3,-0.0142,-0.0292,0.0009,inconclusive,B3>B5n>B4>B5>B0>B1
+CS-v2,SUPERSEDED (D19),480,10,Vpx,expected_coverage,B5n,B3,-0.004,-0.01,0.002,inconclusive,B3>B5n>B4>B5>B0>B1
+CS-v2,SUPERSEDED (D19),480,10,Vpx,cvar_outage,B5,B4,0.085,-0.0465,0.2165,inconclusive,B5n>B4>B3>B5>B0>B1
+CS-v2,SUPERSEDED (D19),480,10,Vpx,cvar_outage,B5n,B4,-0.0045,-0.0373,0.0283,inconclusive,B5n>B4>B3>B5>B0>B1
+CS-v2,SUPERSEDED (D19),480,10,V,expected_coverage,B5,B3,-0.0359,-0.0527,-0.0192,worse,B3>B4>B1>B5n>B5>B0
+CS-v2,SUPERSEDED (D19),480,10,V,expected_coverage,B5n,B3,-0.0185,-0.0275,-0.0095,worse,B3>B4>B1>B5n>B5>B0
+CS-v2,SUPERSEDED (D19),480,10,V,cvar_outage,B5,B4,-0.0015,-0.261,0.258,inconclusive,B5n>B5>B4>B3>B1>B0
+CS-v2,SUPERSEDED (D19),480,10,V,cvar_outage,B5n,B4,-0.2035,-0.5133,0.1063,inconclusive,B5n>B5>B4>B3>B1>B0
+CS-v2,SUPERSEDED (D19),480,10,Vpx_minus_Vplan_under_Vpx,expected_coverage,B0,"(same method, selected on V)",0.4791,0.4767,0.4814,better,
+CS-v2,SUPERSEDED (D19),480,10,Vpx_minus_Vplan_under_Vpx,cvar_outage,B0,"(same method, selected on V)",-6.3745,-6.4607,-6.2883,better,
+CS-v2,SUPERSEDED (D19),480,10,Vpx_minus_Vplan_under_Vpx,expected_coverage,B1,"(same method, selected on V)",0.432,0.4294,0.4346,better,
+CS-v2,SUPERSEDED (D19),480,10,Vpx_minus_Vplan_under_Vpx,cvar_outage,B1,"(same method, selected on V)",-5.4915,-5.5977,-5.3853,better,
+CS-v2,SUPERSEDED (D19),480,10,Vpx_minus_Vplan_under_Vpx,expected_coverage,B3,"(same method, selected on V)",0.4464,0.3904,0.5023,better,
+CS-v2,SUPERSEDED (D19),480,10,Vpx_minus_Vplan_under_Vpx,cvar_outage,B3,"(same method, selected on V)",-6.316,-7.1757,-5.4563,better,
+CS-v2,SUPERSEDED (D19),480,10,Vpx_minus_Vplan_under_Vpx,expected_coverage,B4,"(same method, selected on V)",0.4148,0.3706,0.459,better,
+CS-v2,SUPERSEDED (D19),480,10,Vpx_minus_Vplan_under_Vpx,cvar_outage,B4,"(same method, selected on V)",-5.7115,-6.251,-5.172,better,
+CS-v2,SUPERSEDED (D19),480,10,Vpx_minus_Vplan_under_Vpx,expected_coverage,B5,"(same method, selected on V)",0.3876,0.3284,0.4468,better,
+CS-v2,SUPERSEDED (D19),480,10,Vpx_minus_Vplan_under_Vpx,cvar_outage,B5,"(same method, selected on V)",-5.3575,-6.2078,-4.5072,better,
+CS-v2,SUPERSEDED (D19),480,10,Vpx_minus_Vplan_under_Vpx,expected_coverage,B5n,"(same method, selected on V)",0.3629,0.3229,0.403,better,
+CS-v2,SUPERSEDED (D19),480,10,Vpx_minus_Vplan_under_Vpx,cvar_outage,B5n,"(same method, selected on V)",-5.0465,-5.5605,-4.5325,better,
+CS-v2,SUPERSEDED (D19),480,15,Vpx,expected_coverage,B5,B3,-0.0033,-0.0066,0.0,inconclusive,B3>B5n>B4>B5>B1>B0
+CS-v2,SUPERSEDED (D19),480,15,Vpx,expected_coverage,B5n,B3,-0.0005,-0.0031,0.0021,inconclusive,B3>B5n>B4>B5>B1>B0
+CS-v2,SUPERSEDED (D19),480,15,Vpx,cvar_outage,B5,B1,0.195,-0.0728,0.4628,inconclusive,B1>B5n>B3>B4>B5>B0
+CS-v2,SUPERSEDED (D19),480,15,Vpx,cvar_outage,B5n,B1,0.0285,-0.1653,0.2223,inconclusive,B1>B5n>B3>B4>B5>B0
+CS-v2,SUPERSEDED (D19),480,15,V,expected_coverage,B5,B3,-0.0028,-0.0063,0.0007,inconclusive,B3>B4>B5>B5n>B1>B0
+CS-v2,SUPERSEDED (D19),480,15,V,expected_coverage,B5n,B3,-0.0048,-0.0071,-0.0024,worse,B3>B4>B5>B5n>B1>B0
+CS-v2,SUPERSEDED (D19),480,15,V,cvar_outage,B5,B4,-0.117,-0.3731,0.1391,inconclusive,B5>B4>B3>B5n>B1>B0
+CS-v2,SUPERSEDED (D19),480,15,V,cvar_outage,B5n,B4,0.197,-0.0122,0.4062,inconclusive,B5>B4>B3>B5n>B1>B0
+CS-v2,SUPERSEDED (D19),480,15,Vpx_minus_Vplan_under_Vpx,expected_coverage,B0,"(same method, selected on V)",0.5406,0.5379,0.5433,better,
+CS-v2,SUPERSEDED (D19),480,15,Vpx_minus_Vplan_under_Vpx,cvar_outage,B0,"(same method, selected on V)",-7.652,-7.748,-7.556,better,
+CS-v2,SUPERSEDED (D19),480,15,Vpx_minus_Vplan_under_Vpx,expected_coverage,B1,"(same method, selected on V)",0.4264,0.4247,0.428,better,
+CS-v2,SUPERSEDED (D19),480,15,Vpx_minus_Vplan_under_Vpx,cvar_outage,B1,"(same method, selected on V)",-7.0655,-7.1339,-6.9971,better,
+CS-v2,SUPERSEDED (D19),480,15,Vpx_minus_Vplan_under_Vpx,expected_coverage,B3,"(same method, selected on V)",0.438,0.3821,0.494,better,
+CS-v2,SUPERSEDED (D19),480,15,Vpx_minus_Vplan_under_Vpx,cvar_outage,B3,"(same method, selected on V)",-7.0915,-7.999,-6.184,better,
+CS-v2,SUPERSEDED (D19),480,15,Vpx_minus_Vplan_under_Vpx,expected_coverage,B4,"(same method, selected on V)",0.4105,0.3745,0.4466,better,
+CS-v2,SUPERSEDED (D19),480,15,Vpx_minus_Vplan_under_Vpx,cvar_outage,B4,"(same method, selected on V)",-6.6385,-7.0495,-6.2275,better,
+CS-v2,SUPERSEDED (D19),480,15,Vpx_minus_Vplan_under_Vpx,expected_coverage,B5,"(same method, selected on V)",0.3884,0.3471,0.4297,better,
+CS-v2,SUPERSEDED (D19),480,15,Vpx_minus_Vplan_under_Vpx,cvar_outage,B5,"(same method, selected on V)",-6.2255,-7.0168,-5.4342,better,
+CS-v2,SUPERSEDED (D19),480,15,Vpx_minus_Vplan_under_Vpx,expected_coverage,B5n,"(same method, selected on V)",0.3862,0.3531,0.4194,better,
+CS-v2,SUPERSEDED (D19),480,15,Vpx_minus_Vplan_under_Vpx,cvar_outage,B5n,"(same method, selected on V)",-6.4145,-6.7695,-6.0595,better,
+CS-v2,SUPERSEDED (D19),480,20,Vpx,expected_coverage,B5,B1,-0.0044,-0.0088,0.0001,inconclusive,B1>B5n>B3>B5>B4>B0
+CS-v2,SUPERSEDED (D19),480,20,Vpx,expected_coverage,B5n,B1,-0.0013,-0.0028,0.0002,inconclusive,B1>B5n>B3>B5>B4>B0
+CS-v2,SUPERSEDED (D19),480,20,Vpx,cvar_outage,B5,B1,0.4355,0.1667,0.7043,worse,B1>B5n>B4>B3>B5>B0
+CS-v2,SUPERSEDED (D19),480,20,Vpx,cvar_outage,B5n,B1,0.2925,0.1831,0.4019,worse,B1>B5n>B4>B3>B5>B0
+CS-v2,SUPERSEDED (D19),480,20,V,expected_coverage,B5,B3,-0.0023,-0.005,0.0003,inconclusive,B3>B1>B5>B4>B5n>B0
+CS-v2,SUPERSEDED (D19),480,20,V,expected_coverage,B5n,B3,-0.0036,-0.0057,-0.0015,worse,B3>B1>B5>B4>B5n>B0
+CS-v2,SUPERSEDED (D19),480,20,V,cvar_outage,B5,B3,0.1025,-0.032,0.237,inconclusive,B3>B5>B4>B1>B5n>B0
+CS-v2,SUPERSEDED (D19),480,20,V,cvar_outage,B5n,B3,0.3925,0.1525,0.6325,worse,B3>B5>B4>B1>B5n>B0
+CS-v2,SUPERSEDED (D19),480,20,Vpx_minus_Vplan_under_Vpx,expected_coverage,B0,"(same method, selected on V)",0.5406,0.5379,0.5433,better,
+CS-v2,SUPERSEDED (D19),480,20,Vpx_minus_Vplan_under_Vpx,cvar_outage,B0,"(same method, selected on V)",-7.652,-7.748,-7.556,better,
+CS-v2,SUPERSEDED (D19),480,20,Vpx_minus_Vplan_under_Vpx,expected_coverage,B1,"(same method, selected on V)",0.3817,0.3808,0.3826,better,
+CS-v2,SUPERSEDED (D19),480,20,Vpx_minus_Vplan_under_Vpx,cvar_outage,B1,"(same method, selected on V)",-6.571,-6.6736,-6.4684,better,
+CS-v2,SUPERSEDED (D19),480,20,Vpx_minus_Vplan_under_Vpx,expected_coverage,B3,"(same method, selected on V)",0.3776,0.3357,0.4195,better,
+CS-v2,SUPERSEDED (D19),480,20,Vpx_minus_Vplan_under_Vpx,cvar_outage,B3,"(same method, selected on V)",-6.38,-7.1482,-5.6118,better,
+CS-v2,SUPERSEDED (D19),480,20,Vpx_minus_Vplan_under_Vpx,expected_coverage,B4,"(same method, selected on V)",0.371,0.3371,0.4049,better,
+CS-v2,SUPERSEDED (D19),480,20,Vpx_minus_Vplan_under_Vpx,cvar_outage,B4,"(same method, selected on V)",-6.346,-6.6679,-6.0241,better,
+CS-v2,SUPERSEDED (D19),480,20,Vpx_minus_Vplan_under_Vpx,expected_coverage,B5,"(same method, selected on V)",0.338,0.3134,0.3627,better,
+CS-v2,SUPERSEDED (D19),480,20,Vpx_minus_Vplan_under_Vpx,cvar_outage,B5,"(same method, selected on V)",-5.895,-6.3877,-5.4023,better,
+CS-v2,SUPERSEDED (D19),480,20,Vpx_minus_Vplan_under_Vpx,expected_coverage,B5n,"(same method, selected on V)",0.3525,0.3114,0.3935,better,
+CS-v2,SUPERSEDED (D19),480,20,Vpx_minus_Vplan_under_Vpx,cvar_outage,B5n,"(same method, selected on V)",-6.281,-6.7908,-5.7712,better,
+CS-v2,SUPERSEDED (D19),480,30,Vpx,expected_coverage,B5,B1,-0.0031,-0.007,0.0009,inconclusive,B1>B5n>B3>B5>B4>B0
+CS-v2,SUPERSEDED (D19),480,30,Vpx,expected_coverage,B5n,B1,-0.0024,-0.0065,0.0017,inconclusive,B1>B5n>B3>B5>B4>B0
+CS-v2,SUPERSEDED (D19),480,30,Vpx,cvar_outage,B5,B1,0.238,-0.0185,0.4945,inconclusive,B1>B5n>B5>B3>B4>B0
+CS-v2,SUPERSEDED (D19),480,30,Vpx,cvar_outage,B5n,B1,0.1915,-0.0891,0.4721,inconclusive,B1>B5n>B5>B3>B4>B0
+CS-v2,SUPERSEDED (D19),480,30,V,expected_coverage,B5,B3,-0.0,-0.0003,0.0003,inconclusive,B5n>B3>B5>B4>B1>B0
+CS-v2,SUPERSEDED (D19),480,30,V,expected_coverage,B5n,B3,0.0001,-0.0003,0.0005,inconclusive,B5n>B3>B5>B4>B1>B0
+CS-v2,SUPERSEDED (D19),480,30,V,cvar_outage,B5,B3,0.0045,-0.0389,0.0479,inconclusive,B5n>B3>B5>B4>B1>B0
+CS-v2,SUPERSEDED (D19),480,30,V,cvar_outage,B5n,B3,-0.0105,-0.0591,0.0381,inconclusive,B5n>B3>B5>B4>B1>B0
+CS-v2,SUPERSEDED (D19),480,30,Vpx_minus_Vplan_under_Vpx,expected_coverage,B0,"(same method, selected on V)",0.5406,0.5379,0.5433,better,
+CS-v2,SUPERSEDED (D19),480,30,Vpx_minus_Vplan_under_Vpx,cvar_outage,B0,"(same method, selected on V)",-7.652,-7.748,-7.556,better,
+CS-v2,SUPERSEDED (D19),480,30,Vpx_minus_Vplan_under_Vpx,expected_coverage,B1,"(same method, selected on V)",0.3428,0.3412,0.3444,better,
+CS-v2,SUPERSEDED (D19),480,30,Vpx_minus_Vplan_under_Vpx,cvar_outage,B1,"(same method, selected on V)",-6.439,-6.5493,-6.3287,better,
+CS-v2,SUPERSEDED (D19),480,30,Vpx_minus_Vplan_under_Vpx,expected_coverage,B3,"(same method, selected on V)",0.2756,0.2442,0.3069,better,
+CS-v2,SUPERSEDED (D19),480,30,Vpx_minus_Vplan_under_Vpx,cvar_outage,B3,"(same method, selected on V)",-5.1675,-5.6877,-4.6473,better,
+CS-v2,SUPERSEDED (D19),480,30,Vpx_minus_Vplan_under_Vpx,expected_coverage,B4,"(same method, selected on V)",0.281,0.2355,0.3264,better,
+CS-v2,SUPERSEDED (D19),480,30,Vpx_minus_Vplan_under_Vpx,cvar_outage,B4,"(same method, selected on V)",-5.3975,-5.9808,-4.8142,better,
+CS-v2,SUPERSEDED (D19),480,30,Vpx_minus_Vplan_under_Vpx,expected_coverage,B5,"(same method, selected on V)",0.2613,0.2433,0.2792,better,
+CS-v2,SUPERSEDED (D19),480,30,Vpx_minus_Vplan_under_Vpx,cvar_outage,B5,"(same method, selected on V)",-5.226,-5.63,-4.822,better,
+CS-v2,SUPERSEDED (D19),480,30,Vpx_minus_Vplan_under_Vpx,expected_coverage,B5n,"(same method, selected on V)",0.2585,0.2241,0.2929,better,
+CS-v2,SUPERSEDED (D19),480,30,Vpx_minus_Vplan_under_Vpx,cvar_outage,B5n,"(same method, selected on V)",-4.9365,-5.3251,-4.5479,better,
+CS-v2,SUPERSEDED (D19),1080,10,Vpx,expected_coverage,B5,B3,-0.0214,-0.0274,-0.0154,worse,B3>B4>B5n>B5>B0>B1
+CS-v2,SUPERSEDED (D19),1080,10,Vpx,expected_coverage,B5n,B3,-0.0115,-0.0178,-0.0051,worse,B3>B4>B5n>B5>B0>B1
+CS-v2,SUPERSEDED (D19),1080,10,Vpx,cvar_outage,B5,B4,-0.0505,-0.4467,0.3457,inconclusive,B5>B5n>B4>B3>B0>B1
+CS-v2,SUPERSEDED (D19),1080,10,Vpx,cvar_outage,B5n,B4,-0.0415,-0.1453,0.0623,inconclusive,B5>B5n>B4>B3>B0>B1
+CS-v2,SUPERSEDED (D19),1080,10,V,expected_coverage,B5,B3,-0.0359,-0.0527,-0.0192,worse,B3>B4>B1>B5n>B5>B0
+CS-v2,SUPERSEDED (D19),1080,10,V,expected_coverage,B5n,B3,-0.0185,-0.0275,-0.0095,worse,B3>B4>B1>B5n>B5>B0
+CS-v2,SUPERSEDED (D19),1080,10,V,cvar_outage,B5,B4,-0.0015,-0.261,0.258,inconclusive,B5n>B5>B4>B3>B1>B0
+CS-v2,SUPERSEDED (D19),1080,10,V,cvar_outage,B5n,B4,-0.2035,-0.5133,0.1063,inconclusive,B5n>B5>B4>B3>B1>B0
+CS-v2,SUPERSEDED (D19),1080,10,Vpx_minus_Vplan_under_Vpx,expected_coverage,B0,"(same method, selected on V)",0.187,0.1855,0.1885,better,
+CS-v2,SUPERSEDED (D19),1080,10,Vpx_minus_Vplan_under_Vpx,cvar_outage,B0,"(same method, selected on V)",-3.656,-3.7569,-3.5551,better,
+CS-v2,SUPERSEDED (D19),1080,10,Vpx_minus_Vplan_under_Vpx,expected_coverage,B1,"(same method, selected on V)",0.1748,0.173,0.1766,better,
+CS-v2,SUPERSEDED (D19),1080,10,Vpx_minus_Vplan_under_Vpx,cvar_outage,B1,"(same method, selected on V)",-2.7125,-2.8416,-2.5834,better,
+CS-v2,SUPERSEDED (D19),1080,10,Vpx_minus_Vplan_under_Vpx,expected_coverage,B3,"(same method, selected on V)",0.232,0.1952,0.2688,better,
+CS-v2,SUPERSEDED (D19),1080,10,Vpx_minus_Vplan_under_Vpx,cvar_outage,B3,"(same method, selected on V)",-4.677,-5.6806,-3.6734,better,
+CS-v2,SUPERSEDED (D19),1080,10,Vpx_minus_Vplan_under_Vpx,expected_coverage,B4,"(same method, selected on V)",0.2146,0.1608,0.2684,better,
+CS-v2,SUPERSEDED (D19),1080,10,Vpx_minus_Vplan_under_Vpx,cvar_outage,B4,"(same method, selected on V)",-3.9995,-5.0581,-2.9409,better,
+CS-v2,SUPERSEDED (D19),1080,10,Vpx_minus_Vplan_under_Vpx,expected_coverage,B5,"(same method, selected on V)",0.2153,0.1771,0.2535,better,
+CS-v2,SUPERSEDED (D19),1080,10,Vpx_minus_Vplan_under_Vpx,cvar_outage,B5,"(same method, selected on V)",-4.2055,-5.0408,-3.3702,better,
+CS-v2,SUPERSEDED (D19),1080,10,Vpx_minus_Vplan_under_Vpx,expected_coverage,B5n,"(same method, selected on V)",0.184,0.1491,0.2188,better,
+CS-v2,SUPERSEDED (D19),1080,10,Vpx_minus_Vplan_under_Vpx,cvar_outage,B5n,"(same method, selected on V)",-3.5495,-4.4524,-2.6466,better,
+CS-v2,SUPERSEDED (D19),1080,15,Vpx,expected_coverage,B5,B3,-0.0049,-0.0116,0.0019,inconclusive,B3>B5n>B4>B5>B1>B0
+CS-v2,SUPERSEDED (D19),1080,15,Vpx,expected_coverage,B5n,B3,-0.0004,-0.0035,0.0027,inconclusive,B3>B5n>B4>B5>B1>B0
+CS-v2,SUPERSEDED (D19),1080,15,Vpx,cvar_outage,B5,B4,0.0595,-0.1455,0.2645,inconclusive,B5n>B4>B5>B3>B1>B0
+CS-v2,SUPERSEDED (D19),1080,15,Vpx,cvar_outage,B5n,B4,-0.018,-0.2938,0.2578,inconclusive,B5n>B4>B5>B3>B1>B0
+CS-v2,SUPERSEDED (D19),1080,15,V,expected_coverage,B5,B3,-0.0028,-0.0063,0.0007,inconclusive,B3>B4>B5>B5n>B1>B0
+CS-v2,SUPERSEDED (D19),1080,15,V,expected_coverage,B5n,B3,-0.0048,-0.0071,-0.0024,worse,B3>B4>B5>B5n>B1>B0
+CS-v2,SUPERSEDED (D19),1080,15,V,cvar_outage,B5,B4,-0.117,-0.3731,0.1391,inconclusive,B5>B4>B3>B5n>B1>B0
+CS-v2,SUPERSEDED (D19),1080,15,V,cvar_outage,B5n,B4,0.197,-0.0122,0.4062,inconclusive,B5>B4>B3>B5n>B1>B0
+CS-v2,SUPERSEDED (D19),1080,15,Vpx_minus_Vplan_under_Vpx,expected_coverage,B0,"(same method, selected on V)",0.2423,0.2405,0.2441,better,
+CS-v2,SUPERSEDED (D19),1080,15,Vpx_minus_Vplan_under_Vpx,cvar_outage,B0,"(same method, selected on V)",-4.6865,-4.785,-4.588,better,
+CS-v2,SUPERSEDED (D19),1080,15,Vpx_minus_Vplan_under_Vpx,expected_coverage,B1,"(same method, selected on V)",0.2602,0.2575,0.2629,better,
+CS-v2,SUPERSEDED (D19),1080,15,Vpx_minus_Vplan_under_Vpx,cvar_outage,B1,"(same method, selected on V)",-5.3035,-5.4682,-5.1388,better,
+CS-v2,SUPERSEDED (D19),1080,15,Vpx_minus_Vplan_under_Vpx,expected_coverage,B3,"(same method, selected on V)",0.2876,0.2371,0.3382,better,
+CS-v2,SUPERSEDED (D19),1080,15,Vpx_minus_Vplan_under_Vpx,cvar_outage,B3,"(same method, selected on V)",-5.5965,-6.7085,-4.4845,better,
+CS-v2,SUPERSEDED (D19),1080,15,Vpx_minus_Vplan_under_Vpx,expected_coverage,B4,"(same method, selected on V)",0.2701,0.235,0.3052,better,
+CS-v2,SUPERSEDED (D19),1080,15,Vpx_minus_Vplan_under_Vpx,cvar_outage,B4,"(same method, selected on V)",-5.281,-5.9364,-4.6256,better,
+CS-v2,SUPERSEDED (D19),1080,15,Vpx_minus_Vplan_under_Vpx,expected_coverage,B5,"(same method, selected on V)",0.2708,0.2355,0.3062,better,
+CS-v2,SUPERSEDED (D19),1080,15,Vpx_minus_Vplan_under_Vpx,cvar_outage,B5,"(same method, selected on V)",-5.207,-5.9892,-4.4248,better,
+CS-v2,SUPERSEDED (D19),1080,15,Vpx_minus_Vplan_under_Vpx,expected_coverage,B5n,"(same method, selected on V)",0.2525,0.2124,0.2925,better,
+CS-v2,SUPERSEDED (D19),1080,15,Vpx_minus_Vplan_under_Vpx,cvar_outage,B5n,"(same method, selected on V)",-5.039,-6.0323,-4.0457,better,
+CS-v2,SUPERSEDED (D19),1080,20,Vpx,expected_coverage,B5,B3,0.0015,-0.0023,0.0052,inconclusive,B5>B5n>B3>B4>B1>B0
+CS-v2,SUPERSEDED (D19),1080,20,Vpx,expected_coverage,B5n,B3,0.0003,-0.0037,0.0042,inconclusive,B5>B5n>B3>B4>B1>B0
+CS-v2,SUPERSEDED (D19),1080,20,Vpx,cvar_outage,B5,B4,-0.173,-0.2907,-0.0553,better,B5>B5n>B4>B3>B1>B0
+CS-v2,SUPERSEDED (D19),1080,20,Vpx,cvar_outage,B5n,B4,-0.1355,-0.3096,0.0386,inconclusive,B5>B5n>B4>B3>B1>B0
+CS-v2,SUPERSEDED (D19),1080,20,V,expected_coverage,B5,B3,-0.0023,-0.005,0.0003,inconclusive,B3>B1>B5>B4>B5n>B0
+CS-v2,SUPERSEDED (D19),1080,20,V,expected_coverage,B5n,B3,-0.0036,-0.0057,-0.0015,worse,B3>B1>B5>B4>B5n>B0
+CS-v2,SUPERSEDED (D19),1080,20,V,cvar_outage,B5,B3,0.1025,-0.032,0.237,inconclusive,B3>B5>B4>B1>B5n>B0
+CS-v2,SUPERSEDED (D19),1080,20,V,cvar_outage,B5n,B3,0.3925,0.1525,0.6325,worse,B3>B5>B4>B1>B5n>B0
+CS-v2,SUPERSEDED (D19),1080,20,Vpx_minus_Vplan_under_Vpx,expected_coverage,B0,"(same method, selected on V)",0.2423,0.2405,0.2441,better,
+CS-v2,SUPERSEDED (D19),1080,20,Vpx_minus_Vplan_under_Vpx,cvar_outage,B0,"(same method, selected on V)",-4.6865,-4.785,-4.588,better,
+CS-v2,SUPERSEDED (D19),1080,20,Vpx_minus_Vplan_under_Vpx,expected_coverage,B1,"(same method, selected on V)",0.2014,0.1993,0.2035,better,
+CS-v2,SUPERSEDED (D19),1080,20,Vpx_minus_Vplan_under_Vpx,cvar_outage,B1,"(same method, selected on V)",-4.128,-4.3183,-3.9377,better,
+CS-v2,SUPERSEDED (D19),1080,20,Vpx_minus_Vplan_under_Vpx,expected_coverage,B3,"(same method, selected on V)",0.2583,0.2111,0.3054,better,
+CS-v2,SUPERSEDED (D19),1080,20,Vpx_minus_Vplan_under_Vpx,cvar_outage,B3,"(same method, selected on V)",-5.35,-6.3942,-4.3058,better,
+CS-v2,SUPERSEDED (D19),1080,20,Vpx_minus_Vplan_under_Vpx,expected_coverage,B4,"(same method, selected on V)",0.2467,0.2153,0.2781,better,
+CS-v2,SUPERSEDED (D19),1080,20,Vpx_minus_Vplan_under_Vpx,cvar_outage,B4,"(same method, selected on V)",-5.1365,-5.8454,-4.4276,better,
+CS-v2,SUPERSEDED (D19),1080,20,Vpx_minus_Vplan_under_Vpx,expected_coverage,B5,"(same method, selected on V)",0.2411,0.2107,0.2715,better,
+CS-v2,SUPERSEDED (D19),1080,20,Vpx_minus_Vplan_under_Vpx,cvar_outage,B5,"(same method, selected on V)",-5.2215,-5.8852,-4.5578,better,
+CS-v2,SUPERSEDED (D19),1080,20,Vpx_minus_Vplan_under_Vpx,expected_coverage,B5n,"(same method, selected on V)",0.2394,0.2167,0.262,better,
+CS-v2,SUPERSEDED (D19),1080,20,Vpx_minus_Vplan_under_Vpx,cvar_outage,B5n,"(same method, selected on V)",-5.3545,-5.9522,-4.7568,better,
+CS-v2,SUPERSEDED (D19),1080,30,Vpx,expected_coverage,B5,B3,-0.0002,-0.0022,0.0018,inconclusive,B3>B5>B5n>B4>B1>B0
+CS-v2,SUPERSEDED (D19),1080,30,Vpx,expected_coverage,B5n,B3,-0.0002,-0.0035,0.0031,inconclusive,B3>B5>B5n>B4>B1>B0
+CS-v2,SUPERSEDED (D19),1080,30,Vpx,cvar_outage,B5,B3,-0.0355,-0.2153,0.1443,inconclusive,B5n>B5>B3>B4>B1>B0
+CS-v2,SUPERSEDED (D19),1080,30,Vpx,cvar_outage,B5n,B3,-0.0605,-0.2966,0.1756,inconclusive,B5n>B5>B3>B4>B1>B0
+CS-v2,SUPERSEDED (D19),1080,30,V,expected_coverage,B5,B3,-0.0,-0.0003,0.0003,inconclusive,B5n>B3>B5>B4>B1>B0
+CS-v2,SUPERSEDED (D19),1080,30,V,expected_coverage,B5n,B3,0.0001,-0.0003,0.0005,inconclusive,B5n>B3>B5>B4>B1>B0
+CS-v2,SUPERSEDED (D19),1080,30,V,cvar_outage,B5,B3,0.0045,-0.0389,0.0479,inconclusive,B5n>B3>B5>B4>B1>B0
+CS-v2,SUPERSEDED (D19),1080,30,V,cvar_outage,B5n,B3,-0.0105,-0.0591,0.0381,inconclusive,B5n>B3>B5>B4>B1>B0
+CS-v2,SUPERSEDED (D19),1080,30,Vpx_minus_Vplan_under_Vpx,expected_coverage,B0,"(same method, selected on V)",0.2423,0.2405,0.2441,better,
+CS-v2,SUPERSEDED (D19),1080,30,Vpx_minus_Vplan_under_Vpx,cvar_outage,B0,"(same method, selected on V)",-4.6865,-4.785,-4.588,better,
+CS-v2,SUPERSEDED (D19),1080,30,Vpx_minus_Vplan_under_Vpx,expected_coverage,B1,"(same method, selected on V)",0.1934,0.1918,0.1949,better,
+CS-v2,SUPERSEDED (D19),1080,30,Vpx_minus_Vplan_under_Vpx,cvar_outage,B1,"(same method, selected on V)",-4.7765,-4.9608,-4.5922,better,
+CS-v2,SUPERSEDED (D19),1080,30,Vpx_minus_Vplan_under_Vpx,expected_coverage,B3,"(same method, selected on V)",0.1955,0.1713,0.2197,better,
+CS-v2,SUPERSEDED (D19),1080,30,Vpx_minus_Vplan_under_Vpx,cvar_outage,B3,"(same method, selected on V)",-4.574,-5.0402,-4.1078,better,
+CS-v2,SUPERSEDED (D19),1080,30,Vpx_minus_Vplan_under_Vpx,expected_coverage,B4,"(same method, selected on V)",0.1888,0.1574,0.2201,better,
+CS-v2,SUPERSEDED (D19),1080,30,Vpx_minus_Vplan_under_Vpx,cvar_outage,B4,"(same method, selected on V)",-4.6975,-5.4179,-3.9771,better,
+CS-v2,SUPERSEDED (D19),1080,30,Vpx_minus_Vplan_under_Vpx,expected_coverage,B5,"(same method, selected on V)",0.1814,0.1641,0.1988,better,
+CS-v2,SUPERSEDED (D19),1080,30,Vpx_minus_Vplan_under_Vpx,cvar_outage,B5,"(same method, selected on V)",-4.4975,-5.1877,-3.8073,better,
+CS-v2,SUPERSEDED (D19),1080,30,Vpx_minus_Vplan_under_Vpx,expected_coverage,B5n,"(same method, selected on V)",0.1796,0.1516,0.2075,better,
+CS-v2,SUPERSEDED (D19),1080,30,Vpx_minus_Vplan_under_Vpx,cvar_outage,B5n,"(same method, selected on V)",-4.369,-5.0933,-3.6447,better,
+CS-v3,primary,480,10,Vpx,expected_coverage,B5,B3,-0.0524,-0.0644,-0.0405,worse,B3>B0>B1>B4>B5n>B5
+CS-v3,primary,480,10,Vpx,expected_coverage,B5n,B3,-0.034,-0.0409,-0.0272,worse,B3>B0>B1>B4>B5n>B5
+CS-v3,primary,480,10,Vpx,cvar_outage,B5,B4,-0.1115,-0.3694,0.1464,inconclusive,B5n>B5>B4>B3>B0>B1
+CS-v3,primary,480,10,Vpx,cvar_outage,B5n,B4,-0.1855,-0.4111,0.0401,inconclusive,B5n>B5>B4>B3>B0>B1
+CS-v3,primary,480,10,V,expected_coverage,B5,B3,-0.0253,-0.036,-0.0146,worse,B3>B4>B5n>B5>B1>B0
+CS-v3,primary,480,10,V,expected_coverage,B5n,B3,-0.009,-0.0184,0.0004,inconclusive,B3>B4>B5n>B5>B1>B0
+CS-v3,primary,480,10,V,cvar_outage,B5,B4,0.082,-0.2023,0.3663,inconclusive,B4>B3>B5>B5n>B1>B0
+CS-v3,primary,480,10,V,cvar_outage,B5n,B4,0.227,-0.2228,0.6768,inconclusive,B4>B3>B5>B5n>B1>B0
+CS-v3,primary,480,10,Vpx_minus_Vplan_under_Vpx,expected_coverage,B0,"(same method, selected on V)",0.4889,0.4857,0.4921,better,
+CS-v3,primary,480,10,Vpx_minus_Vplan_under_Vpx,cvar_outage,B0,"(same method, selected on V)",-7.406,-7.5918,-7.2202,better,
+CS-v3,primary,480,10,Vpx_minus_Vplan_under_Vpx,expected_coverage,B1,"(same method, selected on V)",0.4108,0.4077,0.4139,better,
+CS-v3,primary,480,10,Vpx_minus_Vplan_under_Vpx,cvar_outage,B1,"(same method, selected on V)",-6.1745,-6.3446,-6.0044,better,
+CS-v3,primary,480,10,Vpx_minus_Vplan_under_Vpx,expected_coverage,B3,"(same method, selected on V)",0.4062,0.3641,0.4482,better,
+CS-v3,primary,480,10,Vpx_minus_Vplan_under_Vpx,cvar_outage,B3,"(same method, selected on V)",-6.5745,-7.1968,-5.9522,better,
+CS-v3,primary,480,10,Vpx_minus_Vplan_under_Vpx,expected_coverage,B4,"(same method, selected on V)",0.3833,0.3506,0.416,better,
+CS-v3,primary,480,10,Vpx_minus_Vplan_under_Vpx,cvar_outage,B4,"(same method, selected on V)",-6.477,-7.1827,-5.7713,better,
+CS-v3,primary,480,10,Vpx_minus_Vplan_under_Vpx,expected_coverage,B5,"(same method, selected on V)",0.3556,0.3081,0.4031,better,
+CS-v3,primary,480,10,Vpx_minus_Vplan_under_Vpx,cvar_outage,B5,"(same method, selected on V)",-6.7585,-7.5764,-5.9406,better,
+CS-v3,primary,480,10,Vpx_minus_Vplan_under_Vpx,expected_coverage,B5n,"(same method, selected on V)",0.3849,0.3456,0.4242,better,
+CS-v3,primary,480,10,Vpx_minus_Vplan_under_Vpx,cvar_outage,B5n,"(same method, selected on V)",-7.1445,-7.7308,-6.5582,better,
+CS-v3,primary,480,15,Vpx,expected_coverage,B5,B3,-0.0077,-0.0139,-0.0015,worse,B3>B5n>B4>B5>B1>B0
+CS-v3,primary,480,15,Vpx,expected_coverage,B5n,B3,-0.0056,-0.0132,0.0019,inconclusive,B3>B5n>B4>B5>B1>B0
+CS-v3,primary,480,15,Vpx,cvar_outage,B5,B3,-0.008,-0.2966,0.2806,inconclusive,B5n>B5>B3>B4>B1>B0
+CS-v3,primary,480,15,Vpx,cvar_outage,B5n,B3,-0.0595,-0.3028,0.1838,inconclusive,B5n>B5>B3>B4>B1>B0
+CS-v3,primary,480,15,V,expected_coverage,B5,B3,-0.0071,-0.0105,-0.0037,worse,B3>B5n>B4>B5>B1>B0
+CS-v3,primary,480,15,V,expected_coverage,B5n,B3,-0.003,-0.0065,0.0006,inconclusive,B3>B5n>B4>B5>B1>B0
+CS-v3,primary,480,15,V,cvar_outage,B5,B3,0.3085,-0.0449,0.6619,inconclusive,B3>B4>B5n>B5>B1>B0
+CS-v3,primary,480,15,V,cvar_outage,B5n,B3,0.2845,-0.0155,0.5845,inconclusive,B3>B4>B5n>B5>B1>B0
+CS-v3,primary,480,15,Vpx_minus_Vplan_under_Vpx,expected_coverage,B0,"(same method, selected on V)",0.5278,0.5245,0.5311,better,
+CS-v3,primary,480,15,Vpx_minus_Vplan_under_Vpx,cvar_outage,B0,"(same method, selected on V)",-7.9415,-8.1446,-7.7384,better,
+CS-v3,primary,480,15,Vpx_minus_Vplan_under_Vpx,expected_coverage,B1,"(same method, selected on V)",0.4321,0.4293,0.4348,better,
+CS-v3,primary,480,15,Vpx_minus_Vplan_under_Vpx,cvar_outage,B1,"(same method, selected on V)",-7.2795,-7.4519,-7.1071,better,
+CS-v3,primary,480,15,Vpx_minus_Vplan_under_Vpx,expected_coverage,B3,"(same method, selected on V)",0.4563,0.4291,0.4834,better,
+CS-v3,primary,480,15,Vpx_minus_Vplan_under_Vpx,cvar_outage,B3,"(same method, selected on V)",-8.782,-9.2821,-8.2819,better,
+CS-v3,primary,480,15,Vpx_minus_Vplan_under_Vpx,expected_coverage,B4,"(same method, selected on V)",0.4471,0.4092,0.4851,better,
+CS-v3,primary,480,15,Vpx_minus_Vplan_under_Vpx,cvar_outage,B4,"(same method, selected on V)",-8.307,-9.2473,-7.3667,better,
+CS-v3,primary,480,15,Vpx_minus_Vplan_under_Vpx,expected_coverage,B5,"(same method, selected on V)",0.4666,0.4295,0.5038,better,
+CS-v3,primary,480,15,Vpx_minus_Vplan_under_Vpx,cvar_outage,B5,"(same method, selected on V)",-8.8515,-9.5412,-8.1618,better,
+CS-v3,primary,480,15,Vpx_minus_Vplan_under_Vpx,expected_coverage,B5n,"(same method, selected on V)",0.4534,0.4368,0.4699,better,
+CS-v3,primary,480,15,Vpx_minus_Vplan_under_Vpx,cvar_outage,B5n,"(same method, selected on V)",-8.854,-9.4038,-8.3042,better,
+CS-v3,primary,480,20,Vpx,expected_coverage,B5,B3,-0.0067,-0.0144,0.001,inconclusive,B3>B5n>B4>B5>B1>B0
+CS-v3,primary,480,20,Vpx,expected_coverage,B5n,B3,-0.0036,-0.0098,0.0026,inconclusive,B3>B5n>B4>B5>B1>B0
+CS-v3,primary,480,20,Vpx,cvar_outage,B5,B3,-0.013,-0.3095,0.2835,inconclusive,B5n>B5>B3>B4>B1>B0
+CS-v3,primary,480,20,Vpx,cvar_outage,B5n,B3,-0.0775,-0.3453,0.1903,inconclusive,B5n>B5>B3>B4>B1>B0
+CS-v3,primary,480,20,V,expected_coverage,B5,B3,-0.0027,-0.0047,-0.0007,worse,B3>B4>B5n>B5>B1>B0
+CS-v3,primary,480,20,V,expected_coverage,B5n,B3,-0.0024,-0.0041,-0.0006,worse,B3>B4>B5n>B5>B1>B0
+CS-v3,primary,480,20,V,cvar_outage,B5,B3,0.1485,-0.0715,0.3685,inconclusive,B3>B4>B5>B5n>B1>B0
+CS-v3,primary,480,20,V,cvar_outage,B5n,B3,0.2435,0.0344,0.4526,worse,B3>B4>B5>B5n>B1>B0
+CS-v3,primary,480,20,Vpx_minus_Vplan_under_Vpx,expected_coverage,B0,"(same method, selected on V)",0.5278,0.5245,0.5311,better,
+CS-v3,primary,480,20,Vpx_minus_Vplan_under_Vpx,cvar_outage,B0,"(same method, selected on V)",-7.9415,-8.1446,-7.7384,better,
+CS-v3,primary,480,20,Vpx_minus_Vplan_under_Vpx,expected_coverage,B1,"(same method, selected on V)",0.4308,0.4275,0.434,better,
+CS-v3,primary,480,20,Vpx_minus_Vplan_under_Vpx,cvar_outage,B1,"(same method, selected on V)",-7.8635,-8.078,-7.649,better,
+CS-v3,primary,480,20,Vpx_minus_Vplan_under_Vpx,expected_coverage,B3,"(same method, selected on V)",0.4197,0.3871,0.4524,better,
+CS-v3,primary,480,20,Vpx_minus_Vplan_under_Vpx,cvar_outage,B3,"(same method, selected on V)",-8.846,-9.388,-8.304,better,
+CS-v3,primary,480,20,Vpx_minus_Vplan_under_Vpx,expected_coverage,B4,"(same method, selected on V)",0.4259,0.3932,0.4586,better,
+CS-v3,primary,480,20,Vpx_minus_Vplan_under_Vpx,cvar_outage,B4,"(same method, selected on V)",-8.6695,-9.597,-7.742,better,
+CS-v3,primary,480,20,Vpx_minus_Vplan_under_Vpx,expected_coverage,B5,"(same method, selected on V)",0.4343,0.3936,0.475,better,
+CS-v3,primary,480,20,Vpx_minus_Vplan_under_Vpx,cvar_outage,B5,"(same method, selected on V)",-9.225,-9.9971,-8.4529,better,
+CS-v3,primary,480,20,Vpx_minus_Vplan_under_Vpx,expected_coverage,B5n,"(same method, selected on V)",0.4442,0.4137,0.4746,better,
+CS-v3,primary,480,20,Vpx_minus_Vplan_under_Vpx,cvar_outage,B5n,"(same method, selected on V)",-9.108,-10.038,-8.178,better,
+CS-v3,primary,480,30,Vpx,expected_coverage,B5,B3,-0.0075,-0.014,-0.001,worse,B3>B5n>B4>B5>B1>B0
+CS-v3,primary,480,30,Vpx,expected_coverage,B5n,B3,-0.0053,-0.0109,0.0004,inconclusive,B3>B5n>B4>B5>B1>B0
+CS-v3,primary,480,30,Vpx,cvar_outage,B5,B3,0.1455,-0.1092,0.4002,inconclusive,B3>B5n>B5>B4>B1>B0
+CS-v3,primary,480,30,Vpx,cvar_outage,B5n,B3,0.1125,-0.1283,0.3533,inconclusive,B3>B5n>B5>B4>B1>B0
+CS-v3,primary,480,30,V,expected_coverage,B5,B3,0.0001,-0.0003,0.0005,inconclusive,B5>B3>B4>B5n>B1>B0
+CS-v3,primary,480,30,V,expected_coverage,B5n,B3,-0.0005,-0.001,0.0,inconclusive,B5>B3>B4>B5n>B1>B0
+CS-v3,primary,480,30,V,cvar_outage,B5,B3,-0.0125,-0.0701,0.0451,inconclusive,B5>B3>B4>B5n>B1>B0
+CS-v3,primary,480,30,V,cvar_outage,B5n,B3,0.067,-0.0039,0.1379,inconclusive,B5>B3>B4>B5n>B1>B0
+CS-v3,primary,480,30,Vpx_minus_Vplan_under_Vpx,expected_coverage,B0,"(same method, selected on V)",0.5278,0.5245,0.5311,better,
+CS-v3,primary,480,30,Vpx_minus_Vplan_under_Vpx,cvar_outage,B0,"(same method, selected on V)",-7.9415,-8.1446,-7.7384,better,
+CS-v3,primary,480,30,Vpx_minus_Vplan_under_Vpx,expected_coverage,B1,"(same method, selected on V)",0.4111,0.4087,0.4134,better,
+CS-v3,primary,480,30,Vpx_minus_Vplan_under_Vpx,cvar_outage,B1,"(same method, selected on V)",-8.4035,-8.5884,-8.2186,better,
+CS-v3,primary,480,30,Vpx_minus_Vplan_under_Vpx,expected_coverage,B3,"(same method, selected on V)",0.3637,0.3346,0.3929,better,
+CS-v3,primary,480,30,Vpx_minus_Vplan_under_Vpx,cvar_outage,B3,"(same method, selected on V)",-8.319,-8.8784,-7.7596,better,
+CS-v3,primary,480,30,Vpx_minus_Vplan_under_Vpx,expected_coverage,B4,"(same method, selected on V)",0.3455,0.3002,0.3907,better,
+CS-v3,primary,480,30,Vpx_minus_Vplan_under_Vpx,cvar_outage,B4,"(same method, selected on V)",-7.7965,-8.6745,-6.9185,better,
+CS-v3,primary,480,30,Vpx_minus_Vplan_under_Vpx,expected_coverage,B5,"(same method, selected on V)",0.3772,0.3485,0.4059,better,
+CS-v3,primary,480,30,Vpx_minus_Vplan_under_Vpx,cvar_outage,B5,"(same method, selected on V)",-8.5115,-9.171,-7.852,better,
+CS-v3,primary,480,30,Vpx_minus_Vplan_under_Vpx,expected_coverage,B5n,"(same method, selected on V)",0.352,0.3127,0.3914,better,
+CS-v3,primary,480,30,Vpx_minus_Vplan_under_Vpx,cvar_outage,B5n,"(same method, selected on V)",-7.8195,-8.5866,-7.0524,better,
+CS-v3,primary,1080,10,Vpx,expected_coverage,B5,B3,-0.0131,-0.0216,-0.0046,worse,B3>B4>B5n>B5>B0>B1
+CS-v3,primary,1080,10,Vpx,expected_coverage,B5n,B3,-0.0072,-0.0149,0.0005,inconclusive,B3>B4>B5n>B5>B0>B1
+CS-v3,primary,1080,10,Vpx,cvar_outage,B5,B4,0.22,-0.1247,0.5647,inconclusive,B4>B5n>B5>B3>B0>B1
+CS-v3,primary,1080,10,Vpx,cvar_outage,B5n,B4,0.0295,-0.173,0.232,inconclusive,B4>B5n>B5>B3>B0>B1
+CS-v3,primary,1080,10,V,expected_coverage,B5,B3,-0.0253,-0.036,-0.0146,worse,B3>B4>B5n>B5>B1>B0
+CS-v3,primary,1080,10,V,expected_coverage,B5n,B3,-0.009,-0.0184,0.0004,inconclusive,B3>B4>B5n>B5>B1>B0
+CS-v3,primary,1080,10,V,cvar_outage,B5,B4,0.082,-0.2023,0.3663,inconclusive,B4>B3>B5>B5n>B1>B0
+CS-v3,primary,1080,10,V,cvar_outage,B5n,B4,0.227,-0.2228,0.6768,inconclusive,B4>B3>B5>B5n>B1>B0
+CS-v3,primary,1080,10,Vpx_minus_Vplan_under_Vpx,expected_coverage,B0,"(same method, selected on V)",0.2814,0.2784,0.2843,better,
+CS-v3,primary,1080,10,Vpx_minus_Vplan_under_Vpx,cvar_outage,B0,"(same method, selected on V)",-5.1045,-5.2796,-4.9294,better,
+CS-v3,primary,1080,10,Vpx_minus_Vplan_under_Vpx,expected_coverage,B1,"(same method, selected on V)",0.2178,0.2147,0.2208,better,
+CS-v3,primary,1080,10,Vpx_minus_Vplan_under_Vpx,cvar_outage,B1,"(same method, selected on V)",-3.944,-4.1351,-3.7529,better,
+CS-v3,primary,1080,10,Vpx_minus_Vplan_under_Vpx,expected_coverage,B3,"(same method, selected on V)",0.242,0.1877,0.2963,better,
+CS-v3,primary,1080,10,Vpx_minus_Vplan_under_Vpx,cvar_outage,B3,"(same method, selected on V)",-5.272,-6.2605,-4.2835,better,
+CS-v3,primary,1080,10,Vpx_minus_Vplan_under_Vpx,expected_coverage,B4,"(same method, selected on V)",0.2143,0.1689,0.2597,better,
+CS-v3,primary,1080,10,Vpx_minus_Vplan_under_Vpx,cvar_outage,B4,"(same method, selected on V)",-5.456,-6.4992,-4.4128,better,
+CS-v3,primary,1080,10,Vpx_minus_Vplan_under_Vpx,expected_coverage,B5,"(same method, selected on V)",0.1666,0.1031,0.2301,better,
+CS-v3,primary,1080,10,Vpx_minus_Vplan_under_Vpx,cvar_outage,B5,"(same method, selected on V)",-4.657,-5.6111,-3.7029,better,
+CS-v3,primary,1080,10,Vpx_minus_Vplan_under_Vpx,expected_coverage,B5n,"(same method, selected on V)",0.2144,0.1721,0.2568,better,
+CS-v3,primary,1080,10,Vpx_minus_Vplan_under_Vpx,cvar_outage,B5n,"(same method, selected on V)",-5.7045,-6.4649,-4.9441,better,
+CS-v3,primary,1080,15,Vpx,expected_coverage,B5,B3,-0.0088,-0.0157,-0.0018,worse,B3>B4>B5n>B5>B1>B0
+CS-v3,primary,1080,15,Vpx,expected_coverage,B5n,B3,-0.0023,-0.0046,-0.0001,worse,B3>B4>B5n>B5>B1>B0
+CS-v3,primary,1080,15,Vpx,cvar_outage,B5,B4,0.28,0.0495,0.5105,worse,B4>B3>B5n>B5>B1>B0
+CS-v3,primary,1080,15,Vpx,cvar_outage,B5n,B4,0.187,-0.0204,0.3944,inconclusive,B4>B3>B5n>B5>B1>B0
+CS-v3,primary,1080,15,V,expected_coverage,B5,B3,-0.0071,-0.0105,-0.0037,worse,B3>B5n>B4>B5>B1>B0
+CS-v3,primary,1080,15,V,expected_coverage,B5n,B3,-0.003,-0.0065,0.0006,inconclusive,B3>B5n>B4>B5>B1>B0
+CS-v3,primary,1080,15,V,cvar_outage,B5,B3,0.3085,-0.0449,0.6619,inconclusive,B3>B4>B5n>B5>B1>B0
+CS-v3,primary,1080,15,V,cvar_outage,B5n,B3,0.2845,-0.0155,0.5845,inconclusive,B3>B4>B5n>B5>B1>B0
+CS-v3,primary,1080,15,Vpx_minus_Vplan_under_Vpx,expected_coverage,B0,"(same method, selected on V)",0.3434,0.3407,0.3461,better,
+CS-v3,primary,1080,15,Vpx_minus_Vplan_under_Vpx,cvar_outage,B0,"(same method, selected on V)",-6.4825,-6.6657,-6.2993,better,
+CS-v3,primary,1080,15,Vpx_minus_Vplan_under_Vpx,expected_coverage,B1,"(same method, selected on V)",0.2976,0.2953,0.2999,better,
+CS-v3,primary,1080,15,Vpx_minus_Vplan_under_Vpx,cvar_outage,B1,"(same method, selected on V)",-6.8895,-7.0723,-6.7067,better,
+CS-v3,primary,1080,15,Vpx_minus_Vplan_under_Vpx,expected_coverage,B3,"(same method, selected on V)",0.316,0.2697,0.3624,better,
+CS-v3,primary,1080,15,Vpx_minus_Vplan_under_Vpx,cvar_outage,B3,"(same method, selected on V)",-7.653,-8.5029,-6.8031,better,
+CS-v3,primary,1080,15,Vpx_minus_Vplan_under_Vpx,expected_coverage,B4,"(same method, selected on V)",0.2783,0.2407,0.3158,better,
+CS-v3,primary,1080,15,Vpx_minus_Vplan_under_Vpx,cvar_outage,B4,"(same method, selected on V)",-7.0145,-7.8347,-6.1943,better,
+CS-v3,primary,1080,15,Vpx_minus_Vplan_under_Vpx,expected_coverage,B5,"(same method, selected on V)",0.2447,0.1955,0.2938,better,
+CS-v3,primary,1080,15,Vpx_minus_Vplan_under_Vpx,cvar_outage,B5,"(same method, selected on V)",-6.365,-7.1294,-5.6006,better,
+CS-v3,primary,1080,15,Vpx_minus_Vplan_under_Vpx,expected_coverage,B5n,"(same method, selected on V)",0.2681,0.243,0.2932,better,
+CS-v3,primary,1080,15,Vpx_minus_Vplan_under_Vpx,cvar_outage,B5n,"(same method, selected on V)",-6.7705,-7.4753,-6.0657,better,
+CS-v3,primary,1080,20,Vpx,expected_coverage,B5,B3,-0.0045,-0.0109,0.0019,inconclusive,B3>B5n>B4>B5>B1>B0
+CS-v3,primary,1080,20,Vpx,expected_coverage,B5n,B3,-0.0005,-0.0039,0.0029,inconclusive,B3>B5n>B4>B5>B1>B0
+CS-v3,primary,1080,20,Vpx,cvar_outage,B5,B4,-0.037,-0.2452,0.1712,inconclusive,B5>B4>B3>B5n>B1>B0
+CS-v3,primary,1080,20,Vpx,cvar_outage,B5n,B4,0.109,-0.2773,0.4953,inconclusive,B5>B4>B3>B5n>B1>B0
+CS-v3,primary,1080,20,V,expected_coverage,B5,B3,-0.0027,-0.0047,-0.0007,worse,B3>B4>B5n>B5>B1>B0
+CS-v3,primary,1080,20,V,expected_coverage,B5n,B3,-0.0024,-0.0041,-0.0006,worse,B3>B4>B5n>B5>B1>B0
+CS-v3,primary,1080,20,V,cvar_outage,B5,B3,0.1485,-0.0715,0.3685,inconclusive,B3>B4>B5>B5n>B1>B0
+CS-v3,primary,1080,20,V,cvar_outage,B5n,B3,0.2435,0.0344,0.4526,worse,B3>B4>B5>B5n>B1>B0
+CS-v3,primary,1080,20,Vpx_minus_Vplan_under_Vpx,expected_coverage,B0,"(same method, selected on V)",0.3434,0.3407,0.3461,better,
+CS-v3,primary,1080,20,Vpx_minus_Vplan_under_Vpx,cvar_outage,B0,"(same method, selected on V)",-6.4825,-6.6657,-6.2993,better,
+CS-v3,primary,1080,20,Vpx_minus_Vplan_under_Vpx,expected_coverage,B1,"(same method, selected on V)",0.2734,0.2715,0.2753,better,
+CS-v3,primary,1080,20,Vpx_minus_Vplan_under_Vpx,cvar_outage,B1,"(same method, selected on V)",-7.014,-7.2197,-6.8083,better,
+CS-v3,primary,1080,20,Vpx_minus_Vplan_under_Vpx,expected_coverage,B3,"(same method, selected on V)",0.239,0.2049,0.2731,better,
+CS-v3,primary,1080,20,Vpx_minus_Vplan_under_Vpx,cvar_outage,B3,"(same method, selected on V)",-7.2205,-7.9327,-6.5083,better,
+CS-v3,primary,1080,20,Vpx_minus_Vplan_under_Vpx,expected_coverage,B4,"(same method, selected on V)",0.2356,0.2055,0.2657,better,
+CS-v3,primary,1080,20,Vpx_minus_Vplan_under_Vpx,cvar_outage,B4,"(same method, selected on V)",-6.9145,-7.6894,-6.1396,better,
+CS-v3,primary,1080,20,Vpx_minus_Vplan_under_Vpx,expected_coverage,B5,"(same method, selected on V)",0.2167,0.1765,0.2569,better,
+CS-v3,primary,1080,20,Vpx_minus_Vplan_under_Vpx,cvar_outage,B5,"(same method, selected on V)",-6.7995,-7.4855,-6.1135,better,
+CS-v3,primary,1080,20,Vpx_minus_Vplan_under_Vpx,expected_coverage,B5n,"(same method, selected on V)",0.2553,0.2194,0.2911,better,
+CS-v3,primary,1080,20,Vpx_minus_Vplan_under_Vpx,cvar_outage,B5n,"(same method, selected on V)",-6.916,-8.0782,-5.7538,better,
+CS-v3,primary,1080,30,Vpx,expected_coverage,B5,B3,-0.0058,-0.0143,0.0026,inconclusive,B3>B5n>B4>B5>B1>B0
+CS-v3,primary,1080,30,Vpx,expected_coverage,B5n,B3,-0.0017,-0.005,0.0017,inconclusive,B3>B5n>B4>B5>B1>B0
+CS-v3,primary,1080,30,Vpx,cvar_outage,B5,B3,0.0895,-0.1497,0.3287,inconclusive,B3>B5>B4>B5n>B1>B0
+CS-v3,primary,1080,30,Vpx,cvar_outage,B5n,B3,0.147,-0.1988,0.4928,inconclusive,B3>B5>B4>B5n>B1>B0
+CS-v3,primary,1080,30,V,expected_coverage,B5,B3,0.0001,-0.0003,0.0005,inconclusive,B5>B3>B4>B5n>B1>B0
+CS-v3,primary,1080,30,V,expected_coverage,B5n,B3,-0.0005,-0.001,0.0,inconclusive,B5>B3>B4>B5n>B1>B0
+CS-v3,primary,1080,30,V,cvar_outage,B5,B3,-0.0125,-0.0701,0.0451,inconclusive,B5>B3>B4>B5n>B1>B0
+CS-v3,primary,1080,30,V,cvar_outage,B5n,B3,0.067,-0.0039,0.1379,inconclusive,B5>B3>B4>B5n>B1>B0
+CS-v3,primary,1080,30,Vpx_minus_Vplan_under_Vpx,expected_coverage,B0,"(same method, selected on V)",0.3434,0.3407,0.3461,better,
+CS-v3,primary,1080,30,Vpx_minus_Vplan_under_Vpx,cvar_outage,B0,"(same method, selected on V)",-6.4825,-6.6657,-6.2993,better,
+CS-v3,primary,1080,30,Vpx_minus_Vplan_under_Vpx,expected_coverage,B1,"(same method, selected on V)",0.1994,0.1976,0.2012,better,
+CS-v3,primary,1080,30,Vpx_minus_Vplan_under_Vpx,cvar_outage,B1,"(same method, selected on V)",-6.394,-6.5971,-6.1909,better,
+CS-v3,primary,1080,30,Vpx_minus_Vplan_under_Vpx,expected_coverage,B3,"(same method, selected on V)",0.1582,0.1283,0.1881,better,
+CS-v3,primary,1080,30,Vpx_minus_Vplan_under_Vpx,cvar_outage,B3,"(same method, selected on V)",-5.3155,-6.2542,-4.3768,better,
+CS-v3,primary,1080,30,Vpx_minus_Vplan_under_Vpx,expected_coverage,B4,"(same method, selected on V)",0.1476,0.1276,0.1676,better,
+CS-v3,primary,1080,30,Vpx_minus_Vplan_under_Vpx,cvar_outage,B4,"(same method, selected on V)",-5.1685,-5.8474,-4.4896,better,
+CS-v3,primary,1080,30,Vpx_minus_Vplan_under_Vpx,expected_coverage,B5,"(same method, selected on V)",0.1438,0.1071,0.1805,better,
+CS-v3,primary,1080,30,Vpx_minus_Vplan_under_Vpx,cvar_outage,B5,"(same method, selected on V)",-5.138,-6.1726,-4.1034,better,
+CS-v3,primary,1080,30,Vpx_minus_Vplan_under_Vpx,expected_coverage,B5n,"(same method, selected on V)",0.1474,0.1213,0.1736,better,
+CS-v3,primary,1080,30,Vpx_minus_Vplan_under_Vpx,cvar_outage,B5n,"(same method, selected on V)",-4.7305,-5.4767,-3.9843,better,

@@ -1,0 +1,318 @@
+{
+ "rule": "G3: including N-1 materially changes the solution if the paired CI of expected coverage, CVaR outage or N-1_achievable excludes 0",
+ "primary_K": 15,
+ "verdicts": {
+  "K10:B_vs_A": {
+   "materially_changes": false,
+   "metrics_ci_excludes_0": [],
+   "n_reps_selection_differs": 0,
+   "diffs": {
+    "expected_coverage": [
+     0.0,
+     0.0,
+     0.0,
+     "inconclusive"
+    ],
+    "cvar_outage": [
+     0.0,
+     0.0,
+     0.0,
+     "inconclusive"
+    ],
+    "n1_achievable": [
+     0.0,
+     0.0,
+     0.0,
+     "inconclusive"
+    ]
+   }
+  },
+  "K10:C_vs_A": {
+   "materially_changes": false,
+   "metrics_ci_excludes_0": [],
+   "n_reps_selection_differs": 0,
+   "diffs": {
+    "expected_coverage": [
+     0.0,
+     0.0,
+     0.0,
+     "inconclusive"
+    ],
+    "cvar_outage": [
+     0.0,
+     0.0,
+     0.0,
+     "inconclusive"
+    ],
+    "n1_achievable": [
+     0.0,
+     0.0,
+     0.0,
+     "inconclusive"
+    ]
+   }
+  },
+  "K10:D_vs_B5n": {
+   "materially_changes": false,
+   "metrics_ci_excludes_0": [],
+   "n_reps_selection_differs": 0,
+   "diffs": {
+    "expected_coverage": [
+     0.0,
+     0.0,
+     0.0,
+     "inconclusive"
+    ],
+    "cvar_outage": [
+     0.0,
+     0.0,
+     0.0,
+     "inconclusive"
+    ],
+    "n1_achievable": [
+     0.0,
+     0.0,
+     0.0,
+     "inconclusive"
+    ]
+   }
+  },
+  "K15:B_vs_A": {
+   "materially_changes": false,
+   "metrics_ci_excludes_0": [],
+   "n_reps_selection_differs": 0,
+   "diffs": {
+    "expected_coverage": [
+     0.0,
+     0.0,
+     0.0,
+     "inconclusive"
+    ],
+    "cvar_outage": [
+     0.0,
+     0.0,
+     0.0,
+     "inconclusive"
+    ],
+    "n1_achievable": [
+     0.0,
+     0.0,
+     0.0,
+     "inconclusive"
+    ]
+   }
+  },
+  "K15:C_vs_A": {
+   "materially_changes": false,
+   "metrics_ci_excludes_0": [],
+   "n_reps_selection_differs": 0,
+   "diffs": {
+    "expected_coverage": [
+     0.0,
+     0.0,
+     0.0,
+     "inconclusive"
+    ],
+    "cvar_outage": [
+     0.0,
+     0.0,
+     0.0,
+     "inconclusive"
+    ],
+    "n1_achievable": [
+     0.0,
+     0.0,
+     0.0,
+     "inconclusive"
+    ]
+   }
+  },
+  "K15:D_vs_B5n": {
+   "materially_changes": false,
+   "metrics_ci_excludes_0": [],
+   "n_reps_selection_differs": 0,
+   "diffs": {
+    "expected_coverage": [
+     0.0,
+     0.0,
+     0.0,
+     "inconclusive"
+    ],
+    "cvar_outage": [
+     0.0,
+     0.0,
+     0.0,
+     "inconclusive"
+    ],
+    "n1_achievable": [
+     0.0,
+     0.0,
+     0.0,
+     "inconclusive"
+    ]
+   }
+  },
+  "K20:B_vs_A": {
+   "materially_changes": true,
+   "metrics_ci_excludes_0": [
+    "n1_achievable"
+   ],
+   "n_reps_selection_differs": 9,
+   "diffs": {
+    "expected_coverage": [
+     0.0005071428571428837,
+     -0.0004139402587193332,
+     0.0014282259730051005,
+     "inconclusive"
+    ],
+    "cvar_outage": [
+     0.029000000000000047,
+     -0.027845799704111752,
+     0.08584579970411185,
+     "inconclusive"
+    ],
+    "n1_achievable": [
+     0.048900000000000006,
+     0.017100413146708973,
+     0.08069958685329104,
+     "better"
+    ]
+   }
+  },
+  "K20:C_vs_A": {
+   "materially_changes": false,
+   "metrics_ci_excludes_0": [],
+   "n_reps_selection_differs": 6,
+   "diffs": {
+    "expected_coverage": [
+     0.0002142857142857446,
+     -0.0004762628343038057,
+     0.000904834262875295,
+     "inconclusive"
+    ],
+    "cvar_outage": [
+     0.033499999999999995,
+     -0.01944266718819518,
+     0.08644266718819517,
+     "inconclusive"
+    ],
+    "n1_achievable": [
+     0.029099999999999997,
+     -0.0013796048274907907,
+     0.059579604827490786,
+     "inconclusive"
+    ]
+   }
+  },
+  "K20:D_vs_B5n": {
+   "materially_changes": true,
+   "metrics_ci_excludes_0": [
+    "expected_coverage",
+    "cvar_outage",
+    "n1_achievable"
+   ],
+   "n_reps_selection_differs": 10,
+   "diffs": {
+    "expected_coverage": [
+     -0.0011964285714285872,
+     -0.0022522380714119217,
+     -0.00014061907144525274,
+     "worse"
+    ],
+    "cvar_outage": [
+     0.2235000000000001,
+     0.08276180486804585,
+     0.3642381951319543,
+     "worse"
+    ],
+    "n1_achievable": [
+     0.0339,
+     0.009855910596572804,
+     0.0579440894034272,
+     "better"
+    ]
+   }
+  },
+  "K30:B_vs_A": {
+   "materially_changes": true,
+   "metrics_ci_excludes_0": [
+    "n1_achievable"
+   ],
+   "n_reps_selection_differs": 10,
+   "diffs": {
+    "expected_coverage": [
+     3.5714285714916194e-06,
+     -0.0003570000312004314,
+     0.00036414288834341464,
+     "inconclusive"
+    ],
+    "cvar_outage": [
+     -0.0005000000000000782,
+     -0.050980004368066385,
+     0.04998000436806623,
+     "inconclusive"
+    ],
+    "n1_achievable": [
+     0.08410000000000004,
+     0.05188654676008799,
+     0.11631345323991207,
+     "better"
+    ]
+   }
+  },
+  "K30:C_vs_A": {
+   "materially_changes": true,
+   "metrics_ci_excludes_0": [
+    "n1_achievable"
+   ],
+   "n_reps_selection_differs": 10,
+   "diffs": {
+    "expected_coverage": [
+     -0.0001071428571428501,
+     -0.0004360684954111651,
+     0.00022178278112546494,
+     "inconclusive"
+    ],
+    "cvar_outage": [
+     0.014999999999999902,
+     -0.03104958935756113,
+     0.061049589357560934,
+     "inconclusive"
+    ],
+    "n1_achievable": [
+     0.05350000000000003,
+     0.0124831623232605,
+     0.09451683767673955,
+     "better"
+    ]
+   }
+  },
+  "K30:D_vs_B5n": {
+   "materially_changes": true,
+   "metrics_ci_excludes_0": [
+    "n1_achievable"
+   ],
+   "n_reps_selection_differs": 10,
+   "diffs": {
+    "expected_coverage": [
+     -0.0006571428571428229,
+     -0.001705435861634067,
+     0.0003911501473484214,
+     "inconclusive"
+    ],
+    "cvar_outage": [
+     0.09199999999999994,
+     -0.054761020628776025,
+     0.2387610206287759,
+     "inconclusive"
+    ],
+    "n1_achievable": [
+     0.1292,
+     0.06548561693808846,
+     0.19291438306191155,
+     "better"
+    ]
+   }
+  }
+ }
+}

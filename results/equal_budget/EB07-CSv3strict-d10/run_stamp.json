@@ -1,0 +1,228 @@
+{
+ "git_commit": "51c1ee7014438ae15420a9bdddd2ed991b1f2b1d-dirty",
+ "time": "2026-11-28T15:12:44",
+ "python": "3.12.3",
+ "numpy": "1.26.4",
+ "p_source": "visibility_proxy",
+ "p_source_meaning": "probability the GEOMETRY survives the modelled disturbances; NOT a validated reading probability",
+ "run_id": "EB07-CSv3strict-d10",
+ "wp": "WP1 equal budget",
+ "script": "experiments/equal_budget/run_equal_budget.py",
+ "cs_id": "CS-v3-strict",
+ "cs_path": "data/cs_v3/visibility_export_cs_v3_strict.npz",
+ "shortlist_cap": null,
+ "continuity": true,
+ "min_distance_m": 0.1,
+ "cs_sha256": "aa9fa55dddae7d8495acf6298fd1f865e7616690f077dba98f10d2ddd6aaf793",
+ "models": [
+  "corrected"
+ ],
+ "reps": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "K": [
+  9,
+  10,
+  12,
+  15,
+  20,
+  30
+ ],
+ "methods": [
+  "B0",
+  "B1",
+  "B2",
+  "B3",
+  "B4",
+  "B5",
+  "B5n",
+  "B6",
+  "RND"
+ ],
+ "S_sel": 100,
+ "S_eval": 1000,
+ "sel_seeds": {
+  "0": 1000,
+  "1": 1001,
+  "2": 1002,
+  "3": 1003,
+  "4": 1004,
+  "5": 1005,
+  "6": 1006,
+  "7": 1007,
+  "8": 1008,
+  "9": 1009
+ },
+ "eval_seeds": {
+  "0": 2000,
+  "1": 2001,
+  "2": 2002,
+  "3": 2003,
+  "4": 2004,
+  "5": 2005,
+  "6": 2006,
+  "7": 2007,
+  "8": 2008,
+  "9": 2009
+ },
+ "sel_config_hashes": {
+  "0": "94a9cc693cbfb697",
+  "1": "f1d117f5151c9e10",
+  "2": "34d439bc93463d3b",
+  "3": "afaf3a9f9786e206",
+  "4": "047e19cf1332b35b",
+  "5": "43754c807eb7aa38",
+  "6": "772b88ea25bf0b74",
+  "7": "aedbd0197cabd8bc",
+  "8": "3d9da7718e9bab18",
+  "9": "476c82dcd39d8cc9"
+ },
+ "eval_config_hashes": {
+  "0": "f8833016560adbaf",
+  "1": "36bb07c9ba46c01f",
+  "2": "ce1419bcf477b99d",
+  "3": "39c25bbb466724d6",
+  "4": "544611ff13aeb2e3",
+  "5": "8cbd315266a8297a",
+  "6": "da06d4b0cc7d6eb6",
+  "7": "5d1852a108434513",
+  "8": "7e4e2713a5d07063",
+  "9": "31f0f59f0315ff04"
+ },
+ "uncertainty": {
+  "position_error_sigma_m": 0.02,
+  "yaw_error_sigma_deg": 2.0,
+  "occlusion_probability": 0.05,
+  "occlusion_zone_probability": 0.05,
+  "failure_probability": 0.02,
+  "lighting_conditions": [
+   [
+    "nominal",
+    0.7
+   ],
+   [
+    "dim",
+    0.15
+   ],
+   [
+    "glare",
+    0.1
+   ],
+   [
+    "low_contrast",
+    0.05
+   ]
+  ]
+ },
+ "tau": 0.5,
+ "cvar_alpha": 0.2,
+ "rnd_seed": "default_rng([7, r, K])",
+ "sha256": {
+  "rev_common": "fa86ecc7d514800bf1f3f76b14534e6e74eb0cc2d9c822e9387fac5c5014c1e4",
+  "baselines": "e6f0be03b9b547d31fb0eeddcea95da37897f056b84833429c8cbec8a65d807e",
+  "preregistration": "c641d9b3032fa638b7707462b3d7f4ff810211c33096eb885eb15c3bdef03a6e",
+  "this_script": "29fcc0e963457f30aa258a778cfb3044eaa9b07db4ff1104d3f9940066c25050"
+ },
+ "timing": [
+  {
+   "model": "corrected",
+   "r": 0,
+   "selection_s": 197.02470421791077,
+   "total_s": 435.0645945072174,
+   "n_eval_columns": 197,
+   "sel_config_hash": "94a9cc693cbfb697",
+   "eval_config_hash": "f8833016560adbaf"
+  },
+  {
+   "model": "corrected",
+   "r": 1,
+   "selection_s": 172.93959498405457,
+   "total_s": 321.58028531074524,
+   "n_eval_columns": 212,
+   "sel_config_hash": "f1d117f5151c9e10",
+   "eval_config_hash": "36bb07c9ba46c01f"
+  },
+  {
+   "model": "corrected",
+   "r": 2,
+   "selection_s": 155.37333607673645,
+   "total_s": 354.24712085723877,
+   "n_eval_columns": 216,
+   "sel_config_hash": "34d439bc93463d3b",
+   "eval_config_hash": "ce1419bcf477b99d"
+  },
+  {
+   "model": "corrected",
+   "r": 3,
+   "selection_s": 185.37019991874695,
+   "total_s": 345.5718698501587,
+   "n_eval_columns": 204,
+   "sel_config_hash": "afaf3a9f9786e206",
+   "eval_config_hash": "39c25bbb466724d6"
+  },
+  {
+   "model": "corrected",
+   "r": 4,
+   "selection_s": 176.11319494247437,
+   "total_s": 376.432240486145,
+   "n_eval_columns": 208,
+   "sel_config_hash": "047e19cf1332b35b",
+   "eval_config_hash": "544611ff13aeb2e3"
+  },
+  {
+   "model": "corrected",
+   "r": 5,
+   "selection_s": 209.47195529937744,
+   "total_s": 398.23152232170105,
+   "n_eval_columns": 197,
+   "sel_config_hash": "43754c807eb7aa38",
+   "eval_config_hash": "8cbd315266a8297a"
+  },
+  {
+   "model": "corrected",
+   "r": 6,
+   "selection_s": 182.16546201705933,
+   "total_s": 363.0417845249176,
+   "n_eval_columns": 201,
+   "sel_config_hash": "772b88ea25bf0b74",
+   "eval_config_hash": "da06d4b0cc7d6eb6"
+  },
+  {
+   "model": "corrected",
+   "r": 7,
+   "selection_s": 197.22918820381165,
+   "total_s": 403.80179953575134,
+   "n_eval_columns": 206,
+   "sel_config_hash": "aedbd0197cabd8bc",
+   "eval_config_hash": "5d1852a108434513"
+  },
+  {
+   "model": "corrected",
+   "r": 8,
+   "selection_s": 140.09270930290222,
+   "total_s": 321.6083993911743,
+   "n_eval_columns": 206,
+   "sel_config_hash": "3d9da7718e9bab18",
+   "eval_config_hash": "7e4e2713a5d07063"
+  },
+  {
+   "model": "corrected",
+   "r": 9,
+   "selection_s": 152.58914422988892,
+   "total_s": 319.63326621055603,
+   "n_eval_columns": 192,
+   "sel_config_hash": "476c82dcd39d8cc9",
+   "eval_config_hash": "31f0f59f0315ff04"
+  }
+ ],
+ "wall_s": 1902.362640619278
+}

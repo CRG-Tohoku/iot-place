@@ -1,0 +1,125 @@
+{
+ "criterion": "5pct",
+ "tolerance_mpa": 0.05,
+ "reader": "csg frozen reader + tip_check (MVP-19)",
+ "logistic": {
+  "features": [
+   "1",
+   "log(case_px)",
+   "view_angle_deg"
+  ],
+  "coef": [
+   -9.647665260569585,
+   3.6449346781669867,
+   -0.02386171435473655
+  ],
+  "coef_ci95": [
+   [
+    -20.124572180864444,
+    2.381196697619563,
+    -0.07180077767805225
+   ],
+   [
+    -5.481738932340145,
+    7.246071076189948,
+    0.043375032657395424
+   ]
+  ],
+  "fit_rows": 2808,
+  "fit_units": 13
+ },
+ "rule": {
+  "min_case_px": 17.46627723826608,
+  "max_angle_deg": 35.0,
+  "definition": "pairs with case_px >= min_case_px AND angle <= max_angle_deg; min_case_px = smallest downsampled level (angle<=25 deg) with success >= 0.8; max_angle = upper edge of the last contiguous angle bin, starting from the most frontal (optical test capture, 13 unoccluded poses), with success >= 0.8; None = empty"
+ },
+ "downsample_levels": [
+  {
+   "scale": 0.125,
+   "median_case_px": 12.129359193240337,
+   "success": 0.2
+  },
+  {
+   "scale": 0.18,
+   "median_case_px": 17.46627723826608,
+   "success": 0.8166666666666667
+  },
+  {
+   "scale": 0.25,
+   "median_case_px": 24.258718386480673,
+   "success": 0.8527777777777777
+  },
+  {
+   "scale": 0.35,
+   "median_case_px": 33.962205741072935,
+   "success": 0.9805555555555555
+  },
+  {
+   "scale": 0.5,
+   "median_case_px": 48.51743677296135,
+   "success": 0.9944444444444445
+  },
+  {
+   "scale": 1.0,
+   "median_case_px": 97.0348735459227,
+   "success": 0.9972222222222222
+  }
+ ],
+ "angle_bins_optical": [
+  {
+   "level": "0-15",
+   "n_images": 180,
+   "n_poses": 5,
+   "detected": 1.0,
+   "ok_2pct": 0.7111111111111111,
+   "ok_5pct": 0.9944444444444445,
+   "median_abs_err": 0.012493865040522606,
+   "p90_abs_err": 0.031044528560368084
+  },
+  {
+   "level": "15-25",
+   "n_images": 180,
+   "n_poses": 5,
+   "detected": 1.0,
+   "ok_2pct": 0.8055555555555556,
+   "ok_5pct": 1.0,
+   "median_abs_err": 0.011695603349468897,
+   "p90_abs_err": 0.02199342767723412
+  },
+  {
+   "level": "25-35",
+   "n_images": 36,
+   "n_poses": 1,
+   "detected": 1.0,
+   "ok_2pct": 0.25,
+   "ok_5pct": 0.8333333333333334,
+   "median_abs_err": 0.035620469210857125,
+   "p90_abs_err": 0.0515545475117421
+  },
+  {
+   "level": "35-45",
+   "n_images": 72,
+   "n_poses": 2,
+   "detected": 1.0,
+   "ok_2pct": 0.3472222222222222,
+   "ok_5pct": 0.6944444444444444,
+   "median_abs_err": 0.023579516111644105,
+   "p90_abs_err": 0.5807862885031099
+  }
+ ],
+ "fit_capture": "pointer_test_2026-10-22 (optical + downsampled, 13 unoccluded poses)",
+ "environment_note": "envelope is conditional on the lab environment of 2026-10-22 (ceiling lights on, open lab background); the 2026-10-27 capture (backdrop, darker settings, more specular glare) reads far worse at the same geometry",
+ "support": {
+  "min_case_px": 16.46178858870549,
+  "max_case_px": 243.75818203739635,
+  "max_angle_deg": 40.536069502359105,
+  "note": "bench data exist only inside this box; outside it the envelope is extrapolation"
+ },
+ "caveats": [
+  "one gauge model (JQ0507048, 0-1 MPa JIS, ~63 mm case) on a lab bench",
+  "angles above ~41 deg not in the fit capture",
+  "dial localisation from arm kinematics + rim registration (oracle detection)",
+  "pixel axis below the optical minimum comes from area-downsampled real images (optimistic)",
+  "angles above ~50 deg never observed"
+ ]
+}

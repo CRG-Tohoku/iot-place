@@ -1,0 +1,9 @@
+model,arm,metric,method,strongest_baseline,nominal_diff,nominal_ci_lo,nominal_ci_hi,nominal_class,n_levels_tested,primary_G2,sign_flip_levels,ci_aware_changes,classes_seen,per_level_strongest_flip_levels
+corrected,matched,expected_coverage,B5,B3,-0.00745,-0.0102879,-0.00461208,worse,13,HOLDS,,,worse,
+corrected,matched,expected_coverage,B5n,B3,-0.00311429,-0.00519508,-0.0010335,worse,13,HOLDS,,,inconclusive;worse,
+corrected,matched,cvar_outage,B5,B3,0.2995,-0.00140387,0.600404,inconclusive,13,LEVEL-DEPENDENT,zone_0.2,pose_0.05;pose_0.1;yaw_5;occ_0.1;occ_0.2;fail_0.05;fail_0.1;light_harsh;combined_low;combined_high,inconclusive;worse,
+corrected,matched,cvar_outage,B5n,B3,0.293,0.09289,0.49311,worse,13,HOLDS,,,inconclusive;worse,
+corrected,misspecified,expected_coverage,B5,B3,-0.00745,-0.0102879,-0.00461208,worse,2,HOLDS,,,worse,
+corrected,misspecified,expected_coverage,B5n,B3,-0.00311429,-0.00519508,-0.0010335,worse,2,HOLDS,,,inconclusive;worse,
+corrected,misspecified,cvar_outage,B5,B3,0.2995,-0.00140387,0.600404,inconclusive,2,HOLDS,,combined_low;combined_high,inconclusive;worse,
+corrected,misspecified,cvar_outage,B5n,B3,0.293,0.09289,0.49311,worse,2,HOLDS,,,inconclusive;worse,

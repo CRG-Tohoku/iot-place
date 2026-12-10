@@ -1,0 +1,135 @@
+{
+ "run1": {
+  "success": {
+   "k": 33,
+   "n": 72,
+   "frac": 0.458,
+   "wilson": [
+    0.35,
+    0.57
+   ],
+   "targets_ge_0p8": 1
+  },
+  "failure": {
+   "k": 7,
+   "n": 48,
+   "frac": 0.146,
+   "wilson": [
+    0.07,
+    0.27
+   ],
+   "targets_ge_0p8": 0
+  }
+ },
+ "run2": {
+  "success": {
+   "k": 38,
+   "n": 72,
+   "frac": 0.528,
+   "wilson": [
+    0.41,
+    0.64
+   ],
+   "targets_ge_0p8": 0
+  },
+  "failure": {
+   "k": 6,
+   "n": 48,
+   "frac": 0.125,
+   "wilson": [
+    0.06,
+    0.25
+   ],
+   "targets_ge_0p8": 0
+  }
+ },
+ "run3": {
+  "success": {
+   "k": 46,
+   "n": 72,
+   "frac": 0.639,
+   "wilson": [
+    0.52,
+    0.74
+   ],
+   "targets_ge_0p8": 3
+  },
+  "failure": {
+   "k": 4,
+   "n": 48,
+   "frac": 0.083,
+   "wilson": [
+    0.03,
+    0.2
+   ],
+   "targets_ge_0p8": 0
+  }
+ },
+ "run1_native": {
+  "success": {
+   "k": 54,
+   "n": 72,
+   "frac": 0.75,
+   "wilson": [
+    0.64,
+    0.84
+   ],
+   "targets_ge_0p8": 3
+  },
+  "failure": {
+   "k": 21,
+   "n": 48,
+   "frac": 0.438,
+   "wilson": [
+    0.31,
+    0.58
+   ],
+   "targets_ge_0p8": 1
+  }
+ },
+ "run2_native": {
+  "success": {
+   "k": 52,
+   "n": 72,
+   "frac": 0.722,
+   "wilson": [
+    0.61,
+    0.81
+   ],
+   "targets_ge_0p8": 2
+  },
+  "failure": {
+   "k": 22,
+   "n": 48,
+   "frac": 0.458,
+   "wilson": [
+    0.33,
+    0.6
+   ],
+   "targets_ge_0p8": 1
+  }
+ },
+ "run3_native": {
+  "success": {
+   "k": 64,
+   "n": 72,
+   "frac": 0.889,
+   "wilson": [
+    0.8,
+    0.94
+   ],
+   "targets_ge_0p8": 5
+  },
+  "failure": {
+   "k": 21,
+   "n": 48,
+   "frac": 0.438,
+   "wilson": [
+    0.31,
+    0.58
+   ],
+   "targets_ge_0p8": 1
+  }
+ },
+ "_label": "POST HOC pooled frame fractions; frames cluster within targets"
+}

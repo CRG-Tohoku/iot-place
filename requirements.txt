@@ -1,0 +1,4 @@
+numpy>=1.26
+matplotlib>=3.5
+# optional: only experiments/n1_ablation/existence/n1_existence.py (MILP stage) needs scipy
+# scipy>=1.9

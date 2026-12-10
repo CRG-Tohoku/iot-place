@@ -1,0 +1,145 @@
+{
+ "heldout_cs1crit": {
+  "n_devices": 10,
+  "n_distinct_positions": 10,
+  "nominal_coverage": 1.0,
+  "expected_coverage": 0.9025,
+  "worst_case_coverage": 0.25,
+  "cvar_outage": 6.405,
+  "expected_outage": 2.34,
+  "service_probability": 0.201,
+  "service_achievable": 0.201,
+  "n1_resilience": 0.0,
+  "n1_achievable": 0.0
+ },
+ "model": "corrected",
+ "cs_id": "CS-v3",
+ "r": 8,
+ "K": 10,
+ "variant": "C",
+ "sel_seed": 1008,
+ "eval_seed": 2008,
+ "sel_config_hash": "3d9da7718e9bab18",
+ "eval_config_hash": "7e4e2713a5d07063",
+ "min_distance_m": 0.1,
+ "selected_candidate_indices": [
+  1840,
+  10398,
+  6927,
+  6615,
+  12902,
+  13537,
+  264,
+  2848,
+  12396,
+  13394
+ ],
+ "selected_pose_indices": [
+  2732,
+  22039,
+  14046,
+  13463,
+  28218,
+  29662,
+  350,
+  5422,
+  27098,
+  29222
+ ],
+ "positions": [
+  [
+   343.404506,
+   281.937109,
+   22.070544
+  ],
+  [
+   345.849689,
+   281.839538,
+   22.185499
+  ],
+  [
+   346.737602,
+   281.484797,
+   22.152323
+  ],
+  [
+   347.463651,
+   282.505889,
+   22.14652
+  ],
+  [
+   345.424403,
+   278.909778,
+   21.986629
+  ],
+  [
+   347.413496,
+   278.19455,
+   22.128966
+  ],
+  [
+   343.929778,
+   283.414827,
+   21.967194
+  ],
+  [
+   348.418767,
+   281.492816,
+   22.177986
+  ],
+  [
+   347.213311,
+   278.915301,
+   22.159994
+  ],
+  [
+   347.679302,
+   277.218603,
+   22.114323
+  ]
+ ],
+ "yaws": [
+  100.0,
+  100.0,
+  280.0,
+  220.0,
+  20.0,
+  260.0,
+  200.0,
+  280.0,
+  320.0,
+  300.0
+ ],
+ "jaccard_vs_B5": 1.0,
+ "J_sel": {
+  "A": -1.1202750501229752,
+  "B": -1.1202750501229752,
+  "D": 0.6582963784484535,
+  "B5n": 0.6582963784484535
+ },
+ "terms_sel": {
+  "expected": 0.7847249498770249,
+  "service": 0.17,
+  "cvar": 8.3,
+  "n1_ach": 0.0,
+  "n1_all": 0.0
+ },
+ "heldout": {
+  "n_devices": 10,
+  "n_distinct_positions": 10,
+  "nominal_coverage": 1.0,
+  "expected_coverage": 0.8864285714285713,
+  "worst_case_coverage": 0.21428571428571427,
+  "cvar_outage": 8.36,
+  "expected_outage": 3.18,
+  "service_probability": 0.13,
+  "service_achievable": 0.13,
+  "n1_resilience": 0.0,
+  "n1_achievable": 0.0
+ },
+ "runtime_s": 2.3764655590057373,
+ "peak_mem_bytes": 64827258,
+ "ls_passes": null,
+ "ls_converged": null,
+ "p_source": "visibility_proxy"
+}

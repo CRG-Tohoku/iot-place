@@ -1,0 +1,231 @@
+{
+ "git_commit": "dcaf582e904826d10f2227a647b2782bd7ea48a1-dirty",
+ "time": "2026-12-09T18:08:15",
+ "python": "3.12.3",
+ "numpy": "1.26.4",
+ "p_source": "visibility_proxy",
+ "p_source_meaning": "probability the GEOMETRY survives the modelled disturbances; NOT a validated reading probability",
+ "run_id": "PX03-thr",
+ "wp": "ORC-D14 envelope-threshold sensitivity",
+ "script": "experiments/px_sensitivity/run_px_thresholds.py",
+ "cs": {
+  "path": "data/cs_v3/visibility_export_cs_v3.npz",
+  "sha256": "5af86ca415e31207dcbc1c9c09f889e77f1bec7168dcdde7204859fff60ba7e8"
+ },
+ "variants": {
+  "H480_d12.13_a25": {
+   "H": 480,
+   "d0": 12.129359193240337,
+   "theta0": 25.0,
+   "file": "experiments/px_sensitivity/runs/PX03-thr/vpx/H480_d12.13_a25.npz",
+   "frac_pairs_kept": 0.2752018021400413,
+   "reachable_Vpx": 22,
+   "reachable_V": 28
+  },
+  "H480_d12.13_a35": {
+   "H": 480,
+   "d0": 12.129359193240337,
+   "theta0": 35.0,
+   "file": "experiments/px_sensitivity/runs/PX03-thr/vpx/H480_d12.13_a35.npz",
+   "frac_pairs_kept": 0.5050497465740567,
+   "reachable_Vpx": 26,
+   "reachable_V": 28
+  },
+  "H480_d12.13_a45": {
+   "H": 480,
+   "d0": 12.129359193240337,
+   "theta0": 45.0,
+   "file": "experiments/px_sensitivity/runs/PX03-thr/vpx/H480_d12.13_a45.npz",
+   "frac_pairs_kept": 0.6904449033226957,
+   "reachable_Vpx": 27,
+   "reachable_V": 28
+  },
+  "H480_d17.47_a25": {
+   "H": 480,
+   "d0": 17.46627723826608,
+   "theta0": 25.0,
+   "file": "experiments/px_sensitivity/runs/PX03-thr/vpx/H480_d17.47_a25.npz",
+   "frac_pairs_kept": 0.18284212502346536,
+   "reachable_Vpx": 16,
+   "reachable_V": 28
+  },
+  "H480_d17.47_a35": {
+   "H": 480,
+   "d0": 17.46627723826608,
+   "theta0": 35.0,
+   "file": "experiments/px_sensitivity/runs/PX03-thr/vpx/H480_d17.47_a35.npz",
+   "frac_pairs_kept": 0.3285902008635254,
+   "reachable_Vpx": 22,
+   "reachable_V": 28
+  },
+  "H480_d17.47_a45": {
+   "H": 480,
+   "d0": 17.46627723826608,
+   "theta0": 45.0,
+   "file": "experiments/px_sensitivity/runs/PX03-thr/vpx/H480_d17.47_a45.npz",
+   "frac_pairs_kept": 0.39549464989675237,
+   "reachable_Vpx": 24,
+   "reachable_V": 28
+  },
+  "H480_d24.26_a25": {
+   "H": 480,
+   "d0": 24.258718386480673,
+   "theta0": 25.0,
+   "file": "experiments/px_sensitivity/runs/PX03-thr/vpx/H480_d24.26_a25.npz",
+   "frac_pairs_kept": 0.06615355734935235,
+   "reachable_Vpx": 13,
+   "reachable_V": 28
+  },
+  "H480_d24.26_a35": {
+   "H": 480,
+   "d0": 24.258718386480673,
+   "theta0": 35.0,
+   "file": "experiments/px_sensitivity/runs/PX03-thr/vpx/H480_d24.26_a35.npz",
+   "frac_pairs_kept": 0.13009198423127463,
+   "reachable_Vpx": 17,
+   "reachable_V": 28
+  },
+  "H480_d24.26_a45": {
+   "H": 480,
+   "d0": 24.258718386480673,
+   "theta0": 45.0,
+   "file": "experiments/px_sensitivity/runs/PX03-thr/vpx/H480_d24.26_a45.npz",
+   "frac_pairs_kept": 0.1464238783555472,
+   "reachable_Vpx": 18,
+   "reachable_V": 28
+  },
+  "H1080_d17.47_a25": {
+   "H": 1080,
+   "d0": 17.46627723826608,
+   "theta0": 25.0,
+   "file": "experiments/px_sensitivity/runs/PX03-thr/vpx/H1080_d17.47_a25.npz",
+   "frac_pairs_kept": 0.2831987985733058,
+   "reachable_Vpx": 27,
+   "reachable_V": 28
+  },
+  "H1080_d17.47_a35": {
+   "H": 1080,
+   "d0": 17.46627723826608,
+   "theta0": 35.0,
+   "file": "experiments/px_sensitivity/runs/PX03-thr/vpx/H1080_d17.47_a35.npz",
+   "frac_pairs_kept": 0.5180026281208936,
+   "reachable_Vpx": 27,
+   "reachable_V": 28
+  },
+  "H1080_d17.47_a45": {
+   "H": 1080,
+   "d0": 17.46627723826608,
+   "theta0": 45.0,
+   "file": "experiments/px_sensitivity/runs/PX03-thr/vpx/H1080_d17.47_a45.npz",
+   "frac_pairs_kept": 0.7067767974469683,
+   "reachable_Vpx": 27,
+   "reachable_V": 28
+  }
+ },
+ "method": "B3",
+ "K": [
+  10,
+  15,
+  30
+ ],
+ "reps": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "S_sel": 100,
+ "S_eval": 1000,
+ "min_distance": 0.1,
+ "model": "corrected",
+ "uncertainty": {
+  "position_error_sigma_m": 0.02,
+  "yaw_error_sigma_deg": 2.0,
+  "occlusion_probability": 0.05,
+  "occlusion_zone_probability": 0.05,
+  "failure_probability": 0.02,
+  "lighting_conditions": [
+   [
+    "nominal",
+    0.7
+   ],
+   [
+    "dim",
+    0.15
+   ],
+   [
+    "glare",
+    0.1
+   ],
+   [
+    "low_contrast",
+    0.05
+   ]
+  ]
+ },
+ "sha256": {
+  "rev_common": "fa86ecc7d514800bf1f3f76b14534e6e74eb0cc2d9c822e9387fac5c5014c1e4",
+  "baselines": "e6f0be03b9b547d31fb0eeddcea95da37897f056b84833429c8cbec8a65d807e",
+  "preregistration": "71fb698a509513f1470d48d42a881fc97e70e2c994d385c1ef88e1d8b0629d2a",
+  "this_script": "8c1b8d65646647042744820fce811f4b4c9f69faa01a105e4c53026e4339d824"
+ },
+ "timing": [
+  {
+   "r": 0,
+   "seconds": 1920.418533563614,
+   "n": 72
+  },
+  {
+   "r": 1,
+   "seconds": 1670.2831699848175,
+   "n": 72
+  },
+  {
+   "r": 2,
+   "seconds": 1774.488972902298,
+   "n": 72
+  },
+  {
+   "r": 3,
+   "seconds": 1883.5167093276978,
+   "n": 72
+  },
+  {
+   "r": 4,
+   "seconds": 1992.344933271408,
+   "n": 72
+  },
+  {
+   "r": 5,
+   "seconds": 2205.327064037323,
+   "n": 72
+  },
+  {
+   "r": 6,
+   "seconds": 2375.3216936588287,
+   "n": 72
+  },
+  {
+   "r": 7,
+   "seconds": 2235.0333247184753,
+   "n": 72
+  },
+  {
+   "r": 8,
+   "seconds": 2356.7700629234314,
+   "n": 72
+  },
+  {
+   "r": 9,
+   "seconds": 2298.1898152828217,
+   "n": 72
+  }
+ ],
+ "wall_s": 4290.587658166885
+}

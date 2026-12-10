@@ -1,0 +1,269 @@
+{
+ "milp": {
+  "Kstar_d0": {
+   "status": 0,
+   "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+   "runtime_s": 0.05992579460144043,
+   "n_vars": 13574,
+   "n_positions": 2824,
+   "n_conflict_pairs": 0,
+   "gauges_double_coverable": 28,
+   "K": 15,
+   "dual_bound": 15.0,
+   "mip_gap": 0.0,
+   "verify": {
+    "min_views": 2,
+    "double_cover": true,
+    "distinct_positions": true,
+    "separation_ok": true
+   }
+  },
+  "K_LB_d0": {
+   "status": 0,
+   "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+   "runtime_s": 0.3073725700378418,
+   "n_vars": 13574,
+   "n_positions": 2824,
+   "n_conflict_pairs": 0,
+   "gauges_double_coverable": 28,
+   "K": 15,
+   "dual_bound": 15.0,
+   "mip_gap": 0.0,
+   "verify": {
+    "min_views": 2,
+    "double_cover": true,
+    "distinct_positions": true,
+    "separation_ok": true
+   }
+  },
+  "Kstar_d10": {
+   "status": 0,
+   "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+   "runtime_s": 1.1594171524047852,
+   "n_vars": 13574,
+   "n_positions": 2824,
+   "n_conflict_pairs": 102673,
+   "gauges_double_coverable": 28,
+   "K": 15,
+   "dual_bound": 15.0,
+   "mip_gap": 0.0,
+   "verify": {
+    "min_views": 2,
+    "double_cover": true,
+    "distinct_positions": true,
+    "separation_ok": true
+   }
+  },
+  "K_LB_d10": {
+   "status": 0,
+   "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+   "runtime_s": 1.285792589187622,
+   "n_vars": 13574,
+   "n_positions": 2824,
+   "n_conflict_pairs": 102673,
+   "gauges_double_coverable": 28,
+   "K": 15,
+   "dual_bound": 15.0,
+   "mip_gap": 0.0,
+   "verify": {
+    "min_views": 2,
+    "double_cover": true,
+    "distinct_positions": true,
+    "separation_ok": true
+   }
+  },
+  "_meta": {
+   "scipy": "1.17.0",
+   "time_limit_s": 600.0,
+   "cs_sha256": "5af86ca415e31207dcbc1c9c09f889e77f1bec7168dcdde7204859fff60ba7e8"
+  }
+ },
+ "plan": {
+  "d0_K15": {
+   "n_reps": 10,
+   "expected_coverage": {
+    "N1F": [
+     0.9226928571428571,
+     0.919865249430623,
+     0.9255204648550912
+    ],
+    "B3": [
+     0.9551178571428572,
+     0.9514685031437687,
+     0.9587672111419457
+    ],
+    "diff": [
+     -0.032425000000000016,
+     -0.03485277014471331,
+     -0.029997229855286724
+    ],
+    "cls": "worse"
+   },
+   "cvar_outage": {
+    "N1F": [
+     7.504,
+     7.249896406589753,
+     7.7581035934102465
+    ],
+    "B3": [
+     5.1145000000000005,
+     4.733422365362385,
+     5.495577634637616
+    ],
+    "diff": [
+     2.3895000000000004,
+     2.159576666210235,
+     2.619423333789766
+    ],
+    "cls": "worse"
+   },
+   "n1_achievable": {
+    "N1F": [
+     0.0016,
+     0.0006952000000000001,
+     0.0025048
+    ],
+    "B3": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "diff": [
+     0.0016,
+     0.0006952000000000001,
+     0.0025048
+    ],
+    "cls": "better"
+   },
+   "service_probability": {
+    "N1F": [
+     0.39249999999999996,
+     0.3828957446410458,
+     0.4021042553589541
+    ],
+    "B3": [
+     0.595,
+     0.5704214503763952,
+     0.6195785496236047
+    ],
+    "diff": [
+     -0.20249999999999999,
+     -0.2321222217296407,
+     -0.17287777827035927
+    ],
+    "cls": "worse"
+   },
+   "worst_case_coverage": {
+    "N1F": [
+     0.2785714285714286,
+     0.22364770409644344,
+     0.33349515304641375
+    ],
+    "B3": [
+     0.375,
+     0.2830871405923535,
+     0.4669128594076465
+    ],
+    "diff": [
+     -0.09642857142857142,
+     -0.1529785714285714,
+     -0.03987857142857142
+    ],
+    "cls": "worse"
+   }
+  },
+  "d10_K15": {
+   "n_reps": 10,
+   "expected_coverage": {
+    "N1F": [
+     0.9347392857142856,
+     0.9318081988488542,
+     0.9376703725797169
+    ],
+    "B3": [
+     0.9545071428571429,
+     0.9506243678063445,
+     0.9583899179079413
+    ],
+    "diff": [
+     -0.01976785714285719,
+     -0.022423272361407433,
+     -0.01711244192430695
+    ],
+    "cls": "worse"
+   },
+   "cvar_outage": {
+    "N1F": [
+     7.4885,
+     7.16127768173763,
+     7.81572231826237
+    ],
+    "B3": [
+     5.1685,
+     4.761158347466159,
+     5.575841652533841
+    ],
+    "diff": [
+     2.3200000000000003,
+     2.0822507554165526,
+     2.557749244583448
+    ],
+    "cls": "worse"
+   },
+   "n1_achievable": {
+    "N1F": [
+     0.0024000000000000002,
+     0.0008474189747391607,
+     0.00395258102526084
+    ],
+    "B3": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "diff": [
+     0.0024000000000000002,
+     0.0008474189747391607,
+     0.00395258102526084
+    ],
+    "cls": "better"
+   },
+   "service_probability": {
+    "N1F": [
+     0.5393000000000001,
+     0.5285939965085006,
+     0.5500060034914996
+    ],
+    "B3": [
+     0.5906,
+     0.5655626582433358,
+     0.6156373417566642
+    ],
+    "diff": [
+     -0.05129999999999998,
+     -0.07860490006500662,
+     -0.023995099934993346
+    ],
+    "cls": "worse"
+   },
+   "worst_case_coverage": {
+    "N1F": [
+     0.17142857142857143,
+     0.13570378440102898,
+     0.20715335845611388
+    ],
+    "B3": [
+     0.3678571428571428,
+     0.2801427207423117,
+     0.45557156497197393
+    ],
+    "diff": [
+     -0.19642857142857142,
+     -0.2899060174150941,
+     -0.10295112544204875
+    ],
+    "cls": "worse"
+   }
+  }
+ }
+}

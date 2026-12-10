@@ -1,0 +1,17 @@
+{
+ "rule": {
+  "min_case_px": 17.46627723826608,
+  "max_angle_deg": 35.0,
+  "definition": "pairs with case_px >= min_case_px AND angle <= max_angle_deg; min_case_px = smallest downsampled level (angle<=25 deg) with success >= 0.8; max_angle = upper edge of the last contiguous angle bin, starting from the most frontal (optical test capture, 13 unoccluded poses), with success >= 0.8; None = empty"
+ },
+ "envelope_sha256": "d1d52f9a394f57cd55bb0a85bf275e9435e8d8fd2c3018f412801dae9c2b865f",
+ "source": "../../results/px_sensitivity/PX02-CSv3/raw/CS-v3/r0.json",
+ "n_pairs": 222,
+ "n_pairs_bench_angle": 172,
+ "strata": {
+  "inside": 75,
+  "near": 95,
+  "outside": 52
+ },
+ "n_targets": 10
+}

@@ -1,0 +1,313 @@
+{
+ "candidate_set": "CS-v3",
+ "status": "pending independent audit (ORC-D5)",
+ "definition": "PREREGISTRATION \u00a79 ORC-D5 + WP4-i",
+ "seed": 20261128,
+ "per_mesh_samples": 12,
+ "band": [
+  21.8,
+  22.2
+ ],
+ "yaws": "0..340 step 20, pitch 0",
+ "dial_points": "isaac_intermediate/geometry/gauge_ray_points_seed42.npz",
+ "ray_rule": "util.is_gauge_readable_ray, origin = sidecar 'origins'",
+ "positions_semantics": "mount surface point",
+ "s_m": 0.03,
+ "export": "data/cs_v3/visibility_export_cs_v3.npz",
+ "sha256": "5af86ca415e31207dcbc1c9c09f889e77f1bec7168dcdde7204859fff60ba7e8",
+ "counts_sha256": "7420d3b512d2624c6e78b838f139a907e13c28a988844ddaab80a2e2f2e0e121",
+ "poses_sha256": "d83ec3792f9b2dc98b79eb73eeec671016d15533d65d1fbbd1f899d437f810e2",
+ "policy_sha256": "a2c955b98ef909fba252741c4b72235de92c0a5b5aaf5d43b532c12f2b560279",
+ "funnel": {
+  "s_m": 0.03,
+  "replay_bit_identical_to_cs_v2": true,
+  "points": 8495,
+  "degenerate_normals": 0,
+  "poses_generated": 152910,
+  "poses_after_prefilter_at_origin": 59131,
+  "grazing_poses_kept": 16830,
+  "poses_raycast": 59131,
+  "standoff_blocked_dropped": 28955,
+  "grazing_probe_used": 9327,
+  "normal_sign_flipped_(-n)": 26832,
+  "poses_in_export": 30176,
+  "unique_positions": 5080
+ },
+ "rerun_bit_identical": {
+  "counts": true,
+  "origins": true,
+  "status": true,
+  "nsign": true
+ },
+ "readable_pairs": 26635,
+ "poses_reading_any": 13574,
+ "shortlisted_positions": 2824,
+ "valid_gauges": 28,
+ "invalid": [
+  "MyGauge28",
+  "MyGauge29"
+ ],
+ "ceiling": {
+  "d0cm": 28,
+  "d5cm": 28,
+  "d10cm": 28,
+  "d25cm": 28
+ },
+ "ceiling_over_CS-v1_24": {
+  "d0cm": 24,
+  "d10cm": 24
+ },
+ "support_per_gauge": {
+  "MyGauge0": [
+   128,
+   76,
+   51,
+   17
+  ],
+  "MyGauge1": [
+   207,
+   89,
+   55,
+   24
+  ],
+  "MyGauge2": [
+   123,
+   69,
+   51,
+   15
+  ],
+  "MyGauge3": [
+   94,
+   45,
+   32,
+   11
+  ],
+  "MyGauge4": [
+   627,
+   111,
+   59,
+   25
+  ],
+  "MyGauge5": [
+   147,
+   73,
+   49,
+   17
+  ],
+  "MyGauge6": [
+   839,
+   147,
+   84,
+   37
+  ],
+  "MyGauge7": [
+   464,
+   83,
+   50,
+   21
+  ],
+  "MyGauge8": [
+   478,
+   84,
+   49,
+   19
+  ],
+  "MyGauge9": [
+   128,
+   75,
+   52,
+   23
+  ],
+  "MyGauge10": [
+   113,
+   55,
+   32,
+   13
+  ],
+  "MyGauge11": [
+   257,
+   105,
+   63,
+   22
+  ],
+  "MyGauge12": [
+   498,
+   113,
+   63,
+   24
+  ],
+  "MyGauge13": [
+   695,
+   142,
+   83,
+   41
+  ],
+  "MyGauge14": [
+   685,
+   117,
+   63,
+   28
+  ],
+  "MyGauge15": [
+   438,
+   87,
+   47,
+   19
+  ],
+  "MyGauge16": [
+   217,
+   90,
+   53,
+   24
+  ],
+  "MyGauge17": [
+   23,
+   18,
+   11,
+   6
+  ],
+  "MyGauge18": [
+   95,
+   55,
+   37,
+   19
+  ],
+  "MyGauge19": [
+   468,
+   105,
+   64,
+   29
+  ],
+  "MyGauge20": [
+   110,
+   40,
+   30,
+   12
+  ],
+  "MyGauge21": [
+   96,
+   42,
+   27,
+   11
+  ],
+  "MyGauge22": [
+   493,
+   107,
+   64,
+   29
+  ],
+  "MyGauge23": [
+   354,
+   69,
+   38,
+   17
+  ],
+  "MyGauge24": [
+   133,
+   57,
+   36,
+   13
+  ],
+  "MyGauge25": [
+   395,
+   59,
+   32,
+   16
+  ],
+  "MyGauge26": [
+   197,
+   112,
+   71,
+   33
+  ],
+  "MyGauge27": [
+   172,
+   101,
+   67,
+   29
+  ],
+  "MyGauge28": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "MyGauge29": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "strict_view": {
+  "euclid<=2.0": {
+   "ceiling_d10": "28/28",
+   "fail": [],
+   "MyGauge20_d10": 8,
+   "MyGauge21_d10": 6
+  },
+  "euclid<=2.0,off-normal<=60": {
+   "ceiling_d10": "26/28",
+   "fail": [
+    "MyGauge17",
+    "MyGauge21"
+   ],
+   "MyGauge20_d10": 6,
+   "MyGauge21_d10": 0
+  },
+  "euclid<=1.5,off-normal<=45": {
+   "ceiling_d10": "18/28",
+   "fail": [
+    "MyGauge1",
+    "MyGauge3",
+    "MyGauge5",
+    "MyGauge16",
+    "MyGauge17",
+    "MyGauge21",
+    "MyGauge23",
+    "MyGauge24",
+    "MyGauge25",
+    "MyGauge27"
+   ],
+   "MyGauge20_d10": 5,
+   "MyGauge21_d10": 0
+  }
+ },
+ "MyGauge20": {
+  "gauge": "MyGauge20",
+  "gauge_index": 20,
+  "n_support_poses": 182,
+  "n_support_positions": 110,
+  "max_V": 1.0,
+  "support_diameter_m": 4.655427447900039,
+  "count_d0cm": 110,
+  "has2_d0cm": true,
+  "count_d5cm": 40,
+  "has2_d5cm": true,
+  "count_d10cm": 30,
+  "has2_d10cm": true,
+  "count_d25cm": 12,
+  "has2_d25cm": true
+ },
+ "MyGauge21": {
+  "gauge": "MyGauge21",
+  "gauge_index": 21,
+  "n_support_poses": 235,
+  "n_support_positions": 96,
+  "max_V": 0.8999999761581421,
+  "support_diameter_m": 5.116599965954585,
+  "count_d0cm": 96,
+  "has2_d0cm": true,
+  "count_d5cm": 42,
+  "has2_d5cm": true,
+  "count_d10cm": 27,
+  "has2_d10cm": true,
+  "count_d25cm": 11,
+  "has2_d25cm": true
+ },
+ "git_commit": "d06debf522a68c520351d6750b4bad4df23cdcd1-dirty",
+ "rev_common_load": {
+  "n_cand": 13574,
+  "n_critical": 28
+ }
+}

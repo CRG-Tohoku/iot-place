@@ -1,0 +1,11 @@
+target_id,stratum,prediction_5pct,view_angle_deg,case_px,H,distance_m,V,gauge,pose_index,plans
+T01,inside,success,3.27,36.86,1080,1.8395,1.0,/World/Meshes/MyGauge5,3058,sel_on_Vpx
+T02,inside,success,18.3,36.8,1080,1.8428,1.0,/World/Meshes/MyGauge14,24974,sel_on_Vpx
+T03,inside,success,24.51,29.16,480,1.0337,1.0,/World/Meshes/MyGauge12,11029,sel_on_Vpx
+T04,inside,success,27.8,64.55,1080,1.0505,0.9,/World/Meshes/MyGauge10,5423,sel_on_V
+T05,near,success,3.97,19.38,480,1.5555,1.0,/World/Meshes/MyGauge12,20952,sel_on_V
+T06,near,success,31.9,32.5,480,0.9272,1.0,/World/Meshes/MyGauge0,2785,sel_on_Vpx
+T07,near,failure,49.17,14.87,480,2.0273,1.0,/World/Meshes/MyGauge27,29662,sel_on_V
+T08,outside,failure,25.33,13.95,480,2.1606,1.0,/World/Meshes/MyGauge23,13463,sel_on_V
+T09,outside,failure,46.16,25.77,1080,2.6318,1.0,/World/Meshes/MyGauge23,20952,sel_on_V
+T10,outside,failure,49.5,30.96,1080,2.1901,0.8,/World/Meshes/MyGauge8,2977,sel_on_V

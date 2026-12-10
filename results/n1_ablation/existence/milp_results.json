@@ -1,0 +1,147 @@
+{
+ "Kstar_d0": {
+  "status": 0,
+  "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "runtime_s": 0.05992579460144043,
+  "n_vars": 13574,
+  "n_positions": 2824,
+  "n_conflict_pairs": 0,
+  "gauges_double_coverable": 28,
+  "K": 15,
+  "selection": [
+   259,
+   284,
+   351,
+   355,
+   369,
+   2163,
+   2170,
+   4396,
+   11829,
+   12719,
+   12935,
+   13256,
+   13268,
+   13498,
+   13514
+  ],
+  "dual_bound": 15.0,
+  "mip_gap": 0.0,
+  "verify": {
+   "min_views": 2,
+   "double_cover": true,
+   "distinct_positions": true,
+   "separation_ok": true
+  }
+ },
+ "K_LB_d0": {
+  "status": 0,
+  "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "runtime_s": 0.3073725700378418,
+  "n_vars": 13574,
+  "n_positions": 2824,
+  "n_conflict_pairs": 0,
+  "gauges_double_coverable": 28,
+  "K": 15,
+  "selection": [
+   598,
+   602,
+   1341,
+   1347,
+   2170,
+   2181,
+   2847,
+   2856,
+   11896,
+   12347,
+   12401,
+   12890,
+   13193,
+   13389,
+   13537
+  ],
+  "dual_bound": 15.0,
+  "mip_gap": 0.0,
+  "verify": {
+   "min_views": 2,
+   "double_cover": true,
+   "distinct_positions": true,
+   "separation_ok": true
+  }
+ },
+ "Kstar_d10": {
+  "status": 0,
+  "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "runtime_s": 1.1594171524047852,
+  "n_vars": 13574,
+  "n_positions": 2824,
+  "n_conflict_pairs": 102673,
+  "gauges_double_coverable": 28,
+  "K": 15,
+  "selection": [
+   79,
+   264,
+   339,
+   815,
+   1443,
+   1840,
+   2128,
+   2376,
+   4957,
+   6615,
+   12460,
+   12478,
+   12940,
+   12973,
+   13126
+  ],
+  "dual_bound": 15.0,
+  "mip_gap": 0.0,
+  "verify": {
+   "min_views": 2,
+   "double_cover": true,
+   "distinct_positions": true,
+   "separation_ok": true
+  }
+ },
+ "K_LB_d10": {
+  "status": 0,
+  "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "runtime_s": 1.285792589187622,
+  "n_vars": 13574,
+  "n_positions": 2824,
+  "n_conflict_pairs": 102673,
+  "gauges_double_coverable": 28,
+  "K": 15,
+  "selection": [
+   259,
+   601,
+   1341,
+   1377,
+   1828,
+   1869,
+   2428,
+   2856,
+   3164,
+   10471,
+   12354,
+   12401,
+   12441,
+   13017,
+   13514
+  ],
+  "dual_bound": 15.0,
+  "mip_gap": 0.0,
+  "verify": {
+   "min_views": 2,
+   "double_cover": true,
+   "distinct_positions": true,
+   "separation_ok": true
+  }
+ },
+ "_meta": {
+  "scipy": "1.17.0",
+  "time_limit_s": 600.0,
+  "cs_sha256": "5af86ca415e31207dcbc1c9c09f889e77f1bec7168dcdde7204859fff60ba7e8"
+ }
+}

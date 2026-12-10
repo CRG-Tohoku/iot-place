@@ -1,0 +1,386 @@
+{
+ "as_submitted": {
+  "K": 15,
+  "model": "as_submitted",
+  "per_method": {
+   "B5": {
+    "verdict": "UNSUPPORTED",
+    "classifications": {
+     "B1|expected_coverage": "better",
+     "B1|cvar_outage": "better",
+     "B2|expected_coverage": "inconclusive",
+     "B2|cvar_outage": "better",
+     "B3|expected_coverage": "worse",
+     "B3|cvar_outage": "worse",
+     "B4|expected_coverage": "inconclusive",
+     "B4|cvar_outage": "worse"
+    },
+    "strongest_baseline": {
+     "expected_coverage": "B3",
+     "cvar_outage": "B3"
+    },
+    "vs_strongest": {
+     "expected_coverage": "worse",
+     "cvar_outage": "worse"
+    },
+    "literal_flags": {
+     "all_better": false,
+     "qualified_clause": false,
+     "unsupported_clause": true
+    }
+   },
+   "B5n": {
+    "verdict": "UNSUPPORTED",
+    "classifications": {
+     "B1|expected_coverage": "better",
+     "B1|cvar_outage": "better",
+     "B2|expected_coverage": "better",
+     "B2|cvar_outage": "better",
+     "B3|expected_coverage": "inconclusive",
+     "B3|cvar_outage": "worse",
+     "B4|expected_coverage": "inconclusive",
+     "B4|cvar_outage": "worse"
+    },
+    "strongest_baseline": {
+     "expected_coverage": "B3",
+     "cvar_outage": "B3"
+    },
+    "vs_strongest": {
+     "expected_coverage": "inconclusive",
+     "cvar_outage": "worse"
+    },
+    "literal_flags": {
+     "all_better": false,
+     "qualified_clause": false,
+     "unsupported_clause": true
+    }
+   }
+  },
+  "overall": "UNSUPPORTED",
+  "rule": "SURVIVES: B5 or B5n better than every B1-B4 on both primary endpoints; QUALIFIED: better than some, inconclusive (never worse) vs the rest; UNSUPPORTED: worse or inconclusive vs the strongest of B1-B4 on both endpoints (strongest = best mean per endpoint). UNSUPPORTED is checked before QUALIFIED because the two clauses can overlap (see \u00a79 deviation log).",
+  "budget_effect_example_9_vs_15": {
+   "expected_coverage": {
+    "B5@15 - B0@9 (total, as submitted)": {
+     "mean": 0.09600357142857138,
+     "ci": [
+      0.09331633610756596,
+      0.09869080674957681
+     ],
+     "cls": "better"
+    },
+    "B1@15 - B0@9 (budget via redundancy fill)": {
+     "mean": 0.07837857142857141,
+     "ci": [
+      0.07698112645291047,
+      0.07977601640423235
+     ],
+     "cls": "better"
+    },
+    "B5@15 - B1@15 (method at equal budget)": {
+     "mean": 0.01762499999999998,
+     "ci": [
+      0.015284033444377967,
+      0.019965966555621995
+     ],
+     "cls": "better"
+    }
+   },
+   "cvar_outage": {
+    "B5@15 - B0@9 (total, as submitted)": {
+     "mean": -5.4185,
+     "ci": [
+      -5.602235195890716,
+      -5.234764804109283
+     ],
+     "cls": "better"
+    },
+    "B1@15 - B0@9 (budget via redundancy fill)": {
+     "mean": -4.194,
+     "ci": [
+      -4.362116639343046,
+      -4.0258833606569535
+     ],
+     "cls": "better"
+    },
+    "B5@15 - B1@15 (method at equal budget)": {
+     "mean": -1.2245000000000001,
+     "ci": [
+      -1.339041633745115,
+      -1.1099583662548853
+     ],
+     "cls": "better"
+    }
+   },
+   "worst_case_coverage": {
+    "B5@15 - B0@9 (total, as submitted)": {
+     "mean": 0.1607142857142857,
+     "ci": [
+      0.11687774739478862,
+      0.20455082403378277
+     ],
+     "cls": "better"
+    },
+    "B1@15 - B0@9 (budget via redundancy fill)": {
+     "mean": 0.1392857142857143,
+     "ci": [
+      0.1003555301775717,
+      0.17821589839385688
+     ],
+     "cls": "better"
+    },
+    "B5@15 - B1@15 (method at equal budget)": {
+     "mean": 0.021428571428571425,
+     "ci": [
+      -0.035313449497506894,
+      0.07817059235464974
+     ],
+     "cls": "inconclusive"
+    }
+   },
+   "service_probability": {
+    "B5@15 - B0@9 (total, as submitted)": {
+     "mean": 0.4252000000000001,
+     "ci": [
+      0.39766134347213006,
+      0.4527386565278701
+     ],
+     "cls": "better"
+    },
+    "B1@15 - B0@9 (budget via redundancy fill)": {
+     "mean": 0.34809999999999997,
+     "ci": [
+      0.3354721318964759,
+      0.36072786810352403
+     ],
+     "cls": "better"
+    },
+    "B5@15 - B1@15 (method at equal budget)": {
+     "mean": 0.0771,
+     "ci": [
+      0.04661293514882092,
+      0.10758706485117908
+     ],
+     "cls": "better"
+    }
+   },
+   "n1_achievable": {
+    "B5@15 - B0@9 (total, as submitted)": {
+     "mean": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "cls": "inconclusive"
+    },
+    "B1@15 - B0@9 (budget via redundancy fill)": {
+     "mean": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "cls": "inconclusive"
+    },
+    "B5@15 - B1@15 (method at equal budget)": {
+     "mean": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "cls": "inconclusive"
+    }
+   }
+  }
+ },
+ "corrected": {
+  "K": 15,
+  "model": "corrected",
+  "per_method": {
+   "B5": {
+    "verdict": "UNSUPPORTED",
+    "classifications": {
+     "B1|expected_coverage": "better",
+     "B1|cvar_outage": "better",
+     "B2|expected_coverage": "better",
+     "B2|cvar_outage": "better",
+     "B3|expected_coverage": "worse",
+     "B3|cvar_outage": "inconclusive",
+     "B4|expected_coverage": "worse",
+     "B4|cvar_outage": "inconclusive"
+    },
+    "strongest_baseline": {
+     "expected_coverage": "B3",
+     "cvar_outage": "B3"
+    },
+    "vs_strongest": {
+     "expected_coverage": "worse",
+     "cvar_outage": "inconclusive"
+    },
+    "literal_flags": {
+     "all_better": false,
+     "qualified_clause": false,
+     "unsupported_clause": true
+    }
+   },
+   "B5n": {
+    "verdict": "UNSUPPORTED",
+    "classifications": {
+     "B1|expected_coverage": "better",
+     "B1|cvar_outage": "better",
+     "B2|expected_coverage": "better",
+     "B2|cvar_outage": "better",
+     "B3|expected_coverage": "worse",
+     "B3|cvar_outage": "worse",
+     "B4|expected_coverage": "inconclusive",
+     "B4|cvar_outage": "inconclusive"
+    },
+    "strongest_baseline": {
+     "expected_coverage": "B3",
+     "cvar_outage": "B3"
+    },
+    "vs_strongest": {
+     "expected_coverage": "worse",
+     "cvar_outage": "worse"
+    },
+    "literal_flags": {
+     "all_better": false,
+     "qualified_clause": false,
+     "unsupported_clause": true
+    }
+   }
+  },
+  "overall": "UNSUPPORTED",
+  "rule": "SURVIVES: B5 or B5n better than every B1-B4 on both primary endpoints; QUALIFIED: better than some, inconclusive (never worse) vs the rest; UNSUPPORTED: worse or inconclusive vs the strongest of B1-B4 on both endpoints (strongest = best mean per endpoint). UNSUPPORTED is checked before QUALIFIED because the two clauses can overlap (see \u00a79 deviation log).",
+  "budget_effect_example_9_vs_15": {
+   "expected_coverage": {
+    "B5@15 - B0@9 (total, as submitted)": {
+     "mean": 0.1265071428571428,
+     "ci": [
+      0.12341146258239394,
+      0.12960282313189164
+     ],
+     "cls": "better"
+    },
+    "B1@15 - B0@9 (budget via redundancy fill)": {
+     "mean": 0.0989035714285714,
+     "ci": [
+      0.09716097656878407,
+      0.10064616628835872
+     ],
+     "cls": "better"
+    },
+    "B5@15 - B1@15 (method at equal budget)": {
+     "mean": 0.027603571428571415,
+     "ci": [
+      0.024105624629631506,
+      0.031101518227511324
+     ],
+     "cls": "better"
+    }
+   },
+   "cvar_outage": {
+    "B5@15 - B0@9 (total, as submitted)": {
+     "mean": -6.9254999999999995,
+     "ci": [
+      -7.1338514298991,
+      -6.717148570100899
+     ],
+     "cls": "better"
+    },
+    "B1@15 - B0@9 (budget via redundancy fill)": {
+     "mean": -5.5424999999999995,
+     "ci": [
+      -5.7646246760380295,
+      -5.3203753239619695
+     ],
+     "cls": "better"
+    },
+    "B5@15 - B1@15 (method at equal budget)": {
+     "mean": -1.3830000000000002,
+     "ci": [
+      -1.5317617350530708,
+      -1.2342382649469297
+     ],
+     "cls": "better"
+    }
+   },
+   "worst_case_coverage": {
+    "B5@15 - B0@9 (total, as submitted)": {
+     "mean": 0.225,
+     "ci": [
+      0.13980181298038927,
+      0.31019818701961077
+     ],
+     "cls": "better"
+    },
+    "B1@15 - B0@9 (budget via redundancy fill)": {
+     "mean": 0.22857142857142856,
+     "ci": [
+      0.1940860308926831,
+      0.263056826250174
+     ],
+     "cls": "better"
+    },
+    "B5@15 - B1@15 (method at equal budget)": {
+     "mean": -0.0035714285714285865,
+     "ci": [
+      -0.08910939036713228,
+      0.0819665332242751
+     ],
+     "cls": "inconclusive"
+    }
+   },
+   "service_probability": {
+    "B5@15 - B0@9 (total, as submitted)": {
+     "mean": 0.45990000000000003,
+     "ci": [
+      0.42618776705052014,
+      0.4936122329494799
+     ],
+     "cls": "better"
+    },
+    "B1@15 - B0@9 (budget via redundancy fill)": {
+     "mean": 0.24580000000000002,
+     "ci": [
+      0.23375580876272717,
+      0.25784419123727287
+     ],
+     "cls": "better"
+    },
+    "B5@15 - B1@15 (method at equal budget)": {
+     "mean": 0.2141,
+     "ci": [
+      0.17502206322693073,
+      0.25317793677306927
+     ],
+     "cls": "better"
+    }
+   },
+   "n1_achievable": {
+    "B5@15 - B0@9 (total, as submitted)": {
+     "mean": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "cls": "inconclusive"
+    },
+    "B1@15 - B0@9 (budget via redundancy fill)": {
+     "mean": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "cls": "inconclusive"
+    },
+    "B5@15 - B1@15 (method at equal budget)": {
+     "mean": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "cls": "inconclusive"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+demo_out/
+reproduced/
+isaac/work/
+# outputs of re-runs (the shipped copies are in results/)
+experiments/*/runs/
+experiments/sensitivity/raw/
+experiments/sensitivity/*.csv
+experiments/sensitivity/statistical_report*.md
+experiments/n1_ablation/existence/out/

@@ -1,0 +1,263 @@
+{
+ "git_commit": "d06debf522a68c520351d6750b4bad4df23cdcd1-dirty",
+ "time": "2026-11-28T14:32:45",
+ "python": "3.12.3",
+ "numpy": "1.26.4",
+ "p_source": "visibility_proxy",
+ "p_source_meaning": "probability the GEOMETRY survives the modelled disturbances; NOT a validated reading probability",
+ "run_id": "N1-05-CSv3-d0",
+ "wp": "WP3 N-1 ablation",
+ "stages": [
+  "main",
+  "oracle",
+  "scaling"
+ ],
+ "cs_id": "CS-v3",
+ "cs_path": "data/cs_v3/visibility_export_cs_v3.npz",
+ "shortlist_cap": null,
+ "continuity": true,
+ "min_distance_m": 0.0,
+ "ls_K": [],
+ "cs_sha256": "5af86ca415e31207dcbc1c9c09f889e77f1bec7168dcdde7204859fff60ba7e8",
+ "model": "corrected",
+ "reps": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "K": [
+  10,
+  15,
+  20,
+  30
+ ],
+ "M_lazy": 50,
+ "oracle_n": [
+  20,
+  30,
+  40
+ ],
+ "oracle_k": [
+  2,
+  3,
+  4
+ ],
+ "scaling_counts": [
+  250,
+  500,
+  1000,
+  2130,
+  13574
+ ],
+ "sel_config_hashes": {
+  "0": "94a9cc693cbfb697",
+  "1": "f1d117f5151c9e10",
+  "2": "34d439bc93463d3b",
+  "3": "afaf3a9f9786e206",
+  "4": "047e19cf1332b35b",
+  "5": "43754c807eb7aa38",
+  "6": "772b88ea25bf0b74",
+  "7": "aedbd0197cabd8bc",
+  "8": "3d9da7718e9bab18",
+  "9": "476c82dcd39d8cc9"
+ },
+ "eval_config_hashes": {
+  "0": "f8833016560adbaf",
+  "1": "36bb07c9ba46c01f",
+  "2": "ce1419bcf477b99d",
+  "3": "39c25bbb466724d6",
+  "4": "544611ff13aeb2e3",
+  "5": "8cbd315266a8297a",
+  "6": "da06d4b0cc7d6eb6",
+  "7": "5d1852a108434513",
+  "8": "7e4e2713a5d07063",
+  "9": "31f0f59f0315ff04"
+ },
+ "weights": {
+  "A": "w_exp=1,w_serv=1,w_risk=0.25,w_n1=0",
+  "B": "w_risk=0.25,w_n1=1 (achievable)",
+  "C": "B objective on top-50 of A surrogate",
+  "D": "w_risk=1/24,w_n1=1",
+  "B5n": "w_risk=1/24,w_n1=0"
+ },
+ "sha256": {
+  "rev_common": "fa86ecc7d514800bf1f3f76b14534e6e74eb0cc2d9c822e9387fac5c5014c1e4",
+  "n1_core": "18fd5efa7052391fe8b0d9a9b67173d0bba023ac0e5df5b9840f651fb38cbd18",
+  "this_script": "cdd5c9ba2f9c06dafc45e6f12a6a53b8375f10aef6b851deafd35689cbc8209a"
+ },
+ "results": [
+  {
+   "stage": "scaling",
+   "K": 15,
+   "rows": 25
+  },
+  {
+   "stage": "main",
+   "r": 0,
+   "greedy_len": {
+    "A": 30,
+    "B": 30,
+    "C": 30,
+    "D": 30,
+    "B5n": 30
+   }
+  },
+  {
+   "stage": "main",
+   "r": 1,
+   "greedy_len": {
+    "A": 30,
+    "B": 30,
+    "C": 30,
+    "D": 30,
+    "B5n": 30
+   }
+  },
+  {
+   "stage": "main",
+   "r": 2,
+   "greedy_len": {
+    "A": 30,
+    "B": 30,
+    "C": 30,
+    "D": 30,
+    "B5n": 30
+   }
+  },
+  {
+   "stage": "main",
+   "r": 3,
+   "greedy_len": {
+    "A": 30,
+    "B": 30,
+    "C": 30,
+    "D": 30,
+    "B5n": 30
+   }
+  },
+  {
+   "stage": "main",
+   "r": 4,
+   "greedy_len": {
+    "A": 30,
+    "B": 30,
+    "C": 30,
+    "D": 30,
+    "B5n": 30
+   }
+  },
+  {
+   "stage": "main",
+   "r": 5,
+   "greedy_len": {
+    "A": 30,
+    "B": 30,
+    "C": 30,
+    "D": 30,
+    "B5n": 30
+   }
+  },
+  {
+   "stage": "main",
+   "r": 6,
+   "greedy_len": {
+    "A": 30,
+    "B": 30,
+    "C": 30,
+    "D": 30,
+    "B5n": 30
+   }
+  },
+  {
+   "stage": "main",
+   "r": 7,
+   "greedy_len": {
+    "A": 30,
+    "B": 30,
+    "C": 30,
+    "D": 30,
+    "B5n": 30
+   }
+  },
+  {
+   "stage": "main",
+   "r": 8,
+   "greedy_len": {
+    "A": 30,
+    "B": 30,
+    "C": 30,
+    "D": 30,
+    "B5n": 30
+   }
+  },
+  {
+   "stage": "main",
+   "r": 9,
+   "greedy_len": {
+    "A": 30,
+    "B": 30,
+    "C": 30,
+    "D": 30,
+    "B5n": 30
+   }
+  },
+  {
+   "stage": "oracle",
+   "r": 0,
+   "n_rows": 45
+  },
+  {
+   "stage": "oracle",
+   "r": 1,
+   "n_rows": 45
+  },
+  {
+   "stage": "oracle",
+   "r": 2,
+   "n_rows": 45
+  },
+  {
+   "stage": "oracle",
+   "r": 3,
+   "n_rows": 45
+  },
+  {
+   "stage": "oracle",
+   "r": 4,
+   "n_rows": 45
+  },
+  {
+   "stage": "oracle",
+   "r": 5,
+   "n_rows": 45
+  },
+  {
+   "stage": "oracle",
+   "r": 6,
+   "n_rows": 45
+  },
+  {
+   "stage": "oracle",
+   "r": 7,
+   "n_rows": 45
+  },
+  {
+   "stage": "oracle",
+   "r": 8,
+   "n_rows": 45
+  },
+  {
+   "stage": "oracle",
+   "r": 9,
+   "n_rows": 45
+  }
+ ],
+ "wall_s": 5171.17568898201
+}

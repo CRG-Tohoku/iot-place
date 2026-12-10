@@ -1,0 +1,296 @@
+{
+ "git_commit": "a2189840c46fba12366af743a254e2bcc0e2b9ac-dirty",
+ "time": "2026-11-28T12:18:27",
+ "python": "3.12.3",
+ "numpy": "1.26.4",
+ "p_source": "visibility_proxy",
+ "p_source_meaning": "probability the GEOMETRY survives the modelled disturbances; NOT a validated reading probability",
+ "run_id": "EB01-CSv1",
+ "wp": "WP1 equal budget",
+ "script": "experiments/equal_budget/run_equal_budget.py",
+ "cs_id": "CS-v1",
+ "cs_path": "data/cs_v1/visibility_export.npz",
+ "cs_sha256": "cada4f3837b5ab79dd377d5df9137c8436d3ea0b0950e0b4b61f4b9da00af9c7",
+ "models": [
+  "corrected",
+  "as_submitted"
+ ],
+ "reps": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "K": [
+  9,
+  10,
+  12,
+  15,
+  20,
+  30
+ ],
+ "methods": [
+  "B0",
+  "B1",
+  "B2",
+  "B3",
+  "B4",
+  "B5",
+  "B5n",
+  "B6",
+  "RND"
+ ],
+ "S_sel": 100,
+ "S_eval": 1000,
+ "sel_seeds": {
+  "0": 1000,
+  "1": 1001,
+  "2": 1002,
+  "3": 1003,
+  "4": 1004,
+  "5": 1005,
+  "6": 1006,
+  "7": 1007,
+  "8": 1008,
+  "9": 1009
+ },
+ "eval_seeds": {
+  "0": 2000,
+  "1": 2001,
+  "2": 2002,
+  "3": 2003,
+  "4": 2004,
+  "5": 2005,
+  "6": 2006,
+  "7": 2007,
+  "8": 2008,
+  "9": 2009
+ },
+ "sel_config_hashes": {
+  "0": "94a9cc693cbfb697",
+  "1": "f1d117f5151c9e10",
+  "2": "34d439bc93463d3b",
+  "3": "afaf3a9f9786e206",
+  "4": "047e19cf1332b35b",
+  "5": "43754c807eb7aa38",
+  "6": "772b88ea25bf0b74",
+  "7": "aedbd0197cabd8bc",
+  "8": "3d9da7718e9bab18",
+  "9": "476c82dcd39d8cc9"
+ },
+ "eval_config_hashes": {
+  "0": "f8833016560adbaf",
+  "1": "36bb07c9ba46c01f",
+  "2": "ce1419bcf477b99d",
+  "3": "39c25bbb466724d6",
+  "4": "544611ff13aeb2e3",
+  "5": "8cbd315266a8297a",
+  "6": "da06d4b0cc7d6eb6",
+  "7": "5d1852a108434513",
+  "8": "7e4e2713a5d07063",
+  "9": "31f0f59f0315ff04"
+ },
+ "uncertainty": {
+  "position_error_sigma_m": 0.02,
+  "yaw_error_sigma_deg": 2.0,
+  "occlusion_probability": 0.05,
+  "occlusion_zone_probability": 0.05,
+  "failure_probability": 0.02,
+  "lighting_conditions": [
+   [
+    "nominal",
+    0.7
+   ],
+   [
+    "dim",
+    0.15
+   ],
+   [
+    "glare",
+    0.1
+   ],
+   [
+    "low_contrast",
+    0.05
+   ]
+  ]
+ },
+ "tau": 0.5,
+ "cvar_alpha": 0.2,
+ "rnd_seed": "default_rng([7, r, K])",
+ "sha256": {
+  "rev_common": "9ce3f293d1b28075593660bf1265872bb3832300b3ebc7c91a96627c7ed71540",
+  "baselines": "0a9f043e10debe5066f2899151becb9c6a1db8c6c29f31580c46d7cb33d68654",
+  "preregistration": "bc53f891edee7b0fee64be7fb863684ae2716149dbf17d8e70d8a25d5138c33d",
+  "this_script": "05302fd619982cdb61b8c4114eef927286525ac3b27f31813175543b7c24530a"
+ },
+ "timing": [
+  {
+   "model": "as_submitted",
+   "r": 0,
+   "tensor_s": 20.865844249725342,
+   "total_s": 38.62518548965454,
+   "sel_config_hash": "94a9cc693cbfb697",
+   "eval_config_hash": "f8833016560adbaf"
+  },
+  {
+   "model": "as_submitted",
+   "r": 1,
+   "tensor_s": 26.084805727005005,
+   "total_s": 45.74992537498474,
+   "sel_config_hash": "f1d117f5151c9e10",
+   "eval_config_hash": "36bb07c9ba46c01f"
+  },
+  {
+   "model": "as_submitted",
+   "r": 2,
+   "tensor_s": 18.77910876274109,
+   "total_s": 36.027857542037964,
+   "sel_config_hash": "34d439bc93463d3b",
+   "eval_config_hash": "ce1419bcf477b99d"
+  },
+  {
+   "model": "as_submitted",
+   "r": 3,
+   "tensor_s": 18.576441526412964,
+   "total_s": 36.76537775993347,
+   "sel_config_hash": "afaf3a9f9786e206",
+   "eval_config_hash": "39c25bbb466724d6"
+  },
+  {
+   "model": "as_submitted",
+   "r": 4,
+   "tensor_s": 20.235806465148926,
+   "total_s": 45.120431423187256,
+   "sel_config_hash": "047e19cf1332b35b",
+   "eval_config_hash": "544611ff13aeb2e3"
+  },
+  {
+   "model": "as_submitted",
+   "r": 5,
+   "tensor_s": 18.94861388206482,
+   "total_s": 37.03226900100708,
+   "sel_config_hash": "43754c807eb7aa38",
+   "eval_config_hash": "8cbd315266a8297a"
+  },
+  {
+   "model": "as_submitted",
+   "r": 6,
+   "tensor_s": 19.436604976654053,
+   "total_s": 43.129581928253174,
+   "sel_config_hash": "772b88ea25bf0b74",
+   "eval_config_hash": "da06d4b0cc7d6eb6"
+  },
+  {
+   "model": "as_submitted",
+   "r": 7,
+   "tensor_s": 19.295791387557983,
+   "total_s": 44.10454511642456,
+   "sel_config_hash": "aedbd0197cabd8bc",
+   "eval_config_hash": "5d1852a108434513"
+  },
+  {
+   "model": "as_submitted",
+   "r": 8,
+   "tensor_s": 19.525100469589233,
+   "total_s": 44.69540023803711,
+   "sel_config_hash": "3d9da7718e9bab18",
+   "eval_config_hash": "7e4e2713a5d07063"
+  },
+  {
+   "model": "as_submitted",
+   "r": 9,
+   "tensor_s": 19.65277671813965,
+   "total_s": 44.413270235061646,
+   "sel_config_hash": "476c82dcd39d8cc9",
+   "eval_config_hash": "31f0f59f0315ff04"
+  },
+  {
+   "model": "corrected",
+   "r": 0,
+   "tensor_s": 20.582441329956055,
+   "total_s": 42.9138560295105,
+   "sel_config_hash": "94a9cc693cbfb697",
+   "eval_config_hash": "f8833016560adbaf"
+  },
+  {
+   "model": "corrected",
+   "r": 1,
+   "tensor_s": 19.47607684135437,
+   "total_s": 45.93527150154114,
+   "sel_config_hash": "f1d117f5151c9e10",
+   "eval_config_hash": "36bb07c9ba46c01f"
+  },
+  {
+   "model": "corrected",
+   "r": 2,
+   "tensor_s": 19.46369457244873,
+   "total_s": 38.79345369338989,
+   "sel_config_hash": "34d439bc93463d3b",
+   "eval_config_hash": "ce1419bcf477b99d"
+  },
+  {
+   "model": "corrected",
+   "r": 3,
+   "tensor_s": 19.455543756484985,
+   "total_s": 38.359394788742065,
+   "sel_config_hash": "afaf3a9f9786e206",
+   "eval_config_hash": "39c25bbb466724d6"
+  },
+  {
+   "model": "corrected",
+   "r": 4,
+   "tensor_s": 19.528707027435303,
+   "total_s": 39.84702730178833,
+   "sel_config_hash": "047e19cf1332b35b",
+   "eval_config_hash": "544611ff13aeb2e3"
+  },
+  {
+   "model": "corrected",
+   "r": 5,
+   "tensor_s": 19.084162712097168,
+   "total_s": 37.9584219455719,
+   "sel_config_hash": "43754c807eb7aa38",
+   "eval_config_hash": "8cbd315266a8297a"
+  },
+  {
+   "model": "corrected",
+   "r": 6,
+   "tensor_s": 19.222089052200317,
+   "total_s": 38.51621198654175,
+   "sel_config_hash": "772b88ea25bf0b74",
+   "eval_config_hash": "da06d4b0cc7d6eb6"
+  },
+  {
+   "model": "corrected",
+   "r": 7,
+   "tensor_s": 19.556060791015625,
+   "total_s": 46.13253688812256,
+   "sel_config_hash": "aedbd0197cabd8bc",
+   "eval_config_hash": "5d1852a108434513"
+  },
+  {
+   "model": "corrected",
+   "r": 8,
+   "tensor_s": 20.52745532989502,
+   "total_s": 45.44725799560547,
+   "sel_config_hash": "3d9da7718e9bab18",
+   "eval_config_hash": "7e4e2713a5d07063"
+  },
+  {
+   "model": "corrected",
+   "r": 9,
+   "tensor_s": 19.74610662460327,
+   "total_s": 46.14445972442627,
+   "sel_config_hash": "476c82dcd39d8cc9",
+   "eval_config_hash": "31f0f59f0315ff04"
+  }
+ ],
+ "wall_s": 90.86862707138062
+}

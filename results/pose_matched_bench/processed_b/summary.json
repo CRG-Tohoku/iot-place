@@ -1,0 +1,186 @@
+{
+ "label": "bench reproduction of facility view geometry (angle, pixel size); one gauge; oracle localisation; facility occlusion/background/lighting not reproduced; not facility images; DEVIATION: blackout-cloth background (envelope fitted on session-1 open background)",
+ "data": "pose_matched_2026-12-03b",
+ "angle_tol_deg": 5.0,
+ "success_rate_criterion": 0.8,
+ "n_targets_scored": 10,
+ "agreement": 0.4,
+ "agreement_ci95": [
+  0.16817758120350967,
+  0.6873304525498135
+ ],
+ "per_target": [
+  {
+   "target_id": "T01",
+   "stratum": "inside",
+   "prediction": "success",
+   "target_angle_deg": 3.27,
+   "target_case_px": 36.86,
+   "n_frames": 12,
+   "n_primary": 12,
+   "success_5pct": 0.5,
+   "ci95": [
+    0.2537781703934222,
+    0.7462218296065778
+   ],
+   "observed": "failure",
+   "agrees": false,
+   "median_angle_mismatch_deg": 0.3337815367643082
+  },
+  {
+   "target_id": "T02",
+   "stratum": "inside",
+   "prediction": "success",
+   "target_angle_deg": 18.3,
+   "target_case_px": 36.8,
+   "n_frames": 12,
+   "n_primary": 12,
+   "success_5pct": 0.75,
+   "ci95": [
+    0.46768966087934005,
+    0.9110599603710386
+   ],
+   "observed": "failure",
+   "agrees": false,
+   "median_angle_mismatch_deg": 0.22993307505500837
+  },
+  {
+   "target_id": "T03",
+   "stratum": "inside",
+   "prediction": "success",
+   "target_angle_deg": 24.51,
+   "target_case_px": 29.16,
+   "n_frames": 12,
+   "n_primary": 12,
+   "success_5pct": 0.75,
+   "ci95": [
+    0.46768966087934005,
+    0.9110599603710386
+   ],
+   "observed": "failure",
+   "agrees": false,
+   "median_angle_mismatch_deg": 0.3705365775109719
+  },
+  {
+   "target_id": "T04",
+   "stratum": "inside",
+   "prediction": "success",
+   "target_angle_deg": 27.8,
+   "target_case_px": 64.55,
+   "n_frames": 12,
+   "n_primary": 12,
+   "success_5pct": 0.5,
+   "ci95": [
+    0.2537781703934222,
+    0.7462218296065778
+   ],
+   "observed": "failure",
+   "agrees": false,
+   "median_angle_mismatch_deg": 0.8254676714821407
+  },
+  {
+   "target_id": "T05",
+   "stratum": "near",
+   "prediction": "success",
+   "target_angle_deg": 3.97,
+   "target_case_px": 19.38,
+   "n_frames": 12,
+   "n_primary": 12,
+   "success_5pct": 0.4166666666666667,
+   "ci95": [
+    0.19325746190524656,
+    0.6804926643446272
+   ],
+   "observed": "failure",
+   "agrees": false,
+   "median_angle_mismatch_deg": 0.7063198722773647
+  },
+  {
+   "target_id": "T06",
+   "stratum": "near",
+   "prediction": "success",
+   "target_angle_deg": 31.9,
+   "target_case_px": 32.5,
+   "n_frames": 12,
+   "n_primary": 12,
+   "success_5pct": 0.25,
+   "ci95": [
+    0.08894003962896138,
+    0.53231033912066
+   ],
+   "observed": "failure",
+   "agrees": false,
+   "median_angle_mismatch_deg": 0.42462151636039636
+  },
+  {
+   "target_id": "T07",
+   "stratum": "near",
+   "prediction": "failure",
+   "target_angle_deg": 49.17,
+   "target_case_px": 14.87,
+   "n_frames": 12,
+   "n_primary": 12,
+   "success_5pct": 0.0,
+   "ci95": [
+    0.0,
+    0.2425007574992425
+   ],
+   "observed": "failure",
+   "agrees": true,
+   "median_angle_mismatch_deg": 0.36824233137448914
+  },
+  {
+   "target_id": "T08",
+   "stratum": "outside",
+   "prediction": "failure",
+   "target_angle_deg": 25.33,
+   "target_case_px": 13.95,
+   "n_frames": 12,
+   "n_primary": 12,
+   "success_5pct": 0.0,
+   "ci95": [
+    0.0,
+    0.2425007574992425
+   ],
+   "observed": "failure",
+   "agrees": true,
+   "median_angle_mismatch_deg": 0.4295952326209864
+  },
+  {
+   "target_id": "T09",
+   "stratum": "outside",
+   "prediction": "failure",
+   "target_angle_deg": 46.16,
+   "target_case_px": 25.77,
+   "n_frames": 12,
+   "n_primary": 12,
+   "success_5pct": 0.25,
+   "ci95": [
+    0.08894003962896138,
+    0.53231033912066
+   ],
+   "observed": "failure",
+   "agrees": true,
+   "median_angle_mismatch_deg": 0.39563530981737927
+  },
+  {
+   "target_id": "T10",
+   "stratum": "outside",
+   "prediction": "failure",
+   "target_angle_deg": 49.5,
+   "target_case_px": 30.96,
+   "n_frames": 12,
+   "n_primary": 12,
+   "success_5pct": 0.25,
+   "ci95": [
+    0.08894003962896138,
+    0.53231033912066
+   ],
+   "observed": "failure",
+   "agrees": true,
+   "median_angle_mismatch_deg": 0.1369462698636994
+  }
+ ],
+ "smoke": false,
+ "native_diagnostic": false
+}

@@ -1,0 +1,149 @@
+{
+ "model": "corrected",
+ "cs_id": "CS-v3",
+ "r": 3,
+ "K": 9,
+ "method": "B6",
+ "method_name": "RobustMaxMin",
+ "sel_seed": 1003,
+ "eval_seed": 2003,
+ "sel_config_hash": "afaf3a9f9786e206",
+ "eval_config_hash": "39c25bbb466724d6",
+ "runtime_s": 1.9454498291015625,
+ "min_distance_m": 0.1,
+ "selected_candidate_indices": [
+  1942,
+  11859,
+  4832,
+  4989,
+  12396,
+  8933,
+  1036,
+  6748,
+  12445
+ ],
+ "selected_pose_indices": [
+  2947,
+  25442,
+  10171,
+  10386,
+  27098,
+  18106,
+  1455,
+  13646,
+  27293
+ ],
+ "selected_pos_ids": [
+  602,
+  2994,
+  2264,
+  1910,
+  2967,
+  1291,
+  442,
+  2359,
+  4146
+ ],
+ "positions": [
+  [
+   343.485979,
+   281.992529,
+   22.163275
+  ],
+  [
+   347.373504,
+   282.347397,
+   22.177047
+  ],
+  [
+   345.955932,
+   282.106585,
+   22.141541
+  ],
+  [
+   345.839751,
+   282.081124,
+   22.157517
+  ],
+  [
+   347.213311,
+   278.915301,
+   22.159994
+  ],
+  [
+   345.19411,
+   281.962748,
+   22.027999
+  ],
+  [
+   343.178278,
+   283.46087,
+   22.090223
+  ],
+  [
+   346.181402,
+   280.591028,
+   22.174337
+  ],
+  [
+   347.5856,
+   277.158551,
+   22.095537
+  ]
+ ],
+ "yaws": [
+  100.0,
+  220.0,
+  80.0,
+  180.0,
+  320.0,
+  320.0,
+  220.0,
+  0.0,
+  260.0
+ ],
+ "heldout": {
+  "n_devices": 9,
+  "n_distinct_positions": 9,
+  "nominal_coverage": 0.8571428571428571,
+  "expected_coverage": 0.7624642857142858,
+  "worst_case_coverage": 0.07142857142857142,
+  "cvar_outage": 11.785,
+  "expected_outage": 6.651,
+  "service_probability": 0.0,
+  "service_achievable": 0.0,
+  "n1_resilience": 0.0,
+  "n1_achievable": 0.0,
+  "n_achievable": 28
+ },
+ "insample": {
+  "n_devices": 9,
+  "n_distinct_positions": 9,
+  "nominal_coverage": 0.8571428571428571,
+  "expected_coverage": 0.7871428571428573,
+  "worst_case_coverage": 0.6071428571428571,
+  "cvar_outage": 9.5,
+  "expected_outage": 5.96,
+  "service_probability": 0.0,
+  "service_achievable": 0.0,
+  "n1_resilience": 0.0,
+  "n1_achievable": 0.0,
+  "n_achievable": 28
+ },
+ "heldout_cs1crit": {
+  "n_devices": 9,
+  "n_distinct_positions": 9,
+  "nominal_coverage": 0.9583333333333334,
+  "expected_coverage": 0.8584166666666667,
+  "worst_case_coverage": 0.08333333333333333,
+  "cvar_outage": 8.215,
+  "expected_outage": 3.398,
+  "service_probability": 0.0,
+  "service_achievable": 0.0,
+  "n1_resilience": 0.0,
+  "n1_achievable": 0.0,
+  "n_achievable": 24
+ },
+ "p_source": "visibility_proxy",
+ "note": "geometric visibility under the uncertainty model; not reading accuracy"
+}

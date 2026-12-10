@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper below."
+title: "Pre-Deployment Risk Assessment of IoT Camera Networks for Industrial Gauge Monitoring"
+type: software
+url: "https://connected-robotics.github.io/iot-place"
+repository-code: "https://github.com/CRG-Tohoku/iot-place"
+license: MIT
+authors:
+  - family-names: Bezerra
+    given-names: Ranulfo
+  - family-names: Ohno
+    given-names: Kazunori
+  - family-names: Tadokoro
+    given-names: Satoshi
+  - family-names: Yamazaki
+    given-names: Kimitoshi
+preferred-citation:
+  type: article
+  title: "Pre-Deployment Risk Assessment of IoT Camera Networks for Industrial Gauge Monitoring"
+  journal: "IEEE Internet of Things Journal"
+  notes: "Submitted, under review."
+  authors:
+    - family-names: Bezerra
+      given-names: Ranulfo
+    - family-names: Ohno
+      given-names: Kazunori
+    - family-names: Tadokoro
+      given-names: Satoshi
+    - family-names: Yamazaki
+      given-names: Kimitoshi

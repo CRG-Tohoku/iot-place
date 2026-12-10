@@ -1,0 +1,319 @@
+{
+ "git_commit": "d06debf522a68c520351d6750b4bad4df23cdcd1-dirty",
+ "time": "2026-11-28T14:32:45",
+ "python": "3.12.3",
+ "numpy": "1.26.4",
+ "p_source": "visibility_proxy",
+ "p_source_meaning": "probability the GEOMETRY survives the modelled disturbances; NOT a validated reading probability",
+ "run_id": "EB05-CSv3-d10",
+ "wp": "WP1 equal budget",
+ "script": "experiments/equal_budget/run_equal_budget.py",
+ "cs_id": "CS-v3",
+ "cs_path": "data/cs_v3/visibility_export_cs_v3.npz",
+ "shortlist_cap": null,
+ "continuity": true,
+ "min_distance_m": 0.1,
+ "cs_sha256": "5af86ca415e31207dcbc1c9c09f889e77f1bec7168dcdde7204859fff60ba7e8",
+ "models": [
+  "corrected",
+  "as_submitted"
+ ],
+ "reps": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "K": [
+  9,
+  10,
+  12,
+  15,
+  20,
+  30
+ ],
+ "methods": [
+  "B0",
+  "B1",
+  "B2",
+  "B3",
+  "B4",
+  "B5",
+  "B5n",
+  "B6",
+  "RND"
+ ],
+ "S_sel": 100,
+ "S_eval": 1000,
+ "sel_seeds": {
+  "0": 1000,
+  "1": 1001,
+  "2": 1002,
+  "3": 1003,
+  "4": 1004,
+  "5": 1005,
+  "6": 1006,
+  "7": 1007,
+  "8": 1008,
+  "9": 1009
+ },
+ "eval_seeds": {
+  "0": 2000,
+  "1": 2001,
+  "2": 2002,
+  "3": 2003,
+  "4": 2004,
+  "5": 2005,
+  "6": 2006,
+  "7": 2007,
+  "8": 2008,
+  "9": 2009
+ },
+ "sel_config_hashes": {
+  "0": "94a9cc693cbfb697",
+  "1": "f1d117f5151c9e10",
+  "2": "34d439bc93463d3b",
+  "3": "afaf3a9f9786e206",
+  "4": "047e19cf1332b35b",
+  "5": "43754c807eb7aa38",
+  "6": "772b88ea25bf0b74",
+  "7": "aedbd0197cabd8bc",
+  "8": "3d9da7718e9bab18",
+  "9": "476c82dcd39d8cc9"
+ },
+ "eval_config_hashes": {
+  "0": "f8833016560adbaf",
+  "1": "36bb07c9ba46c01f",
+  "2": "ce1419bcf477b99d",
+  "3": "39c25bbb466724d6",
+  "4": "544611ff13aeb2e3",
+  "5": "8cbd315266a8297a",
+  "6": "da06d4b0cc7d6eb6",
+  "7": "5d1852a108434513",
+  "8": "7e4e2713a5d07063",
+  "9": "31f0f59f0315ff04"
+ },
+ "uncertainty": {
+  "position_error_sigma_m": 0.02,
+  "yaw_error_sigma_deg": 2.0,
+  "occlusion_probability": 0.05,
+  "occlusion_zone_probability": 0.05,
+  "failure_probability": 0.02,
+  "lighting_conditions": [
+   [
+    "nominal",
+    0.7
+   ],
+   [
+    "dim",
+    0.15
+   ],
+   [
+    "glare",
+    0.1
+   ],
+   [
+    "low_contrast",
+    0.05
+   ]
+  ]
+ },
+ "tau": 0.5,
+ "cvar_alpha": 0.2,
+ "rnd_seed": "default_rng([7, r, K])",
+ "sha256": {
+  "rev_common": "fa86ecc7d514800bf1f3f76b14534e6e74eb0cc2d9c822e9387fac5c5014c1e4",
+  "baselines": "e6f0be03b9b547d31fb0eeddcea95da37897f056b84833429c8cbec8a65d807e",
+  "preregistration": "067c3a665f5c9260b43220b94e136d6568cfdd53b7d285d28e21f9967e23dc54",
+  "this_script": "29fcc0e963457f30aa258a778cfb3044eaa9b07db4ff1104d3f9940066c25050"
+ },
+ "timing": [
+  {
+   "model": "as_submitted",
+   "r": 0,
+   "selection_s": 232.96620965003967,
+   "total_s": 396.0120620727539,
+   "n_eval_columns": 195,
+   "sel_config_hash": "94a9cc693cbfb697",
+   "eval_config_hash": "f8833016560adbaf"
+  },
+  {
+   "model": "as_submitted",
+   "r": 1,
+   "selection_s": 153.95284366607666,
+   "total_s": 338.1106505393982,
+   "n_eval_columns": 187,
+   "sel_config_hash": "f1d117f5151c9e10",
+   "eval_config_hash": "36bb07c9ba46c01f"
+  },
+  {
+   "model": "as_submitted",
+   "r": 2,
+   "selection_s": 176.54805731773376,
+   "total_s": 321.0480399131775,
+   "n_eval_columns": 195,
+   "sel_config_hash": "34d439bc93463d3b",
+   "eval_config_hash": "ce1419bcf477b99d"
+  },
+  {
+   "model": "as_submitted",
+   "r": 3,
+   "selection_s": 261.3013105392456,
+   "total_s": 462.36224460601807,
+   "n_eval_columns": 193,
+   "sel_config_hash": "afaf3a9f9786e206",
+   "eval_config_hash": "39c25bbb466724d6"
+  },
+  {
+   "model": "as_submitted",
+   "r": 4,
+   "selection_s": 141.47396683692932,
+   "total_s": 357.6517217159271,
+   "n_eval_columns": 204,
+   "sel_config_hash": "047e19cf1332b35b",
+   "eval_config_hash": "544611ff13aeb2e3"
+  },
+  {
+   "model": "as_submitted",
+   "r": 5,
+   "selection_s": 194.5711863040924,
+   "total_s": 351.2446632385254,
+   "n_eval_columns": 187,
+   "sel_config_hash": "43754c807eb7aa38",
+   "eval_config_hash": "8cbd315266a8297a"
+  },
+  {
+   "model": "as_submitted",
+   "r": 6,
+   "selection_s": 155.58037185668945,
+   "total_s": 386.20267033576965,
+   "n_eval_columns": 197,
+   "sel_config_hash": "772b88ea25bf0b74",
+   "eval_config_hash": "da06d4b0cc7d6eb6"
+  },
+  {
+   "model": "as_submitted",
+   "r": 7,
+   "selection_s": 220.4753119945526,
+   "total_s": 441.2753746509552,
+   "n_eval_columns": 196,
+   "sel_config_hash": "aedbd0197cabd8bc",
+   "eval_config_hash": "5d1852a108434513"
+  },
+  {
+   "model": "as_submitted",
+   "r": 8,
+   "selection_s": 216.54961323738098,
+   "total_s": 433.07882499694824,
+   "n_eval_columns": 194,
+   "sel_config_hash": "3d9da7718e9bab18",
+   "eval_config_hash": "7e4e2713a5d07063"
+  },
+  {
+   "model": "as_submitted",
+   "r": 9,
+   "selection_s": 285.57702922821045,
+   "total_s": 563.26122879982,
+   "n_eval_columns": 203,
+   "sel_config_hash": "476c82dcd39d8cc9",
+   "eval_config_hash": "31f0f59f0315ff04"
+  },
+  {
+   "model": "corrected",
+   "r": 0,
+   "selection_s": 225.0599753856659,
+   "total_s": 396.8725690841675,
+   "n_eval_columns": 193,
+   "sel_config_hash": "94a9cc693cbfb697",
+   "eval_config_hash": "f8833016560adbaf"
+  },
+  {
+   "model": "corrected",
+   "r": 1,
+   "selection_s": 173.6471245288849,
+   "total_s": 345.9668493270874,
+   "n_eval_columns": 199,
+   "sel_config_hash": "f1d117f5151c9e10",
+   "eval_config_hash": "36bb07c9ba46c01f"
+  },
+  {
+   "model": "corrected",
+   "r": 2,
+   "selection_s": 188.5129909515381,
+   "total_s": 333.13423109054565,
+   "n_eval_columns": 208,
+   "sel_config_hash": "34d439bc93463d3b",
+   "eval_config_hash": "ce1419bcf477b99d"
+  },
+  {
+   "model": "corrected",
+   "r": 3,
+   "selection_s": 200.39385199546814,
+   "total_s": 363.0183644294739,
+   "n_eval_columns": 202,
+   "sel_config_hash": "afaf3a9f9786e206",
+   "eval_config_hash": "39c25bbb466724d6"
+  },
+  {
+   "model": "corrected",
+   "r": 4,
+   "selection_s": 188.45849299430847,
+   "total_s": 342.59730982780457,
+   "n_eval_columns": 202,
+   "sel_config_hash": "047e19cf1332b35b",
+   "eval_config_hash": "544611ff13aeb2e3"
+  },
+  {
+   "model": "corrected",
+   "r": 5,
+   "selection_s": 177.16729927062988,
+   "total_s": 321.65504145622253,
+   "n_eval_columns": 201,
+   "sel_config_hash": "43754c807eb7aa38",
+   "eval_config_hash": "8cbd315266a8297a"
+  },
+  {
+   "model": "corrected",
+   "r": 6,
+   "selection_s": 179.40212392807007,
+   "total_s": 369.4264657497406,
+   "n_eval_columns": 203,
+   "sel_config_hash": "772b88ea25bf0b74",
+   "eval_config_hash": "da06d4b0cc7d6eb6"
+  },
+  {
+   "model": "corrected",
+   "r": 7,
+   "selection_s": 165.01989078521729,
+   "total_s": 348.115585565567,
+   "n_eval_columns": 213,
+   "sel_config_hash": "aedbd0197cabd8bc",
+   "eval_config_hash": "5d1852a108434513"
+  },
+  {
+   "model": "corrected",
+   "r": 8,
+   "selection_s": 180.05635833740234,
+   "total_s": 379.38965916633606,
+   "n_eval_columns": 199,
+   "sel_config_hash": "3d9da7718e9bab18",
+   "eval_config_hash": "7e4e2713a5d07063"
+  },
+  {
+   "model": "corrected",
+   "r": 9,
+   "selection_s": 220.64849543571472,
+   "total_s": 395.74350905418396,
+   "n_eval_columns": 204,
+   "sel_config_hash": "476c82dcd39d8cc9",
+   "eval_config_hash": "31f0f59f0315ff04"
+  }
+ ],
+ "wall_s": 3071.9312937259674
+}

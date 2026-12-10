@@ -1,0 +1,149 @@
+{
+ "git_commit": "d06debf522a68c520351d6750b4bad4df23cdcd1-dirty",
+ "time": "2026-11-28T14:13:50",
+ "python": "3.12.3",
+ "numpy": "1.26.4",
+ "p_source": "visibility_proxy",
+ "p_source_meaning": "probability the GEOMETRY survives the modelled disturbances; NOT a validated reading probability",
+ "run_id": "PX02-CSv3",
+ "wp": "ORC-P1 px sensitivity",
+ "script": "experiments/px_sensitivity/run_px.py",
+ "cs": {
+  "CS-v3": {
+   "path": "data/cs_v3/visibility_export_cs_v3.npz",
+   "min_distance": 0.1,
+   "sha256": "5af86ca415e31207dcbc1c9c09f889e77f1bec7168dcdde7204859fff60ba7e8"
+  }
+ },
+ "vpx": {
+  "CS-v3_H480": "c8ae86975dc49ee8250ecef6b17b1a5269f1501ad1e87c17c0c51ea7f77fc0e2",
+  "CS-v3_H1080": "d54feddde84653fa9c1cb31edab647c057a60180db4f564a88705658f4b493fe"
+ },
+ "heights": [
+  480,
+  1080
+ ],
+ "methods": [
+  "B0",
+  "B1",
+  "B3",
+  "B4",
+  "B5",
+  "B5n"
+ ],
+ "K": [
+  10,
+  15,
+  20,
+  30
+ ],
+ "reps": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "S_sel": 100,
+ "S_eval": 1000,
+ "model": "corrected",
+ "uncertainty": {
+  "position_error_sigma_m": 0.02,
+  "yaw_error_sigma_deg": 2.0,
+  "occlusion_probability": 0.05,
+  "occlusion_zone_probability": 0.05,
+  "failure_probability": 0.02,
+  "lighting_conditions": [
+   [
+    "nominal",
+    0.7
+   ],
+   [
+    "dim",
+    0.15
+   ],
+   [
+    "glare",
+    0.1
+   ],
+   [
+    "low_contrast",
+    0.05
+   ]
+  ]
+ },
+ "sha256": {
+  "rev_common": "fa86ecc7d514800bf1f3f76b14534e6e74eb0cc2d9c822e9387fac5c5014c1e4",
+  "baselines": "e6f0be03b9b547d31fb0eeddcea95da37897f056b84833429c8cbec8a65d807e",
+  "preregistration": "cbb1b98ddf24507bbfb6aff54c01e6fccfcdcb4e0059410c05ea4bfb70734c78",
+  "this_script": "3b8742bc1586ea480c7f9abdb058f53bfa950604210e6c17ed67125b3228110c"
+ },
+ "timing": [
+  {
+   "cs_id": "CS-v3",
+   "r": 0,
+   "seconds": 470.38433957099915,
+   "n": 96
+  },
+  {
+   "cs_id": "CS-v3",
+   "r": 1,
+   "seconds": 465.62853169441223,
+   "n": 96
+  },
+  {
+   "cs_id": "CS-v3",
+   "r": 2,
+   "seconds": 795.273918390274,
+   "n": 96
+  },
+  {
+   "cs_id": "CS-v3",
+   "r": 3,
+   "seconds": 459.31929636001587,
+   "n": 96
+  },
+  {
+   "cs_id": "CS-v3",
+   "r": 4,
+   "seconds": 471.03008008003235,
+   "n": 96
+  },
+  {
+   "cs_id": "CS-v3",
+   "r": 5,
+   "seconds": 439.26116251945496,
+   "n": 96
+  },
+  {
+   "cs_id": "CS-v3",
+   "r": 6,
+   "seconds": 439.783828496933,
+   "n": 96
+  },
+  {
+   "cs_id": "CS-v3",
+   "r": 7,
+   "seconds": 517.4167702198029,
+   "n": 96
+  },
+  {
+   "cs_id": "CS-v3",
+   "r": 8,
+   "seconds": 577.8432328701019,
+   "n": 96
+  },
+  {
+   "cs_id": "CS-v3",
+   "r": 9,
+   "seconds": 524.0130236148834,
+   "n": 96
+  }
+ ],
+ "wall_s": 1482.7753417491913
+}

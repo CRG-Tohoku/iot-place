@@ -1,0 +1,401 @@
+{
+ "run_id": "WP2-S005-csv3",
+ "cs_id": "CS-v3",
+ "vis_export": "data/cs_v3/visibility_export_cs_v3.npz",
+ "provisional": true,
+ "misspec_levels": [
+  "combined_low",
+  "combined_high"
+ ],
+ "argv": [
+  "sweep_csv3.py",
+  "--run-id",
+  "WP2-S005-csv3",
+  "--reps",
+  "10",
+  "--procs",
+  "6"
+ ],
+ "stamp": {
+  "git_commit": "51c1ee7014438ae15420a9bdddd2ed991b1f2b1d-dirty",
+  "time": "2026-11-28T14:38:20",
+  "python": "3.12.3",
+  "numpy": "1.26.4",
+  "p_source": "visibility_proxy",
+  "p_source_meaning": "probability the GEOMETRY survives the modelled disturbances; NOT a validated reading probability"
+ },
+ "methods": [
+  "B1",
+  "B2",
+  "B3",
+  "B4",
+  "B5",
+  "B5n"
+ ],
+ "ks": [
+  10,
+  15,
+  20
+ ],
+ "S_sel": 100,
+ "S_eval": 1000,
+ "reps": 10,
+ "models": [
+  "corrected"
+ ],
+ "n_tasks": 250,
+ "levels": {
+  "nominal": [
+   "nominal",
+   "submitted",
+   {},
+   false
+  ],
+  "pose_0": [
+   "pose_sigma_m",
+   0.0,
+   {
+    "position_error_sigma_m": 0.0
+   },
+   true
+  ],
+  "pose_0.05": [
+   "pose_sigma_m",
+   0.05,
+   {
+    "position_error_sigma_m": 0.05
+   },
+   false
+  ],
+  "pose_0.1": [
+   "pose_sigma_m",
+   0.1,
+   {
+    "position_error_sigma_m": 0.1
+   },
+   false
+  ],
+  "yaw_0": [
+   "yaw_sigma_deg",
+   0.0,
+   {
+    "yaw_error_sigma_deg": 0.0
+   },
+   true
+  ],
+  "yaw_5": [
+   "yaw_sigma_deg",
+   5.0,
+   {
+    "yaw_error_sigma_deg": 5.0
+   },
+   false
+  ],
+  "yaw_10": [
+   "yaw_sigma_deg",
+   10.0,
+   {
+    "yaw_error_sigma_deg": 10.0
+   },
+   false
+  ],
+  "occ_0": [
+   "occlusion_prob",
+   0.0,
+   {
+    "occlusion_probability": 0.0
+   },
+   true
+  ],
+  "occ_0.1": [
+   "occlusion_prob",
+   0.1,
+   {
+    "occlusion_probability": 0.1
+   },
+   false
+  ],
+  "occ_0.2": [
+   "occlusion_prob",
+   0.2,
+   {
+    "occlusion_probability": 0.2
+   },
+   false
+  ],
+  "zone_0": [
+   "zone_occlusion_prob",
+   0.0,
+   {
+    "occlusion_zone_probability": 0.0
+   },
+   true
+  ],
+  "zone_0.1": [
+   "zone_occlusion_prob",
+   0.1,
+   {
+    "occlusion_zone_probability": 0.1
+   },
+   false
+  ],
+  "zone_0.2": [
+   "zone_occlusion_prob",
+   0.2,
+   {
+    "occlusion_zone_probability": 0.2
+   },
+   false
+  ],
+  "fail_0": [
+   "failure_prob",
+   0.0,
+   {
+    "failure_probability": 0.0
+   },
+   true
+  ],
+  "fail_0.05": [
+   "failure_prob",
+   0.05,
+   {
+    "failure_probability": 0.05
+   },
+   false
+  ],
+  "fail_0.1": [
+   "failure_prob",
+   0.1,
+   {
+    "failure_probability": 0.1
+   },
+   false
+  ],
+  "light_none": [
+   "lighting",
+   "none",
+   {
+    "lighting_conditions": [
+     [
+      "nominal",
+      1.0
+     ]
+    ]
+   },
+   true
+  ],
+  "light_harsh": [
+   "lighting",
+   "harsh",
+   {
+    "lighting_conditions": [
+     [
+      "nominal",
+      0.4
+     ],
+     [
+      "dim",
+      0.3
+     ],
+     [
+      "glare",
+      0.2
+     ],
+     [
+      "low_contrast",
+      0.1
+     ]
+    ]
+   },
+   false
+  ],
+  "combined_low": [
+   "combined",
+   "low",
+   {
+    "position_error_sigma_m": 0.01,
+    "yaw_error_sigma_deg": 1.0,
+    "occlusion_probability": 0.025,
+    "occlusion_zone_probability": 0.025,
+    "failure_probability": 0.01,
+    "lighting_conditions": [
+     [
+      "nominal",
+      0.7
+     ],
+     [
+      "dim",
+      0.15
+     ],
+     [
+      "glare",
+      0.1
+     ],
+     [
+      "low_contrast",
+      0.05
+     ]
+    ]
+   },
+   false
+  ],
+  "combined_high": [
+   "combined",
+   "high",
+   {
+    "position_error_sigma_m": 0.05,
+    "yaw_error_sigma_deg": 5.0,
+    "occlusion_probability": 0.125,
+    "occlusion_zone_probability": 0.125,
+    "failure_probability": 0.05,
+    "lighting_conditions": [
+     [
+      "nominal",
+      0.4
+     ],
+     [
+      "dim",
+      0.3
+     ],
+     [
+      "glare",
+      0.2
+     ],
+     [
+      "low_contrast",
+      0.1
+     ]
+    ]
+   },
+   false
+  ],
+  "only_none": [
+   "only",
+   "none",
+   {
+    "position_error_sigma_m": 0.0,
+    "yaw_error_sigma_deg": 0.0,
+    "occlusion_probability": 0.0,
+    "occlusion_zone_probability": 0.0,
+    "lighting_conditions": [
+     [
+      "nominal",
+      1.0
+     ]
+    ],
+    "failure_probability": 0.0
+   },
+   true
+  ],
+  "only_pose": [
+   "only",
+   "pose",
+   {
+    "position_error_sigma_m": 0.02,
+    "yaw_error_sigma_deg": 2.0,
+    "occlusion_probability": 0.0,
+    "occlusion_zone_probability": 0.0,
+    "lighting_conditions": [
+     [
+      "nominal",
+      1.0
+     ]
+    ],
+    "failure_probability": 0.0
+   },
+   true
+  ],
+  "only_occlusion": [
+   "only",
+   "occlusion",
+   {
+    "position_error_sigma_m": 0.0,
+    "yaw_error_sigma_deg": 0.0,
+    "occlusion_probability": 0.05,
+    "occlusion_zone_probability": 0.05,
+    "lighting_conditions": [
+     [
+      "nominal",
+      1.0
+     ]
+    ],
+    "failure_probability": 0.0
+   },
+   true
+  ],
+  "only_lighting": [
+   "only",
+   "lighting",
+   {
+    "position_error_sigma_m": 0.0,
+    "yaw_error_sigma_deg": 0.0,
+    "occlusion_probability": 0.0,
+    "occlusion_zone_probability": 0.0,
+    "lighting_conditions": [
+     [
+      "nominal",
+      0.7
+     ],
+     [
+      "dim",
+      0.15
+     ],
+     [
+      "glare",
+      0.1
+     ],
+     [
+      "low_contrast",
+      0.05
+     ]
+    ],
+    "failure_probability": 0.0
+   },
+   true
+  ],
+  "only_failure": [
+   "only",
+   "failure",
+   {
+    "position_error_sigma_m": 0.0,
+    "yaw_error_sigma_deg": 0.0,
+    "occlusion_probability": 0.0,
+    "occlusion_zone_probability": 0.0,
+    "lighting_conditions": [
+     [
+      "nominal",
+      1.0
+     ]
+    ],
+    "failure_probability": 0.02
+   },
+   true
+  ]
+ },
+ "nominal_uncertainty": {
+  "position_error_sigma_m": 0.02,
+  "yaw_error_sigma_deg": 2.0,
+  "occlusion_probability": 0.05,
+  "occlusion_zone_probability": 0.05,
+  "failure_probability": 0.02,
+  "lighting_conditions": [
+   [
+    "nominal",
+    0.7
+   ],
+   [
+    "dim",
+    0.15
+   ],
+   [
+    "glare",
+    0.1
+   ],
+   [
+    "low_contrast",
+    0.05
+   ]
+  ]
+ },
+ "nominal_level_hash": "674666358d13aaf6"
+}
